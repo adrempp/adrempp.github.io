@@ -3,63 +3,8 @@
   "items": [
     {
       "type": "Birth",
-      "year": "1950",
-      "text": "Paul Westphal, American basketball player and coach (died 2021)"
-    },
-    {
-      "type": "Birth",
-      "year": "1928",
-      "text": "Steele Hall, Australian politician, 36th Premier of South Australia (died 2024)"
-    },
-    {
-      "type": "Event",
-      "year": "1864",
-      "text": "American Civil War: The Confederate Army of Tennessee led by General John Bell Hood suffers heavy losses in an attack on the Union Army of the Ohio under General John Schofield in the Battle of Franklin."
-    },
-    {
-      "type": "Event",
-      "year": "1995",
-      "text": "Official end of Operation Desert Storm."
-    },
-    {
-      "type": "Birth",
-      "year": "1931",
-      "text": "Bill Walsh, American football player and coach (died 2007)"
-    },
-    {
-      "type": "Event",
-      "year": "1782",
-      "text": "American Revolutionary War: Treaty of Paris: In Paris, representatives from the United States and Great Britain sign preliminary peace articles (later formalized as the 1783 Treaty of Paris)."
-    },
-    {
-      "type": "Birth",
-      "year": "1938",
-      "text": "Jean Eustache, French director, producer, and screenwriter (died 1981)"
-    },
-    {
-      "type": "Birth",
-      "year": "1925",
-      "text": "Maryon Pittman Allen, American journalist and politician (died 2018)"
-    },
-    {
-      "type": "Birth",
-      "year": "1929",
-      "text": "Dick Clark, American television host and producer, founded Dick Clark Productions (died 2012)"
-    },
-    {
-      "type": "Birth",
-      "year": "1958",
-      "text": "Stacey Q, American pop singer-songwriter, dancer and actress"
-    },
-    {
-      "type": "Birth",
-      "year": "1927",
-      "text": "Robert Guillaume, American actor and singer (died 2017)"
-    },
-    {
-      "type": "Event",
-      "year": "1803",
-      "text": "In New Orleans, Spanish representatives officially transfer the Louisiana Territory to the French First Republic."
+      "year": "1947",
+      "text": "David Mamet, American playwright, screenwriter, and director"
     },
     {
       "type": "Event",
@@ -68,18 +13,88 @@
     },
     {
       "type": "Birth",
-      "year": "1915",
-      "text": "Brownie McGhee, American folk-blues singer and guitarist (died 1996)"
-    },
-    {
-      "type": "Event",
-      "year": "1786",
-      "text": "The Grand Duchy of Tuscany, under Pietro Leopoldo I, becomes the first modern state to abolish the death penalty (later commemorated as Cities for Life Day)."
+      "year": "1966",
+      "text": "David Berkoff, American swimmer"
     },
     {
       "type": "Birth",
-      "year": "1987",
-      "text": "Vasilisa Bardina, Russian tennis player"
+      "year": "1929",
+      "text": "Joan Ganz Cooney, American screenwriter and producer, co-created Sesame Street"
+    },
+    {
+      "type": "Event",
+      "year": "1803",
+      "text": "In New Orleans, Spanish representatives officially transfer the Louisiana Territory to the French First Republic."
+    },
+    {
+      "type": "Birth",
+      "year": "1930",
+      "text": "G. Gordon Liddy, American lawyer, radio host, television actor and criminal (died 2021)"
+    },
+    {
+      "type": "Event",
+      "year": "2021",
+      "text": "A 15-year-old gunman murders four students and injures seven people, including a teacher, in a mass shooting at Oxford High School in Oxford Township, Michigan."
+    },
+    {
+      "type": "Birth",
+      "year": "1924",
+      "text": "Shirley Chisholm, American activist, educator and politician (died 2005)"
+    },
+    {
+      "type": "Birth",
+      "year": "1904",
+      "text": "Clyfford Still, American painter and educator (died 1980)"
+    },
+    {
+      "type": "Death",
+      "year": "2013",
+      "text": "Paul Crouch, American broadcaster, co-founded Trinity Broadcasting Network (born 1934)"
+    },
+    {
+      "type": "Birth",
+      "year": "1949",
+      "text": "Jim Chones, American basketball player"
+    },
+    {
+      "type": "Event",
+      "year": "1999",
+      "text": "Exxon and Mobil sign a US$73.7 billion agreement to merge, thus creating ExxonMobil, the world's largest company."
+    },
+    {
+      "type": "Event",
+      "year": "1995",
+      "text": "U.S. President Bill Clinton visits Northern Ireland and speaks in favor of the \"Northern Ireland peace process\" to a huge rally at Belfast City Hall; he calls IRA fighters \"yesterday's men\"."
+    },
+    {
+      "type": "Event",
+      "year": "1853",
+      "text": "Crimean War: Battle of Sinop: The Imperial Russian Navy under Pavel Nakhimov destroys the Ottoman fleet under Osman Pasha at Sinop, a sea port in northern Turkey."
+    },
+    {
+      "type": "Event",
+      "year": "1782",
+      "text": "American Revolutionary War: Treaty of Paris: In Paris, representatives from the United States and Great Britain sign preliminary peace articles (later formalized as the 1783 Treaty of Paris)."
+    },
+    {
+      "type": "Event",
+      "year": "1954",
+      "text": "In Sylacauga, Alabama, United States, the Hodges meteorite crashes through a roof and hits a woman taking an afternoon nap; this is the only documented case in the Western Hemisphere of a human being hit by a rock from space."
+    },
+    {
+      "type": "Event",
+      "year": "2018",
+      "text": "A magnitude 7.1 earthquake with its epicenter only 24 km from Anchorage, Alaska causes significant property damage but no deaths."
+    },
+    {
+      "type": "Birth",
+      "year": "1971",
+      "text": "Ray Durham, American baseball player"
+    },
+    {
+      "type": "Birth",
+      "year": "1907",
+      "text": "Jacques Barzun, French-American historian and author (died 2012)"
     },
     {
       "type": "Event",
@@ -88,18 +103,43 @@
     },
     {
       "type": "Birth",
-      "year": "1985",
-      "text": "Chrissy Teigen, American model"
+      "year": "1990",
+      "text": "Magnus Carlsen, Norwegian chess player"
+    },
+    {
+      "type": "Birth",
+      "year": "1970",
+      "text": "Natalie Williams, American basketball player and executive"
+    },
+    {
+      "type": "Birth",
+      "year": "1937",
+      "text": "Luther Ingram, American R&B/soul singer-songwriter (died 2007)"
+    },
+    {
+      "type": "Birth",
+      "year": "1929",
+      "text": "Dick Clark, American television host and producer, founded Dick Clark Productions (died 2012)"
     },
     {
       "type": "Birth",
       "year": "1940",
-      "text": "Kevin Phillips, American political analyst and author (died 2023)"
+      "text": "Dan Tieman, American basketball player and coach (died 2012)"
     },
     {
-      "type": "Death",
-      "year": "2015",
-      "text": "Shigeru Mizuki, Japanese author and illustrator (born 1922)"
+      "type": "Event",
+      "year": "1942",
+      "text": "World War II: Battle of Tassafaronga; A smaller squadron of Imperial Japanese Navy destroyers led by Raizō Tanaka defeats a U.S. Navy cruiser force under Carleton H. Wright."
+    },
+    {
+      "type": "Birth",
+      "year": "1962",
+      "text": "Bo Jackson, American football and baseball player"
+    },
+    {
+      "type": "Birth",
+      "year": "1920",
+      "text": "Virginia Mayo, American actress (died 2005)"
     },
     {
       "type": "Birth",
@@ -107,34 +147,79 @@
       "text": "Elliott Blackstone, American police officer and activist (died 2006)"
     },
     {
+      "type": "Event",
+      "year": "1864",
+      "text": "American Civil War: The Confederate Army of Tennessee led by General John Bell Hood suffers heavy losses in an attack on the Union Army of the Ohio under General John Schofield in the Battle of Franklin."
+    },
+    {
       "type": "Birth",
-      "year": "1928",
-      "text": "Andres Narvasa, Filipino lawyer and jurist, 19th Chief Justice of the Supreme Court of the Philippines (died 2013)"
+      "year": "1957",
+      "text": "Margaret Spellings, American educator and politician, 8th United States Secretary of Education"
+    },
+    {
+      "type": "Birth",
+      "year": "1932",
+      "text": "Bob Moore, American bassist (died 2021)"
+    },
+    {
+      "type": "Birth",
+      "year": "1979",
+      "text": "Chris Atkinson, Australian racing driver"
+    },
+    {
+      "type": "Birth",
+      "year": "1960",
+      "text": "Bill Halter, American scholar, activist, and politician, 14th Lieutenant Governor of Arkansas"
+    },
+    {
+      "type": "Birth",
+      "year": "1985",
+      "text": "Chrissy Teigen, American model"
+    },
+    {
+      "type": "Birth",
+      "year": "1937",
+      "text": "Adeline Yen Mah, Chinese-American physician and author"
+    },
+    {
+      "type": "Death",
+      "year": "1863",
+      "text": "Kamehameha IV, Hawaiian King (born 1834)"
     },
     {
       "type": "Event",
-      "year": "1954",
-      "text": "In Sylacauga, Alabama, United States, the Hodges meteorite crashes through a roof and hits a woman taking an afternoon nap; this is the only documented case in the Western Hemisphere of a human being hit by a rock from space."
+      "year": "1941",
+      "text": "The Holocaust: The SS-Einsatzgruppen round up roughly 25,000 Jews from the Riga Ghetto and kill them in the Rumbula massacre."
     },
     {
       "type": "Birth",
-      "year": "1988",
-      "text": "Phillip Hughes, Australian cricketer (died 2014)"
+      "year": "1935",
+      "text": "Woody Allen, American actor, director, and screenwriter"
     },
     {
       "type": "Birth",
-      "year": "2000",
-      "text": "Jane Paknia, American musician"
+      "year": "1957",
+      "text": "Robert Alan Beuth; American actor, playwright, and sculptor"
     },
     {
       "type": "Birth",
-      "year": "1918",
-      "text": "Efrem Zimbalist, Jr., American actor (died 2014)"
+      "year": "1937",
+      "text": "Praveen Chaudhari, Indian-American physicist and academic (died 2010)"
     },
     {
       "type": "Birth",
-      "year": "1994",
-      "text": "Marko Daňo, Austrian-Slovak ice hockey player"
+      "year": "1945",
+      "text": "John R. Powers, American author and playwright (died 2013)"
+    },
+    {
+      "type": "Birth",
+      "year": "1991",
+      "text": "Agnatius Paasi, Tongan rugby league player"
+    },
+    {
+      "type": "Birth",
+      "year": "1967",
+      "text": "Richard Harry, Australian rugby player"
     },
     {
       "type": "Event",
@@ -148,58 +233,23 @@
     },
     {
       "type": "Birth",
-      "year": "1925",
-      "text": "William H. Gates, Sr., American lawyer and philanthropist (died 2020)"
-    },
-    {
-      "type": "Event",
-      "year": "1853",
-      "text": "Crimean War: Battle of Sinop: The Imperial Russian Navy under Pavel Nakhimov destroys the Ottoman fleet under Osman Pasha at Sinop, a sea port in northern Turkey."
-    },
-    {
-      "type": "Event",
-      "year": "1942",
-      "text": "World War II: Battle of Tassafaronga; A smaller squadron of Imperial Japanese Navy destroyers led by Raizō Tanaka defeats a U.S. Navy cruiser force under Carleton H. Wright."
-    },
-    {
-      "type": "Event",
-      "year": "1947",
-      "text": "Civil War in Mandatory Palestine begins, leading up to the creation of the State of Israel and the 1948 Arab–Israeli War."
+      "year": "1987",
+      "text": "Christel Khalil, American actress"
     },
     {
       "type": "Birth",
-      "year": "1966",
-      "text": "David Berkoff, American swimmer"
-    },
-    {
-      "type": "Event",
-      "year": "1972",
-      "text": "Vietnam War: White House Press Secretary Ron Ziegler tells the press that there will be no more public announcements concerning American troop withdrawals from Vietnam because troop levels are now down to 27,000."
+      "year": "1962",
+      "text": "Daniel Keys Moran, American computer programmer and author"
     },
     {
       "type": "Event",
       "year": "1995",
-      "text": "U.S. President Bill Clinton visits Northern Ireland and speaks in favor of the \"Northern Ireland peace process\" to a huge rally at Belfast City Hall; he calls IRA fighters \"yesterday's men\"."
-    },
-    {
-      "type": "Birth",
-      "year": "1887",
-      "text": "Beatrice Kerr, Australian swimmer and diver (died 1971)"
+      "text": "Official end of Operation Desert Storm."
     },
     {
       "type": "Birth",
       "year": "1919",
       "text": "Jane C. Wright, American oncologist and cancer researcher (died 2013)"
-    },
-    {
-      "type": "Event",
-      "year": "1999",
-      "text": "Exxon and Mobil sign a US$73.7 billion agreement to merge, thus creating ExxonMobil, the world's largest company."
-    },
-    {
-      "type": "Birth",
-      "year": "1926",
-      "text": "Richard Crenna, American actor, director, and producer (died 2003)"
     },
     {
       "type": "Birth",
@@ -208,13 +258,18 @@
     },
     {
       "type": "Birth",
-      "year": "1924",
-      "text": "Shirley Chisholm, American activist, educator and politician (died 2005)"
+      "year": "1960",
+      "text": "Michael O'Connor, Australian rugby player"
+    },
+    {
+      "type": "Death",
+      "year": "1942",
+      "text": "Anthony M. Rud, American journalist and author (born 1893)"
     },
     {
       "type": "Event",
-      "year": "1941",
-      "text": "The Holocaust: The SS-Einsatzgruppen round up roughly 25,000 Jews from the Riga Ghetto and kill them in the Rumbula massacre."
+      "year": "1972",
+      "text": "Vietnam War: White House Press Secretary Ron Ziegler tells the press that there will be no more public announcements concerning American troop withdrawals from Vietnam because troop levels are now down to 27,000."
     },
     {
       "type": "Birth",
@@ -222,84 +277,29 @@
       "text": "Gustav Suits, Estonian-Swedish poet and politician (died 1956)"
     },
     {
-      "type": "Birth",
-      "year": "1920",
-      "text": "Virginia Mayo, American actress (died 2005)"
-    },
-    {
-      "type": "Death",
-      "year": "2017",
-      "text": "Jim Nabors, American actor and comedian (born 1930)"
+      "type": "Event",
+      "year": "1786",
+      "text": "The Grand Duchy of Tuscany, under Pietro Leopoldo I, becomes the first modern state to abolish the death penalty (later commemorated as Cities for Life Day)."
     },
     {
       "type": "Birth",
-      "year": "1962",
-      "text": "Bo Jackson, American football and baseball player"
+      "year": "1987",
+      "text": "Naomi, American wrestler, model, and dancer"
     },
     {
       "type": "Birth",
-      "year": "1951",
-      "text": "Daniel Petrie, Jr., American director, producer, and screenwriter"
-    },
-    {
-      "type": "Death",
-      "year": "1997",
-      "text": "Kathy Acker, American author, poet, and playwright (born 1947)"
+      "year": "1925",
+      "text": "William H. Gates, Sr., American lawyer and philanthropist (died 2020)"
     },
     {
       "type": "Birth",
-      "year": "1937",
-      "text": "Praveen Chaudhari, Indian-American physicist and academic (died 2010)"
-    },
-    {
-      "type": "Birth",
-      "year": "1959",
-      "text": "Cherie Currie, American singer-songwriter, musician, and actress"
-    },
-    {
-      "type": "Birth",
-      "year": "1953",
-      "text": "June Pointer, American singer and actress (died 2006)"
-    },
-    {
-      "type": "Birth",
-      "year": "1875",
-      "text": "Myron Grimshaw, American baseball player (died 1936)"
+      "year": "1989",
+      "text": "Adelaide Clemens, Australian actress"
     },
     {
       "type": "Event",
-      "year": "2021",
-      "text": "A 15-year-old gunman murders four students and injures seven people, including a teacher, in a mass shooting at Oxford High School in Oxford Township, Michigan."
-    },
-    {
-      "type": "Birth",
-      "year": "1924",
-      "text": "Allan Sherman, American actor, comedian, singer, producer, and screenwriter (died 1973)"
-    },
-    {
-      "type": "Event",
-      "year": "2018",
-      "text": "A magnitude 7.1 earthquake with its epicenter only 24 km from Anchorage, Alaska causes significant property damage but no deaths."
-    },
-    {
-      "type": "Birth",
-      "year": "1949",
-      "text": "Jim Chones, American basketball player"
-    },
-    {
-      "type": "Birth",
-      "year": "1907",
-      "text": "Jacques Barzun, French-American historian and author (died 2012)"
-    },
-    {
-      "type": "Birth",
-      "year": "1955",
-      "text": "Richard Burr, American businessman, academic, and politician"
-    },
-    {
-      "type": "Birth",
-      "year": "1962",
-      "text": "Jimmy Del Ray, American wrestler and manager (died 2014)"
+      "year": "1947",
+      "text": "Civil War in Mandatory Palestine begins, leading up to the creation of the State of Israel and the 1948 Arab–Israeli War."
     }
   ],
   "source": "Wikipedia"
