@@ -2,29 +2,64 @@
   "date": "2026-12-01",
   "items": [
     {
-      "type": "Birth",
-      "year": "1944",
-      "text": "John Densmore, American drummer and songwriter"
+      "type": "Event",
+      "year": "1501",
+      "text": "The death of George, Duke of Bavaria, without male heirs triggers the War of the Succession of Landshut as George defied the succession agreement he made with his cousins as well as imperial rights by naming his daughter Elizabeth as his heir."
+    },
+    {
+      "type": "Event",
+      "year": "1989",
+      "text": "Philippine coup attempt: The right-wing military rebel Reform the Armed Forces Movement attempts to oust Philippine President Corazon Aquino in a failed bloody coup d'état."
+    },
+    {
+      "type": "Event",
+      "year": "1997",
+      "text": "Fourteen-year-old Michael Carneal opens fire at a group of students in Heath High School in West Paducah, Kentucky, killing three and injuring five."
     },
     {
       "type": "Birth",
-      "year": "1988",
-      "text": "Michael Raffl, Austrian ice hockey player"
+      "year": "1926",
+      "text": "Mother Antonia, American-Mexican nun and activist (died 2013)"
     },
     {
       "type": "Birth",
-      "year": "1970",
-      "text": "Jonathan Coulton, American singer-songwriter and guitarist"
+      "year": "1923",
+      "text": "Dick Shawn, American actor (died 1987)"
     },
     {
       "type": "Birth",
-      "year": "1979",
-      "text": "Ryan Malone, American ice hockey player"
+      "year": "1951",
+      "text": "Treat Williams, American actor (died 2023)"
+    },
+    {
+      "type": "Event",
+      "year": "1865",
+      "text": "Shaw University, the first historically black university in the southern United States, is founded in Raleigh, North Carolina."
     },
     {
       "type": "Birth",
-      "year": "1930",
-      "text": "Marie Bashir, Australian psychiatrist, academic, and politician, 37th Governor of New South Wales (died 2026)"
+      "year": "1947",
+      "text": "Bob Fulton, English-Australian rugby league player, coach, and sportscaster (died 2021)"
+    },
+    {
+      "type": "Birth",
+      "year": "1922",
+      "text": "Vsevolod Bobrov, Russian ice hockey player, footballer, and manager (died 1979)"
+    },
+    {
+      "type": "Birth",
+      "year": "1896",
+      "text": "Georgy Zhukov, Russian general and politician, 2nd Minister of Defence for the Soviet Union (died 1974)"
+    },
+    {
+      "type": "Event",
+      "year": "1862",
+      "text": "American Civil War: In his second State of the Union Address, President Abraham Lincoln reaffirms the necessity of ending slavery as ordered ten weeks earlier in the Emancipation Proclamation."
+    },
+    {
+      "type": "Birth",
+      "year": "1942",
+      "text": "Ross Edwards, Australian cricketer"
     },
     {
       "type": "Event",
@@ -33,8 +68,153 @@
     },
     {
       "type": "Birth",
+      "year": "1958",
+      "text": "Gary Peters, American politician"
+    },
+    {
+      "type": "Birth",
+      "year": "1950",
+      "text": "Ross Hannaford, Australian singer-songwriter and guitarist (died 2016)"
+    },
+    {
+      "type": "Death",
+      "year": "2026",
+      "text": "Warren Buffett, American Investor (Born 1930)"
+    },
+    {
+      "type": "Birth",
+      "year": "1924",
+      "text": "Masao Horiba, Japanese businessman, founded Horiba (died 2015)"
+    },
+    {
+      "type": "Birth",
+      "year": "1886",
+      "text": "Rex Stout, American detective novelist (died 1975)"
+    },
+    {
+      "type": "Event",
+      "year": "1941",
+      "text": "World War II: Fiorello La Guardia, Mayor of New York City and Director of the Office of Civilian Defense, signs Administrative Order 9, creating the Civil Air Patrol."
+    },
+    {
+      "type": "Birth",
+      "year": "1942",
+      "text": "John Crowley, American author and academic"
+    },
+    {
+      "type": "Event",
+      "year": "1988",
+      "text": "Benazir Bhutto, is named as the Prime Minister of Pakistan, becoming the first female leader to lead a Muslim nation."
+    },
+    {
+      "type": "Birth",
+      "year": "1930",
+      "text": "Marie Bashir, Australian psychiatrist, academic, and politician, 37th Governor of New South Wales (died 2026)"
+    },
+    {
+      "type": "Event",
+      "year": "1969",
+      "text": "Vietnam War: The first draft lottery in the United States is held since World War II."
+    },
+    {
+      "type": "Birth",
+      "year": "1987",
+      "text": "Vance Joy, Australian singer-songwriter"
+    },
+    {
+      "type": "Event",
+      "year": "1918",
+      "text": "Transylvania unites with Romania, following the incorporation of Bessarabia (March 27) and Bukovina (November 28) and thus concluding the Great Union."
+    },
+    {
+      "type": "Death",
+      "year": "1993",
+      "text": "Ray Gillen, American singer-songwriter (born 1959)"
+    },
+    {
+      "type": "Event",
+      "year": "1924",
+      "text": "The National Hockey League's first United States–based franchise, the Boston Bruins, plays their first game in league play at home, at the still-extant Boston Arena indoor hockey facility."
+    },
+    {
+      "type": "Birth",
+      "year": "2003",
+      "text": "Robert Irwin, Australian conservationist and television personality"
+    },
+    {
+      "type": "Event",
+      "year": "1971",
+      "text": "Cambodian Civil War: Khmer Rouge rebels intensify assaults on Cambodian government positions, forcing their retreat from Kompong Thmar and nearby Ba Ray."
+    },
+    {
+      "type": "Birth",
+      "year": "1988",
+      "text": "Michael Raffl, Austrian ice hockey player"
+    },
+    {
+      "type": "Birth",
+      "year": "1952",
+      "text": "Rick Scott, American politician and businessman"
+    },
+    {
+      "type": "Event",
+      "year": "1984",
+      "text": "NASA conducts the Controlled Impact Demonstration, wherein an airliner is deliberately crashed in order to test technologies and gather data to help improve survivability of crashes."
+    },
+    {
+      "type": "Event",
+      "year": "1952",
+      "text": "The New York Daily News reports the news of Christine Jorgensen, the first notable case of sex reassignment surgery."
+    },
+    {
+      "type": "Event",
+      "year": "1964",
+      "text": "Vietnam War: U.S. President Lyndon B. Johnson and his top-ranking advisers meet to discuss plans to bomb North Vietnam."
+    },
+    {
+      "type": "Birth",
+      "year": "1961",
+      "text": "Raymond E. Goldstein, American biophysicist and academic"
+    },
+    {
+      "type": "Death",
+      "year": "2012",
+      "text": "Ed Price, American soldier, pilot, and politician (born 1918)"
+    },
+    {
+      "type": "Birth",
+      "year": "1948",
+      "text": "John Roskelley, American mountaineer and author"
+    },
+    {
+      "type": "Birth",
       "year": "1972",
-      "text": "Bart Millard, American singer-songwriter"
+      "text": "Stanton Barrett, American race car driver and stuntman"
+    },
+    {
+      "type": "Birth",
+      "year": "1957",
+      "text": "Vesta Williams, American singer-songwriter and actress (died 2011)"
+    },
+    {
+      "type": "Birth",
+      "year": "1945",
+      "text": "Lyle Bien, American vice admiral in the United States Navy"
+    },
+    {
+      "type": "Birth",
+      "year": "1951",
+      "text": "Jaco Pastorius, American bass player, songwriter, and producer (died 1987)"
+    },
+    {
+      "type": "Event",
+      "year": "1824",
+      "text": "United States presidential election: Since no candidate received a majority of the total electoral college votes in the election, the United States House of Representatives is given the task of deciding the winner in accordance with the Twelfth Amendment to the United States Constitution."
+    },
+    {
+      "type": "Birth",
+      "year": "1969",
+      "text": "Richard Carrier, American author and blogger"
     },
     {
       "type": "Event",
@@ -48,208 +228,13 @@
     },
     {
       "type": "Birth",
-      "year": "1969",
-      "text": "Richard Carrier, American author and blogger"
-    },
-    {
-      "type": "Birth",
-      "year": "1925",
-      "text": "Martin Rodbell, American biochemist and endocrinologist, Nobel Prize laureate (died 1998)"
-    },
-    {
-      "type": "Birth",
-      "year": "1985",
-      "text": "Janelle Monáe, American singer-songwriter, producer, and actress"
-    },
-    {
-      "type": "Event",
-      "year": "1969",
-      "text": "Vietnam War: The first draft lottery in the United States is held since World War II."
-    },
-    {
-      "type": "Birth",
-      "year": "1988",
-      "text": "Dan Mavraides, Greek-American basketball player"
-    },
-    {
-      "type": "Birth",
-      "year": "1993",
-      "text": "Beau Webster, Australian cricketer"
-    },
-    {
-      "type": "Birth",
-      "year": "1984",
-      "text": "Charles Michael Davis, American actor"
-    },
-    {
-      "type": "Event",
-      "year": "1971",
-      "text": "Cambodian Civil War: Khmer Rouge rebels intensify assaults on Cambodian government positions, forcing their retreat from Kompong Thmar and nearby Ba Ray."
-    },
-    {
-      "type": "Birth",
-      "year": "1917",
-      "text": "Marty Marion, American baseball player and manager (died 2011)"
-    },
-    {
-      "type": "Event",
-      "year": "1984",
-      "text": "NASA conducts the Controlled Impact Demonstration, wherein an airliner is deliberately crashed in order to test technologies and gather data to help improve survivability of crashes."
-    },
-    {
-      "type": "Event",
-      "year": "1878",
-      "text": "President Rutherford B. Hayes gets the first telephone installed in the White House."
-    },
-    {
-      "type": "Event",
-      "year": "2019",
-      "text": "The outbreak of coronavirus infection begins in Wuhan."
-    },
-    {
-      "type": "Event",
-      "year": "800",
-      "text": "A council is convened in the Vatican, at which Charlemagne is to judge the accusations against Pope Leo III."
-    },
-    {
-      "type": "Birth",
-      "year": "1933",
-      "text": "Lou Rawls, American singer-songwriter, producer, and actor (died 2006)"
-    },
-    {
-      "type": "Event",
-      "year": "1952",
-      "text": "The New York Daily News reports the news of Christine Jorgensen, the first notable case of sex reassignment surgery."
-    },
-    {
-      "type": "Birth",
-      "year": "1938",
-      "text": "Sandy Nelson, American rock and roll drummer (died 2022)"
-    },
-    {
-      "type": "Birth",
-      "year": "1971",
-      "text": "John Schlimm, American author and educator"
-    },
-    {
-      "type": "Birth",
       "year": "1911",
-      "text": "Calvin Griffith, Canadian-American businessman (died 1999)"
-    },
-    {
-      "type": "Event",
-      "year": "1900",
-      "text": "Nicaragua sells canal rights to U.S. for $5 million. The canal agreement fails in March 1901. Great Britain rejects the amended treaty."
+      "text": "Walter Alston, American baseball player and manager (died 1984)"
     },
     {
       "type": "Event",
       "year": "1919",
       "text": "Lady Astor becomes the first female Member of Parliament (MP) to take her seat in the House of Commons of the United Kingdom. (She had been elected to that position on November 28.)"
-    },
-    {
-      "type": "Birth",
-      "year": "1950",
-      "text": "Ross Hannaford, Australian singer-songwriter and guitarist (died 2016)"
-    },
-    {
-      "type": "Birth",
-      "year": "1959",
-      "text": "Wally Lewis, Australian rugby league player, coach, and sportscaster"
-    },
-    {
-      "type": "Birth",
-      "year": "1962",
-      "text": "Pamela McGee, American basketball player and coach"
-    },
-    {
-      "type": "Event",
-      "year": "1997",
-      "text": "Fourteen-year-old Michael Carneal opens fire at a group of students in Heath High School in West Paducah, Kentucky, killing three and injuring five."
-    },
-    {
-      "type": "Event",
-      "year": "1941",
-      "text": "World War II: Fiorello La Guardia, Mayor of New York City and Director of the Office of Civilian Defense, signs Administrative Order 9, creating the Civil Air Patrol."
-    },
-    {
-      "type": "Event",
-      "year": "1964",
-      "text": "Vietnam War: U.S. President Lyndon B. Johnson and his top-ranking advisers meet to discuss plans to bomb North Vietnam."
-    },
-    {
-      "type": "Event",
-      "year": "1941",
-      "text": "World War II: Emperor Hirohito of Japan gives his tacit approval to the decision of the imperial council to initiate war against the United States."
-    },
-    {
-      "type": "Event",
-      "year": "1862",
-      "text": "American Civil War: In his second State of the Union Address, President Abraham Lincoln reaffirms the necessity of ending slavery as ordered ten weeks earlier in the Emancipation Proclamation."
-    },
-    {
-      "type": "Death",
-      "year": "2003",
-      "text": "Clark Kerr, American economist and academic (born 1911)"
-    },
-    {
-      "type": "Birth",
-      "year": "1945",
-      "text": "Bette Midler, American singer-songwriter, actress and producer"
-    },
-    {
-      "type": "Birth",
-      "year": "1978",
-      "text": "Mat Kearney, American musician"
-    },
-    {
-      "type": "Event",
-      "year": "1955",
-      "text": "American Civil Rights Movement: In Montgomery, Alabama, seamstress Rosa Parks refuses to give up her bus seat to a white man and is arrested for violating the city's racial segregation laws, an incident which leads to that city's bus boycott."
-    },
-    {
-      "type": "Birth",
-      "year": "1913",
-      "text": "Mary Martin, American actress and singer (died 1990)"
-    },
-    {
-      "type": "Birth",
-      "year": "1952",
-      "text": "Rick Scott, American politician and businessman"
-    },
-    {
-      "type": "Death",
-      "year": "2012",
-      "text": "Jovan Belcher, American football player (born 1987)"
-    },
-    {
-      "type": "Birth",
-      "year": "1855",
-      "text": "John Evans, English-Australian politician, 21st Premier of Tasmania (died 1943)"
-    },
-    {
-      "type": "Event",
-      "year": "1989",
-      "text": "Philippine coup attempt: The right-wing military rebel Reform the Armed Forces Movement attempts to oust Philippine President Corazon Aquino in a failed bloody coup d'état."
-    },
-    {
-      "type": "Birth",
-      "year": "1971",
-      "text": "Mika Pohjola, Finnish-American pianist and composer"
-    },
-    {
-      "type": "Event",
-      "year": "1865",
-      "text": "Shaw University, the first historically black university in the southern United States, is founded in Raleigh, North Carolina."
-    },
-    {
-      "type": "Birth",
-      "year": "1960",
-      "text": "Carol Alt, American model and actress"
-    },
-    {
-      "type": "Event",
-      "year": "1924",
-      "text": "The National Hockey League's first United States–based franchise, the Boston Bruins, plays their first game in league play at home, at the still-extant Boston Arena indoor hockey facility."
     },
     {
       "type": "Event",
@@ -258,48 +243,63 @@
     },
     {
       "type": "Event",
+      "year": "2019",
+      "text": "The outbreak of coronavirus infection begins in Wuhan."
+    },
+    {
+      "type": "Birth",
+      "year": "1970",
+      "text": "Kirk Rueter, American baseball player"
+    },
+    {
+      "type": "Event",
+      "year": "1900",
+      "text": "Nicaragua sells canal rights to U.S. for $5 million. The canal agreement fails in March 1901. Great Britain rejects the amended treaty."
+    },
+    {
+      "type": "Event",
       "year": "2005",
       "text": "As a result of the merger of the Perm Oblast and the Komi-Permyak Autonomous Okrug, a new subject of the Russian Federation, the Perm Krai, was created."
     },
     {
-      "type": "Event",
-      "year": "1988",
-      "text": "Benazir Bhutto, is named as the Prime Minister of Pakistan, becoming the first female leader to lead a Muslim nation."
-    },
-    {
-      "type": "Death",
-      "year": "2022",
-      "text": "Gaylord Perry, American baseball player and coach (born 1938)"
-    },
-    {
-      "type": "Event",
-      "year": "1501",
-      "text": "The death of George, Duke of Bavaria, without male heirs triggers the War of the Succession of Landshut as George defied the succession agreement he made with his cousins as well as imperial rights by naming his daughter Elizabeth as his heir."
-    },
-    {
-      "type": "Event",
-      "year": "1824",
-      "text": "United States presidential election: Since no candidate received a majority of the total electoral college votes in the election, the United States House of Representatives is given the task of deciding the winner in accordance with the Twelfth Amendment to the United States Constitution."
-    },
-    {
       "type": "Birth",
-      "year": "1977",
-      "text": "Nate Torrence, American actor and comedian"
-    },
-    {
-      "type": "Birth",
-      "year": "1869",
-      "text": "Eligiusz Niewiadomski, Polish painter and critic (died 1923)"
-    },
-    {
-      "type": "Event",
-      "year": "1918",
-      "text": "Transylvania unites with Romania, following the incorporation of Bessarabia (March 27) and Bukovina (November 28) and thus concluding the Great Union."
+      "year": "1993",
+      "text": "Beau Webster, Australian cricketer"
     },
     {
       "type": "Birth",
       "year": "1928",
       "text": "Malachi Throne, American actor (died 2013)"
+    },
+    {
+      "type": "Event",
+      "year": "1955",
+      "text": "American Civil Rights Movement: In Montgomery, Alabama, seamstress Rosa Parks refuses to give up her bus seat to a white man and is arrested for violating the city's racial segregation laws, an incident which leads to that city's bus boycott."
+    },
+    {
+      "type": "Event",
+      "year": "800",
+      "text": "A council is convened in the Vatican, at which Charlemagne is to judge the accusations against Pope Leo III."
+    },
+    {
+      "type": "Event",
+      "year": "1941",
+      "text": "World War II: Emperor Hirohito of Japan gives his tacit approval to the decision of the imperial council to initiate war against the United States."
+    },
+    {
+      "type": "Birth",
+      "year": "1967",
+      "text": "Reggie Sanders, American baseball player"
+    },
+    {
+      "type": "Birth",
+      "year": "1926",
+      "text": "Allyn Ann McLerie, Canadian-American actress, singer, and dancer (died 2018)"
+    },
+    {
+      "type": "Event",
+      "year": "1878",
+      "text": "President Rutherford B. Hayes gets the first telephone installed in the White House."
     }
   ],
   "source": "Wikipedia"
