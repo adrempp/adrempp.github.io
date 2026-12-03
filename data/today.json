@@ -1,305 +1,305 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "items": [
     {
-      "type": "Birth",
-      "year": "1970",
-      "text": "Jonathan Coulton, American singer-songwriter and guitarist"
-    },
-    {
-      "type": "Birth",
-      "year": "1988",
-      "text": "Dan Mavraides, Greek-American basketball player"
-    },
-    {
-      "type": "Birth",
-      "year": "1950",
-      "text": "Ross Hannaford, Australian singer-songwriter and guitarist (died 2016)"
-    },
-    {
-      "type": "Death",
-      "year": "2013",
-      "text": "Stirling Colgate, American physicist and academic (born 1925)"
-    },
-    {
       "type": "Event",
-      "year": "1900",
-      "text": "Nicaragua sells canal rights to U.S. for $5 million. The canal agreement fails in March 1901. Great Britain rejects the amended treaty."
-    },
-    {
-      "type": "Event",
-      "year": "2001",
-      "text": "The United Russia political party was founded."
-    },
-    {
-      "type": "Event",
-      "year": "2019",
-      "text": "The outbreak of coronavirus infection begins in Wuhan."
-    },
-    {
-      "type": "Event",
-      "year": "1941",
-      "text": "World War II: Fiorello La Guardia, Mayor of New York City and Director of the Office of Civilian Defense, signs Administrative Order 9, creating the Civil Air Patrol."
+      "year": "1818",
+      "text": "Illinois becomes the 21st U.S. state."
     },
     {
       "type": "Birth",
-      "year": "1976",
-      "text": "Laura Ling, American journalist and author"
+      "year": "1973",
+      "text": "MC Frontalot, American rapper"
     },
     {
       "type": "Birth",
-      "year": "1979",
-      "text": "Ryan Malone, American ice hockey player"
-    },
-    {
-      "type": "Birth",
-      "year": "1960",
-      "text": "Carol Alt, American model and actress"
+      "year": "1940",
+      "text": "Jeffrey R. Holland, American academic and religious leader (died 2025)"
     },
     {
       "type": "Event",
       "year": "1919",
-      "text": "Lady Astor becomes the first female Member of Parliament (MP) to take her seat in the House of Commons of the United Kingdom. (She had been elected to that position on November 28.)"
+      "text": "After nearly 20 years of planning and construction, including two collapses causing 89 deaths, the Quebec Bridge opens to traffic."
     },
     {
-      "type": "Birth",
+      "type": "Event",
       "year": "1979",
-      "text": "Stephanie Brown Trafton, American discus thrower"
-    },
-    {
-      "type": "Birth",
-      "year": "1943",
-      "text": "Kenny Moore, American runner and journalist (died 2022)"
+      "text": "In Cincinnati, 11 fans are suffocated in a crush for seats on the concourse outside Riverfront Coliseum before a Who concert."
     },
     {
       "type": "Event",
-      "year": "1969",
-      "text": "Vietnam War: The first draft lottery in the United States is held since World War II."
-    },
-    {
-      "type": "Birth",
-      "year": "1946",
-      "text": "Jonathan Katz, American comedian and actor"
+      "year": "1800",
+      "text": "War of the Second Coalition: Battle of Hohenlinden: French General Jean Victor Marie Moreau decisively defeats the Archduke John of Austria near Munich. Coupled with First Consul Napoleon Bonaparte's earlier victory at Marengo, this will force the Austrians to sign an armistice and end the war."
     },
     {
       "type": "Event",
-      "year": "1501",
-      "text": "The death of George, Duke of Bavaria, without male heirs triggers the War of the Succession of Landshut as George defied the succession agreement he made with his cousins as well as imperial rights by naming his daughter Elizabeth as his heir."
-    },
-    {
-      "type": "Event",
-      "year": "1918",
-      "text": "Transylvania unites with Romania, following the incorporation of Bessarabia (March 27) and Bukovina (November 28) and thus concluding the Great Union."
-    },
-    {
-      "type": "Birth",
-      "year": "1960",
-      "text": "Jane Turner, Australian actress and producer"
-    },
-    {
-      "type": "Event",
-      "year": "1865",
-      "text": "Shaw University, the first historically black university in the southern United States, is founded in Raleigh, North Carolina."
-    },
-    {
-      "type": "Event",
-      "year": "1984",
-      "text": "NASA conducts the Controlled Impact Demonstration, wherein an airliner is deliberately crashed in order to test technologies and gather data to help improve survivability of crashes."
-    },
-    {
-      "type": "Birth",
-      "year": "2008",
-      "text": "Ella Gross, American singer, model and actress"
-    },
-    {
-      "type": "Birth",
-      "year": "1948",
-      "text": "John Roskelley, American mountaineer and author"
-    },
-    {
-      "type": "Birth",
-      "year": "1925",
-      "text": "Martin Rodbell, American biochemist and endocrinologist, Nobel Prize laureate (died 1998)"
-    },
-    {
-      "type": "Birth",
-      "year": "1970",
-      "text": "Sarah Silverman, American comedian, actress, and singer"
-    },
-    {
-      "type": "Event",
-      "year": "1988",
-      "text": "Benazir Bhutto, is named as the Prime Minister of Pakistan, becoming the first female leader to lead a Muslim nation."
-    },
-    {
-      "type": "Death",
-      "year": "1374",
-      "text": "Magnus Eriksson, king of Sweden (born 1316)"
-    },
-    {
-      "type": "Event",
-      "year": "1878",
-      "text": "President Rutherford B. Hayes gets the first telephone installed in the White House."
-    },
-    {
-      "type": "Death",
-      "year": "2012",
-      "text": "Israel Keyes, American serial killer (born 1978)"
-    },
-    {
-      "type": "Birth",
-      "year": "1869",
-      "text": "Eligiusz Niewiadomski, Polish painter and critic (died 1923)"
-    },
-    {
-      "type": "Event",
-      "year": "1955",
-      "text": "American Civil Rights Movement: In Montgomery, Alabama, seamstress Rosa Parks refuses to give up her bus seat to a white man and is arrested for violating the city's racial segregation laws, an incident which leads to that city's bus boycott."
-    },
-    {
-      "type": "Birth",
-      "year": "2003",
-      "text": "Robert Irwin, Australian conservationist and television personality"
-    },
-    {
-      "type": "Birth",
-      "year": "1975",
-      "text": "Matt Fraction, American author"
-    },
-    {
-      "type": "Birth",
-      "year": "1945",
-      "text": "Bette Midler, American singer-songwriter, actress and producer"
-    },
-    {
-      "type": "Event",
-      "year": "1952",
-      "text": "The New York Daily News reports the news of Christine Jorgensen, the first notable case of sex reassignment surgery."
-    },
-    {
-      "type": "Birth",
-      "year": "1930",
-      "text": "Marie Bashir, Australian psychiatrist, academic, and politician, 37th Governor of New South Wales (died 2026)"
-    },
-    {
-      "type": "Event",
-      "year": "1862",
-      "text": "American Civil War: In his second State of the Union Address, President Abraham Lincoln reaffirms the necessity of ending slavery as ordered ten weeks earlier in the Emancipation Proclamation."
-    },
-    {
-      "type": "Birth",
-      "year": "1883",
-      "text": "Henry Cadbury, American historian, scholar, and academic (died 1974)"
+      "year": "1999",
+      "text": "NASA loses radio contact with the Mars Polar Lander moments before the spacecraft enters the Martian atmosphere."
     },
     {
       "type": "Event",
       "year": "1997",
-      "text": "Fourteen-year-old Michael Carneal opens fire at a group of students in Heath High School in West Paducah, Kentucky, killing three and injuring five."
+      "text": "In Ottawa, Ontario, Canada, representatives from 121 countries sign the Ottawa Treaty prohibiting manufacture and deployment of anti-personnel landmines. The United States, People's Republic of China, and Russia do not sign the treaty, however."
     },
     {
       "type": "Birth",
-      "year": "1959",
-      "text": "Wally Lewis, Australian rugby league player, coach, and sportscaster"
+      "year": "1901",
+      "text": "Glenn Hartranft, American shot putter and discus thrower (died 1970)"
     },
     {
       "type": "Birth",
-      "year": "1936",
-      "text": "Igor Rodionov, Russian general and politician, 3rd Russian Minister of Defence (died 2014)"
+      "year": "1921",
+      "text": "Phyllis Curtin, American soprano and academic (died 2016)"
+    },
+    {
+      "type": "Birth",
+      "year": "1949",
+      "text": "Heather Menzies, Canadian-American actress (died 2017)"
+    },
+    {
+      "type": "Birth",
+      "year": "1900",
+      "text": "Richard Kuhn, Austrian-German biochemist and academic, Nobel Prize laureate (died 1967)"
+    },
+    {
+      "type": "Death",
+      "year": "2002",
+      "text": "Adrienne Adams, American illustrator (born 1906)"
     },
     {
       "type": "Event",
-      "year": "1971",
-      "text": "Cambodian Civil War: Khmer Rouge rebels intensify assaults on Cambodian government positions, forcing their retreat from Kompong Thmar and nearby Ba Ray."
+      "year": "1898",
+      "text": "The Duquesne Country and Athletic Club defeats an all-star collection of early football players 16–0, in what is considered to be the first all-star game for professional American football."
     },
     {
       "type": "Birth",
-      "year": "1855",
-      "text": "John Evans, English-Australian politician, 21st Premier of Tasmania (died 1943)"
+      "year": "1977",
+      "text": "Troy Evans, American football player"
+    },
+    {
+      "type": "Birth",
+      "year": "1990",
+      "text": "Matt Reynolds, American baseball player"
+    },
+    {
+      "type": "Death",
+      "year": "1952",
+      "text": "Rudolf Margolius, Czech lawyer and politician (born 1913)"
+    },
+    {
+      "type": "Birth",
+      "year": "1927",
+      "text": "Andy Williams, American singer (died 2012)"
     },
     {
       "type": "Event",
+      "year": "2014",
+      "text": "The Japanese space agency, JAXA, launches the space explorer Hayabusa2 from the Tanegashima Space Center on a six-year round trip mission to an asteroid to collect rock samples."
+    },
+    {
+      "type": "Birth",
+      "year": "1914",
+      "text": "Irving Fine, American composer and academic (died 1962)"
+    },
+    {
+      "type": "Birth",
+      "year": "1951",
+      "text": "Mike Bantom, American basketball player and coach"
+    },
+    {
+      "type": "Event",
+      "year": "1938",
+      "text": "Nazi Germany issues the Decree on the Utilization of Jewish Property forcing Jews to sell real property, businesses, and stocks at below market value as part of Aryanization."
+    },
+    {
+      "type": "Birth",
+      "year": "1960",
+      "text": "Julianne Moore, American actress and author"
+    },
+    {
+      "type": "Birth",
       "year": "1973",
-      "text": "Papua New Guinea gains self-government from Australia."
+      "text": "Bruno Campos, Brazilian-American actor and lawyer"
+    },
+    {
+      "type": "Birth",
+      "year": "1976",
+      "text": "Cornelius Griffin, American football player"
+    },
+    {
+      "type": "Birth",
+      "year": "1985",
+      "text": "Marcus Williams, American basketball player"
     },
     {
       "type": "Event",
-      "year": "1964",
-      "text": "Vietnam War: U.S. President Lyndon B. Johnson and his top-ranking advisers meet to discuss plans to bomb North Vietnam."
+      "year": "1944",
+      "text": "Greek Civil War: Fighting breaks out in Athens between the ELAS and government forces supported by the British Army."
     },
     {
       "type": "Event",
-      "year": "1941",
-      "text": "World War II: Emperor Hirohito of Japan gives his tacit approval to the decision of the imperial council to initiate war against the United States."
+      "year": "1989",
+      "text": "In a meeting off the coast of Malta, U.S. President George H. W. Bush and Soviet General Secretary Mikhail Gorbachev release statements indicating that the Cold War between NATO and the Warsaw Pact may be coming to an end."
+    },
+    {
+      "type": "Event",
+      "year": "2007",
+      "text": "Winter storms cause the Chehalis River to flood many cities in Lewis County, Washington, and close a 32-kilometre (20 mi) portion of Interstate 5 for several days. At least eight deaths and billions of dollars in damages are blamed on the floods."
+    },
+    {
+      "type": "Birth",
+      "year": "1899",
+      "text": "Howard Kinsey, American tennis player (died 1966)"
+    },
+    {
+      "type": "Birth",
+      "year": "1969",
+      "text": "Hal Steinbrenner, American businessman"
+    },
+    {
+      "type": "Birth",
+      "year": "1957",
+      "text": "Maxim Korobov, Russian businessman and politician"
+    },
+    {
+      "type": "Event",
+      "year": "1992",
+      "text": "A test engineer for Sema Group uses a personal computer to send the world's first text message via the Vodafone network to the phone of a colleague."
+    },
+    {
+      "type": "Event",
+      "year": "1929",
+      "text": "President Herbert Hoover delivers his first State of the Union message to Congress. It is presented in the form of a written message rather than a speech."
+    },
+    {
+      "type": "Event",
+      "year": "1799",
+      "text": "War of the Second Coalition: Battle of Wiesloch: Austrian Lieutenant Field Marshal Anton Sztáray defeats the French at Wiesloch."
+    },
+    {
+      "type": "Event",
+      "year": "1775",
+      "text": "American Revolution: USS Alfred becomes the first vessel to fly the Continental Union Flag (precursor to the \"Stars and Stripes\"); the flag is hoisted by John Paul Jones."
+    },
+    {
+      "type": "Birth",
+      "year": "1977",
+      "text": "Yelena Zadorozhnaya, Russian runner"
+    },
+    {
+      "type": "Event",
+      "year": "2022",
+      "text": "Massive power outage after Moore County substation attack that leaves 45,000 people without power for five days, leading to an FBI probe."
+    },
+    {
+      "type": "Event",
+      "year": "1982",
+      "text": "A soil sample is taken from Times Beach, Missouri, that will be found to contain 300 times the safe level of dioxin."
     },
     {
       "type": "Birth",
       "year": "1944",
-      "text": "John Densmore, American drummer and songwriter"
-    },
-    {
-      "type": "Birth",
-      "year": "1967",
-      "text": "Nestor Carbonell, American actor"
+      "text": "António Variações, Portuguese musician (died 1984)"
     },
     {
       "type": "Event",
-      "year": "1824",
-      "text": "United States presidential election: Since no candidate received a majority of the total electoral college votes in the election, the United States House of Representatives is given the task of deciding the winner in accordance with the Twelfth Amendment to the United States Constitution."
+      "year": "1984",
+      "text": "Bhopal disaster: A methyl isocyanate leak from a Union Carbide pesticide plant in Bhopal, India, kills more than 3,800 people outright and injures 150,000–600,000 others (some 6,000 of whom later died from their injuries) in one of the worst industrial disasters in history."
     },
     {
       "type": "Event",
-      "year": "1989",
-      "text": "Philippine coup attempt: The right-wing military rebel Reform the Armed Forces Movement attempts to oust Philippine President Corazon Aquino in a failed bloody coup d'état."
-    },
-    {
-      "type": "Birth",
-      "year": "1924",
-      "text": "Masao Horiba, Japanese businessman, founded Horiba (died 2015)"
+      "year": "1800",
+      "text": "United States presidential election: The Electoral College casts votes for president and vice president that result in a tie between Thomas Jefferson and Aaron Burr."
     },
     {
       "type": "Event",
-      "year": "1924",
-      "text": "The National Hockey League's first United States–based franchise, the Boston Bruins, plays their first game in league play at home, at the still-extant Boston Arena indoor hockey facility."
-    },
-    {
-      "type": "Event",
-      "year": "2005",
-      "text": "As a result of the merger of the Perm Oblast and the Komi-Permyak Autonomous Okrug, a new subject of the Russian Federation, the Perm Krai, was created."
-    },
-    {
-      "type": "Birth",
-      "year": "1975",
-      "text": "Isaiah \"Ikey\" Owens, American keyboard player and producer (died 2014)"
+      "year": "1904",
+      "text": "The Jovian moon Himalia is discovered by Charles Dillon Perrine at California's Lick Observatory."
     },
     {
       "type": "Birth",
       "year": "1971",
-      "text": "John Schlimm, American author and educator"
+      "text": "Vernon White, American mixed martial artist and wrestler"
     },
     {
       "type": "Birth",
-      "year": "1942",
-      "text": "John Crowley, American author and academic"
-    },
-    {
-      "type": "Birth",
-      "year": "1984",
-      "text": "Charles Michael Davis, American actor"
-    },
-    {
-      "type": "Birth",
-      "year": "1913",
-      "text": "Mary Martin, American actress and singer (died 1990)"
+      "year": "1995",
+      "text": "Julius Honka, Finnish ice hockey player"
     },
     {
       "type": "Event",
-      "year": "1989",
-      "text": "Cold War: East Germany's parliament abolishes the constitutional provision granting the Communist Party the leading role in the state."
+      "year": "1999",
+      "text": "In Worcester, Massachusetts, firefighters responded to a fire at the Worcester Cold Storage and Warehouse Co. facility, which takes the lives of six firefighters."
+    },
+    {
+      "type": "Birth",
+      "year": "1883",
+      "text": "Anton Webern, Austrian composer and conductor (died 1945)"
+    },
+    {
+      "type": "Death",
+      "year": "1752",
+      "text": "Henri-Guillaume Hamal, Walloon musician and composer (born 1685)"
     },
     {
       "type": "Event",
-      "year": "800",
-      "text": "A council is convened in the Vatican, at which Charlemagne is to judge the accusations against Pope Leo III."
+      "year": "1533",
+      "text": "Ivan IV succeeds his father Vasili III as Grand Prince of Muscovy at the age of three."
+    },
+    {
+      "type": "Birth",
+      "year": "1962",
+      "text": "Tammy Jackson, American basketball player"
+    },
+    {
+      "type": "Event",
+      "year": "1960",
+      "text": "The musical Camelot debuts at the Majestic Theatre on Broadway. It will become associated with the Kennedy administration."
+    },
+    {
+      "type": "Birth",
+      "year": "1939",
+      "text": "John Paul Sr., Dutch-American race car driver"
+    },
+    {
+      "type": "Birth",
+      "year": "1923",
+      "text": "Moyra Fraser, Australian-English actress, singer, and dancer (died 2009)"
+    },
+    {
+      "type": "Birth",
+      "year": "1983",
+      "text": "James Ihedigbo, American football player"
+    },
+    {
+      "type": "Event",
+      "year": "2005",
+      "text": "XCOR Aerospace makes the first crewed rocket aircraft delivery of U.S. Mail in Kern County, California."
+    },
+    {
+      "type": "Birth",
+      "year": "1895",
+      "text": "Anna Freud, Austrian-English psychologist and psychoanalyst (died 1982)"
+    },
+    {
+      "type": "Event",
+      "year": "1834",
+      "text": "The Zollverein (German Customs Union) begins the first regular census in Germany."
+    },
+    {
+      "type": "Birth",
+      "year": "1983",
+      "text": "Sherri DuPree, American singer-songwriter and guitarist"
+    },
+    {
+      "type": "Event",
+      "year": "1901",
+      "text": "In a State of the Union message, U.S. President Theodore Roosevelt delivers a 20,000-word report to the House of Representatives asking Congress to curb the power of trusts \"within reasonable limits\". The speech was not delivered in person."
+    },
+    {
+      "type": "Birth",
+      "year": "1987",
+      "text": "Brian Robiskie, American football player"
     }
   ],
   "source": "Wikipedia"
