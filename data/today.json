@@ -2,189 +2,9 @@
   "date": "2026-12-05",
   "items": [
     {
-      "type": "Event",
-      "year": "1408",
-      "text": "Seeking to resubjugate Muscovy, Emir Edigu of the Golden Horde reaches Moscow, burning areas around the city but failing to take the city itself."
-    },
-    {
-      "type": "Birth",
-      "year": "1988",
-      "text": "Kyle Long, American football player"
-    },
-    {
-      "type": "Event",
-      "year": "1995",
-      "text": "Sri Lankan Civil War: Sri Lanka's government announces the conquest of the Tamil stronghold of Jaffna."
-    },
-    {
-      "type": "Birth",
-      "year": "1963",
-      "text": "Carrie Hamilton, American actress and playwright (died 2002)"
-    },
-    {
-      "type": "Birth",
-      "year": "1947",
-      "text": "Jim Messina, American singer-songwriter, guitarist, and producer"
-    },
-    {
-      "type": "Event",
-      "year": "1776",
-      "text": "Phi Beta Kappa, the oldest academic honor society in the U.S., holds its first meeting at the College of William & Mary."
-    },
-    {
-      "type": "Event",
-      "year": "1847",
-      "text": "Jefferson Davis is elected to the U.S. Senate."
-    },
-    {
-      "type": "Birth",
-      "year": "1940",
-      "text": "Frank Wilson, American singer-songwriter and producer (died 2012)"
-    },
-    {
-      "type": "Birth",
-      "year": "1902",
-      "text": "Strom Thurmond, American educator, general, and politician, 103rd Governor of South Carolina (died 2003)"
-    },
-    {
-      "type": "Event",
-      "year": "1895",
-      "text": "New Haven Symphony Orchestra of Connecticut performs its first concert."
-    },
-    {
-      "type": "Event",
-      "year": "1848",
-      "text": "California Gold Rush: In a message to the United States Congress, U.S. President James K. Polk confirms that large amounts of gold had been discovered in California."
-    },
-    {
-      "type": "Birth",
-      "year": "1890",
-      "text": "Fritz Lang, Austrian-American director, producer, and screenwriter (died 1976)"
-    },
-    {
-      "type": "Event",
-      "year": "1770",
-      "text": "29th Regiment of Foot privates Hugh Montgomery and Matthew Kilroy are found guilty for the manslaughter of Crispus Attucks and Samuel Gray respectively in the Boston Massacre."
-    },
-    {
-      "type": "Event",
-      "year": "1933",
-      "text": "The Twenty-first Amendment to the United States Constitution is ratified, repealing Prohibition in the United States."
-    },
-    {
-      "type": "Event",
-      "year": "1456",
-      "text": "The first of two earthquakes measuring Mw 7.2 strikes Italy, causing extreme destruction and killing upwards of 70,000 people."
-    },
-    {
-      "type": "Event",
-      "year": "1964",
-      "text": "Lloyd J. Old discovers the first linkage between the major histocompatibility complex (MHC) and disease—mouse leukemia—opening the way for the recognition of the importance of the MHC in the immune response."
-    },
-    {
-      "type": "Birth",
-      "year": "1997",
-      "text": "Quinnen Williams, American football player"
-    },
-    {
-      "type": "Event",
-      "year": "2017",
-      "text": "The International Olympic Committee bans Russia from competing at the 2018 Winter Olympics for doping at the 2014 Winter Olympics."
-    },
-    {
       "type": "Birth",
       "year": "1959",
       "text": "Oleksandr Yaroslavsky, Ukrainian businessman"
-    },
-    {
-      "type": "Birth",
-      "year": "1896",
-      "text": "Carl Ferdinand Cori, Czech-American biochemist and pharmacologist, Nobel Prize laureate (died 1984)"
-    },
-    {
-      "type": "Event",
-      "year": "1831",
-      "text": "Former U.S. President John Quincy Adams takes his seat in the House of Representatives."
-    },
-    {
-      "type": "Birth",
-      "year": "1994",
-      "text": "Semi Ojeleye, American basketball player"
-    },
-    {
-      "type": "Birth",
-      "year": "1964",
-      "text": "Martin Vinnicombe, Australian cyclist"
-    },
-    {
-      "type": "Birth",
-      "year": "1971",
-      "text": "Karl-Theodor zu Guttenberg, German businessman and politician, German Federal Minister of Defence"
-    },
-    {
-      "type": "Birth",
-      "year": "1932",
-      "text": "Little Richard, American singer-songwriter, pianist, and actor (died 2020)"
-    },
-    {
-      "type": "Event",
-      "year": "2007",
-      "text": "Westroads Mall shooting: Nineteen-year-old Robert A. Hawkins kills nine people, including himself, with a WASR-10 at a Von Maur department store in Omaha, Nebraska."
-    },
-    {
-      "type": "Birth",
-      "year": "1948",
-      "text": "Denise Drysdale, Australian television host and actress"
-    },
-    {
-      "type": "Event",
-      "year": "1921",
-      "text": "The Football Association bans women's football in England from league grounds, a ban that stays in place for 50 years."
-    },
-    {
-      "type": "Birth",
-      "year": "1975",
-      "text": "Paula Patton, American actress"
-    },
-    {
-      "type": "Birth",
-      "year": "1901",
-      "text": "Walt Disney, American animator, director, producer, and screenwriter, co-founded The Walt Disney Company (died 1966)"
-    },
-    {
-      "type": "Birth",
-      "year": "1912",
-      "text": "Kate Simon, American travel writer (died 1990)"
-    },
-    {
-      "type": "Birth",
-      "year": "1922",
-      "text": "Casey Ribicoff, American philanthropist (died 2011)"
-    },
-    {
-      "type": "Death",
-      "year": "2007",
-      "text": "Andrew Imbrie, American composer and academic (born 1921)"
-    },
-    {
-      "type": "Birth",
-      "year": "1972",
-      "text": "Duane Ross, American hurdler and coach"
-    },
-    {
-      "type": "Event",
-      "year": "1935",
-      "text": "Mary McLeod Bethune founds the National Council of Negro Women in New York City."
-    },
-    {
-      "type": "Birth",
-      "year": "1986",
-      "text": "Justin Smoak, American baseball player"
-    },
-    {
-      "type": "Event",
-      "year": "1484",
-      "text": "Pope Innocent VIII issues the Summis desiderantes affectibus, a papal bull that deputizes Heinrich Kramer and Jacob Sprenger as inquisitors to root out alleged witchcraft in Germany."
     },
     {
       "type": "Birth",
@@ -192,94 +12,14 @@
       "text": "Boris Ignatyev, Russian footballer and manager (died 2026)"
     },
     {
-      "type": "Birth",
-      "year": "1968",
-      "text": "Margaret Cho, American comedian, actress, producer, and screenwriter"
-    },
-    {
-      "type": "Birth",
-      "year": "1979",
-      "text": "Nick Stahl, American actor"
-    },
-    {
-      "type": "Birth",
-      "year": "1940",
-      "text": "Tony Crafter, Australian cricket umpire"
-    },
-    {
-      "type": "Birth",
-      "year": "1935",
-      "text": "Yury Vlasov, Ukrainian-Russian weightlifter and politician (died 2021)"
+      "type": "Event",
+      "year": "1484",
+      "text": "Pope Innocent VIII issues the Summis desiderantes affectibus, a papal bull that deputizes Heinrich Kramer and Jacob Sprenger as inquisitors to root out alleged witchcraft in Germany."
     },
     {
       "type": "Event",
-      "year": "1936",
-      "text": "The Soviet Union adopts a new constitution and the Kirghiz Soviet Socialist Republic is established as a full Union Republic of the USSR."
-    },
-    {
-      "type": "Birth",
-      "year": "1974",
-      "text": "Brian Lewis, American sprinter"
-    },
-    {
-      "type": "Birth",
-      "year": "1912",
-      "text": "Sonny Boy Williamson II, American singer-songwriter and harmonica player (died 1965)"
-    },
-    {
-      "type": "Event",
-      "year": "1757",
-      "text": "Seven Years' War: Battle of Leuthen: Frederick II of Prussia leads Prussian forces to a decisive victory over Austrian forces under Prince Charles Alexander of Lorraine."
-    },
-    {
-      "type": "Event",
-      "year": "1955",
-      "text": "The Civil Rights Movement:  the Montgomery bus boycott begins, led by E. D. Nixon and Rosa Parks."
-    },
-    {
-      "type": "Event",
-      "year": "1775",
-      "text": "At Fort Ticonderoga, Henry Knox begins his historic transport of artillery to Cambridge, Massachusetts."
-    },
-    {
-      "type": "Birth",
-      "year": "1935",
-      "text": "Calvin Trillin, American novelist, humorist, and journalist"
-    },
-    {
-      "type": "Death",
-      "year": "1977",
-      "text": "Katherine Milhous, American author and illustrator (born 1894)"
-    },
-    {
-      "type": "Death",
-      "year": "1961",
-      "text": "Emil Fuchs, German-American lawyer and businessman (born 1878)"
-    },
-    {
-      "type": "Event",
-      "year": "1955",
-      "text": "The American Federation of Labor and the Congress of Industrial Organizations merge and form the AFL–CIO."
-    },
-    {
-      "type": "Birth",
-      "year": "1965",
-      "text": "John Rzeznik, American singer-songwriter, guitarist, and producer"
-    },
-    {
-      "type": "Birth",
-      "year": "1989",
-      "text": "Jurrell Casey, American football player"
-    },
-    {
-      "type": "Birth",
-      "year": "1960",
-      "text": "Jack Russell, American singer-songwriter and producer (died 2024)"
-    },
-    {
-      "type": "Birth",
-      "year": "1910",
-      "text": "Abraham Polonsky, American director and screenwriter (died 1999)"
+      "year": "2017",
+      "text": "The International Olympic Committee bans Russia from competing at the 2018 Winter Olympics for doping at the 2014 Winter Olympics."
     },
     {
       "type": "Event",
@@ -288,8 +28,268 @@
     },
     {
       "type": "Birth",
-      "year": "1960",
-      "text": "Osvaldo Golijov, Argentinian-American composer and educator"
+      "year": "1975",
+      "text": "Paula Patton, American actress"
+    },
+    {
+      "type": "Birth",
+      "year": "1921",
+      "text": "Alvy Moore, American actor and producer (died 1997)"
+    },
+    {
+      "type": "Birth",
+      "year": "1968",
+      "text": "Lydia Millet, American novelist"
+    },
+    {
+      "type": "Birth",
+      "year": "1972",
+      "text": "Cliff Floyd, American baseball player and sportscaster"
+    },
+    {
+      "type": "Birth",
+      "year": "1971",
+      "text": "Kali Rocha, American actress"
+    },
+    {
+      "type": "Birth",
+      "year": "1914",
+      "text": "Helen Dettweiler, American golfer (died 1990)"
+    },
+    {
+      "type": "Birth",
+      "year": "1951",
+      "text": "Anne-Mie van Kerckhoven, Belgian painter and illustrator"
+    },
+    {
+      "type": "Birth",
+      "year": "1912",
+      "text": "Sonny Boy Williamson II, American singer-songwriter and harmonica player (died 1965)"
+    },
+    {
+      "type": "Birth",
+      "year": "1932",
+      "text": "Little Richard, American singer-songwriter, pianist, and actor (died 2020)"
+    },
+    {
+      "type": "Event",
+      "year": "1831",
+      "text": "Former U.S. President John Quincy Adams takes his seat in the House of Representatives."
+    },
+    {
+      "type": "Birth",
+      "year": "1969",
+      "text": "Morgan J. Freeman, American director, producer, and screenwriter"
+    },
+    {
+      "type": "Birth",
+      "year": "1991",
+      "text": "Cam Fowler, Canadian-American ice hockey player"
+    },
+    {
+      "type": "Event",
+      "year": "1995",
+      "text": "Sri Lankan Civil War: Sri Lanka's government announces the conquest of the Tamil stronghold of Jaffna."
+    },
+    {
+      "type": "Event",
+      "year": "1933",
+      "text": "The Twenty-first Amendment to the United States Constitution is ratified, repealing Prohibition in the United States."
+    },
+    {
+      "type": "Birth",
+      "year": "1962",
+      "text": "Pablo Morales, American swimmer and coach"
+    },
+    {
+      "type": "Event",
+      "year": "1964",
+      "text": "Lloyd J. Old discovers the first linkage between the major histocompatibility complex (MHC) and disease—mouse leukemia—opening the way for the recognition of the importance of the MHC in the immune response."
+    },
+    {
+      "type": "Event",
+      "year": "1935",
+      "text": "Mary McLeod Bethune founds the National Council of Negro Women in New York City."
+    },
+    {
+      "type": "Birth",
+      "year": "1988",
+      "text": "Tina Charles, American basketball player"
+    },
+    {
+      "type": "Birth",
+      "year": "1896",
+      "text": "Ann Nolan Clark, American historian, author, and educator (died 1995)"
+    },
+    {
+      "type": "Event",
+      "year": "1848",
+      "text": "California Gold Rush: In a message to the United States Congress, U.S. President James K. Polk confirms that large amounts of gold had been discovered in California."
+    },
+    {
+      "type": "Birth",
+      "year": "1901",
+      "text": "Walt Disney, American animator, director, producer, and screenwriter, co-founded The Walt Disney Company (died 1966)"
+    },
+    {
+      "type": "Event",
+      "year": "2007",
+      "text": "Westroads Mall shooting: Nineteen-year-old Robert A. Hawkins kills nine people, including himself, with a WASR-10 at a Von Maur department store in Omaha, Nebraska."
+    },
+    {
+      "type": "Event",
+      "year": "1775",
+      "text": "At Fort Ticonderoga, Henry Knox begins his historic transport of artillery to Cambridge, Massachusetts."
+    },
+    {
+      "type": "Birth",
+      "year": "1985",
+      "text": "Josh Smith, American basketball player"
+    },
+    {
+      "type": "Birth",
+      "year": "1930",
+      "text": "Yi-Fu Tuan, Chinese-American geographer (died 2022)"
+    },
+    {
+      "type": "Birth",
+      "year": "1907",
+      "text": "Giuseppe Occhialini, Italian-French physicist and academic (died 1993)"
+    },
+    {
+      "type": "Event",
+      "year": "1921",
+      "text": "The Football Association bans women's football in England from league grounds, a ban that stays in place for 50 years."
+    },
+    {
+      "type": "Birth",
+      "year": "1890",
+      "text": "David Bomberg, English painter, illustrator, and academic (died 1957)"
+    },
+    {
+      "type": "Birth",
+      "year": "1897",
+      "text": "Nunnally Johnson, American director, producer, and screenwriter (died 1977)"
+    },
+    {
+      "type": "Birth",
+      "year": "1951",
+      "text": "Morgan Brittany, American actress"
+    },
+    {
+      "type": "Event",
+      "year": "1847",
+      "text": "Jefferson Davis is elected to the U.S. Senate."
+    },
+    {
+      "type": "Death",
+      "year": "1977",
+      "text": "Aleksandr Vasilevsky, Russian marshal and politician, Minister of Defence for the Soviet Union (born 1895)"
+    },
+    {
+      "type": "Birth",
+      "year": "1988",
+      "text": "Ross Bagley, American actor"
+    },
+    {
+      "type": "Death",
+      "year": "1968",
+      "text": "Fred Clark, American actor (born 1914)"
+    },
+    {
+      "type": "Birth",
+      "year": "1935",
+      "text": "Calvin Trillin, American novelist, humorist, and journalist"
+    },
+    {
+      "type": "Birth",
+      "year": "1932",
+      "text": "Sheldon Glashow, American physicist and academic, Nobel Prize laureate"
+    },
+    {
+      "type": "Event",
+      "year": "1408",
+      "text": "Seeking to resubjugate Muscovy, Emir Edigu of the Golden Horde reaches Moscow, burning areas around the city but failing to take the city itself."
+    },
+    {
+      "type": "Birth",
+      "year": "1982",
+      "text": "Eddy Curry, American basketball player"
+    },
+    {
+      "type": "Birth",
+      "year": "1957",
+      "text": "Art Monk, American football player"
+    },
+    {
+      "type": "Birth",
+      "year": "1922",
+      "text": "Casey Ribicoff, American philanthropist (died 2011)"
+    },
+    {
+      "type": "Event",
+      "year": "1456",
+      "text": "The first of two earthquakes measuring Mw 7.2 strikes Italy, causing extreme destruction and killing upwards of 70,000 people."
+    },
+    {
+      "type": "Event",
+      "year": "1955",
+      "text": "The Civil Rights Movement:  the Montgomery bus boycott begins, led by E. D. Nixon and Rosa Parks."
+    },
+    {
+      "type": "Death",
+      "year": "1995",
+      "text": "L. B. Cole, American illustrator and publisher (born 1918)"
+    },
+    {
+      "type": "Event",
+      "year": "1955",
+      "text": "The American Federation of Labor and the Congress of Industrial Organizations merge and form the AFL–CIO."
+    },
+    {
+      "type": "Event",
+      "year": "1770",
+      "text": "29th Regiment of Foot privates Hugh Montgomery and Matthew Kilroy are found guilty for the manslaughter of Crispus Attucks and Samuel Gray respectively in the Boston Massacre."
+    },
+    {
+      "type": "Event",
+      "year": "1776",
+      "text": "Phi Beta Kappa, the oldest academic honor society in the U.S., holds its first meeting at the College of William & Mary."
+    },
+    {
+      "type": "Birth",
+      "year": "1985",
+      "text": "Frankie Muniz, American actor, drummer, and race car driver"
+    },
+    {
+      "type": "Birth",
+      "year": "1997",
+      "text": "Maddie Poppe, American singer-songwriter and musician"
+    },
+    {
+      "type": "Birth",
+      "year": "1989",
+      "text": "Jurrell Casey, American football player"
+    },
+    {
+      "type": "Event",
+      "year": "1895",
+      "text": "New Haven Symphony Orchestra of Connecticut performs its first concert."
+    },
+    {
+      "type": "Event",
+      "year": "1936",
+      "text": "The Soviet Union adopts a new constitution and the Kirghiz Soviet Socialist Republic is established as a full Union Republic of the USSR."
+    },
+    {
+      "type": "Event",
+      "year": "1757",
+      "text": "Seven Years' War: Battle of Leuthen: Frederick II of Prussia leads Prussian forces to a decisive victory over Austrian forces under Prince Charles Alexander of Lorraine."
+    },
+    {
+      "type": "Birth",
+      "year": "1890",
+      "text": "Fritz Lang, Austrian-American director, producer, and screenwriter (died 1976)"
     },
     {
       "type": "Birth",
@@ -298,8 +298,8 @@
     },
     {
       "type": "Birth",
-      "year": "1949",
-      "text": "David Manning, English civil servant and diplomat, British Ambassador to the United States"
+      "year": "1905",
+      "text": "Otto Preminger, Austrian-American actor, director, and producer (died 1986)"
     }
   ],
   "source": "Wikipedia"
