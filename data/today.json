@@ -2,104 +2,29 @@
   "date": "2026-12-06",
   "items": [
     {
-      "type": "Event",
-      "year": "1992",
-      "text": "The Babri Masjid in Ayodhya, India, is demolished, leading to widespread riots causing the death of over 1,500 people."
+      "type": "Birth",
+      "year": "1954",
+      "text": "Chris Stamey, American singer-songwriter, musician, and music producer"
     },
     {
       "type": "Birth",
-      "year": "1949",
-      "text": "Doug Marlette, American author and cartoonist (died 2007)"
+      "year": "1953",
+      "text": "Tom Hulce, American actor"
     },
     {
       "type": "Birth",
-      "year": "1982",
-      "text": "Robbie Gould, American football player"
-    },
-    {
-      "type": "Event",
-      "year": "2015",
-      "text": "Venezuelan parliamentary election: For the first time in 17 years, the United Socialist Party of Venezuela loses its majority in parliament."
+      "year": "1990",
+      "text": "Tamira Paszek, Austrian tennis player"
     },
     {
       "type": "Birth",
-      "year": "1909",
-      "text": "Alan McGilvray, Australian cricketer and sportscaster (died 1996)"
-    },
-    {
-      "type": "Event",
-      "year": "2006",
-      "text": "NASA reveals photographs taken by Mars Global Surveyor suggesting the presence of liquid water on Mars."
+      "year": "1922",
+      "text": "Benjamin A. Gilman, American soldier and politician (died 2016)"
     },
     {
       "type": "Birth",
-      "year": "1942",
-      "text": "Robb Royer, American guitarist, keyboard player, and songwriter"
-    },
-    {
-      "type": "Event",
-      "year": "1912",
-      "text": "The Nefertiti Bust is discovered."
-    },
-    {
-      "type": "Event",
-      "year": "1884",
-      "text": "The Washington Monument in Washington, D.C., is completed."
-    },
-    {
-      "type": "Birth",
-      "year": "1962",
-      "text": "Janine Turner, American actress"
-    },
-    {
-      "type": "Event",
-      "year": "1907",
-      "text": "A coal mine explosion at Monongah, West Virginia, kills 362 workers."
-    },
-    {
-      "type": "Event",
       "year": "1967",
-      "text": "Adrian Kantrowitz performs the first human heart transplant in the United States."
-    },
-    {
-      "type": "Event",
-      "year": "1999",
-      "text": "A&M Records, Inc. v. Napster, Inc.: The Recording Industry Association of America sues the peer-to-peer file-sharing service Napster, alleging copyright infringement."
-    },
-    {
-      "type": "Event",
-      "year": "1995",
-      "text": "The United States Food and Drug Administration approves Saquinavir, the first protease inhibitor to treat HIV/AIDS. Within 2 years of its approval, annual deaths from AIDS in the United States fall from over 50,000 to approximately 18,000."
-    },
-    {
-      "type": "Death",
-      "year": "2005",
-      "text": "William P. Yarborough, American general (born 1912)"
-    },
-    {
-      "type": "Birth",
-      "year": "1982",
-      "text": "Aaron Sandilands, Australian footballer"
-    },
-    {
-      "type": "Event",
-      "year": "1998",
-      "text": "in Venezuela, Hugo Chávez is victorious in presidential elections."
-    },
-    {
-      "type": "Birth",
-      "year": "1904",
-      "text": "Ève Curie, French-American journalist and pianist (died 2007)"
-    },
-    {
-      "type": "Event",
-      "year": "1973",
-      "text": "The Twenty-fifth Amendment: The United States House of Representatives votes 387–35 to confirm Gerald Ford as Vice President of the United States. (On November 27, the Senate confirmed him 92–3.)"
-    },
-    {
-      "type": "Event",
-      "year": "1939",
-      "text": "Winter War: The Red Army's advance on the Karelian Isthmus is stopped by Finns at the Mannerheim Line during the Battle of Taipale."
+      "text": "Helen Greiner, American businesswoman and engineer"
     },
     {
       "type": "Event",
@@ -108,48 +33,58 @@
     },
     {
       "type": "Birth",
-      "year": "1936",
-      "text": "David Ossman, American writer and comedian"
+      "year": "1955",
+      "text": "Steven Wright, American actor, comedian, and screenwriter"
     },
     {
       "type": "Birth",
-      "year": "1949",
-      "text": "Linda Creed, American singer-songwriter (died 1986)"
+      "year": "1903",
+      "text": "Tony Lazzeri, American baseball player and manager (died 1946)"
     },
     {
       "type": "Birth",
-      "year": "1916",
-      "text": "Yekaterina Budanova, Russian captain and pilot (died 1943)"
+      "year": "1942",
+      "text": "Robb Royer, American guitarist, keyboard player, and songwriter"
     },
     {
       "type": "Birth",
-      "year": "1988",
-      "text": "Adam Eaton, American baseball player"
-    },
-    {
-      "type": "Birth",
-      "year": "1913",
-      "text": "Karl Haas, German-American pianist, conductor, and radio host (died 2005)"
-    },
-    {
-      "type": "Birth",
-      "year": "1953",
-      "text": "Tom Hulce, American actor"
+      "year": "1972",
+      "text": "Heather Mizeur, American lawyer and politician"
     },
     {
       "type": "Event",
-      "year": "1957",
-      "text": "Project Vanguard: A launchpad explosion of Vanguard TV3 thwarts the first United States attempt to launch a satellite into Earth orbit."
+      "year": "2015",
+      "text": "Venezuelan parliamentary election: For the first time in 17 years, the United Socialist Party of Venezuela loses its majority in parliament."
     },
     {
       "type": "Birth",
-      "year": "1917",
-      "text": "Dean Hess, American minister and colonel (died 2015)"
+      "year": "1968",
+      "text": "Karl Ove Knausgård, Norwegian author"
     },
     {
       "type": "Birth",
-      "year": "1995",
-      "text": "A Boogie wit da Hoodie, American rapper and singer-songwriter"
+      "year": "1982",
+      "text": "Susie Wolff, Scottish race car driver"
+    },
+    {
+      "type": "Birth",
+      "year": "1933",
+      "text": "Donald J. Kutyna, American general"
+    },
+    {
+      "type": "Birth",
+      "year": "1991",
+      "text": "Rachel Jarry, Australian basketball player"
+    },
+    {
+      "type": "Birth",
+      "year": "1929",
+      "text": "Nikolaus Harnoncourt, German-Austrian cellist and conductor (died 2016)"
+    },
+    {
+      "type": "Event",
+      "year": "1865",
+      "text": "Georgia ratifies the 13th Amendment to the U.S. Constitution."
     },
     {
       "type": "Event",
@@ -158,83 +93,8 @@
     },
     {
       "type": "Birth",
-      "year": "1900",
-      "text": "Agnes Moorehead, American actress (died 1974)"
-    },
-    {
-      "type": "Birth",
-      "year": "1992",
-      "text": "Johnny Manziel, American football player"
-    },
-    {
-      "type": "Event",
-      "year": "1917",
-      "text": "World War I: USS Jacob Jones is the first American destroyer to be sunk by enemy action when it is torpedoed by German submarine SM U-53."
-    },
-    {
-      "type": "Event",
-      "year": "2017",
-      "text": "Donald Trump's administration officially announces the recognition of Jerusalem as the capital of Israel."
-    },
-    {
-      "type": "Event",
-      "year": "1882",
-      "text": "Transit of Venus, second and last of the 19th century."
-    },
-    {
-      "type": "Death",
-      "year": "2014",
-      "text": "Jimmy Del Ray, American wrestler and manager (born 1962)"
-    },
-    {
-      "type": "Birth",
-      "year": "1908",
-      "text": "Herta Freitag, Austrian-American mathematician (died 2000)"
-    },
-    {
-      "type": "Birth",
-      "year": "1919",
-      "text": "Skippy Baxter, Canadian-American figure skater and coach (died 2012)"
-    },
-    {
-      "type": "Event",
-      "year": "1865",
-      "text": "Georgia ratifies the 13th Amendment to the U.S. Constitution."
-    },
-    {
-      "type": "Birth",
-      "year": "1979",
-      "text": "Tim Cahill, Australian footballer"
-    },
-    {
-      "type": "Birth",
-      "year": "1905",
-      "text": "Elizabeth Yates, American journalist and author (died 2001)"
-    },
-    {
-      "type": "Birth",
-      "year": "1947",
-      "text": "Miroslav Vitouš, Czech-American bassist and songwriter"
-    },
-    {
-      "type": "Birth",
-      "year": "1985",
-      "text": "Shannon Bobbitt, American basketball player"
-    },
-    {
-      "type": "Birth",
-      "year": "1909",
-      "text": "Rulon Jeffs, American religious leader (died 2002)"
-    },
-    {
-      "type": "Death",
-      "year": "1918",
-      "text": "Alexander Dianin, Russian chemist (born 1851)"
-    },
-    {
-      "type": "Birth",
-      "year": "1980",
-      "text": "Danielle Downey, American golfer and coach (died 2014)"
+      "year": "1907",
+      "text": "John Barkley Rosser Sr., American logician (died 1989)"
     },
     {
       "type": "Event",
@@ -242,19 +102,109 @@
       "text": "In United States v. One Book Called Ulysses Judge John M. Woolsey rules that James Joyce's novel Ulysses is not obscene despite coarse language and sexual content, a leading decision affirming free expression."
     },
     {
-      "type": "Event",
-      "year": "1917",
-      "text": "Halifax Explosion: A munitions explosion near Halifax, Nova Scotia kills more than 1,900 people in the largest artificial explosion up to that time."
+      "type": "Death",
+      "year": "2013",
+      "text": "M. K. Turk, American basketball player and coach (born 1942)"
     },
     {
       "type": "Birth",
-      "year": "1961",
-      "text": "Jonathan Melvoin, American musician (died 1996)"
+      "year": "1919",
+      "text": "Skippy Baxter, Canadian-American figure skater and coach (died 2012)"
+    },
+    {
+      "type": "Birth",
+      "year": "1956",
+      "text": "Randy Rhoads, American guitarist, songwriter, and producer (died 1982)"
+    },
+    {
+      "type": "Birth",
+      "year": "1957",
+      "text": "Bill Hanzlik, American basketball player and coach"
+    },
+    {
+      "type": "Birth",
+      "year": "1993",
+      "text": "Tautau Moga, Australian-Samoan rugby league player"
+    },
+    {
+      "type": "Event",
+      "year": "1648",
+      "text": "Pride's Purge removes royalist sympathizers from Parliament so that the High Court of Justice could put the King on trial."
+    },
+    {
+      "type": "Event",
+      "year": "1904",
+      "text": "Theodore Roosevelt articulated his \"Corollary\" to the Monroe Doctrine, stating that the U.S. would intervene in the Western Hemisphere should Latin American governments prove incapable or unstable."
+    },
+    {
+      "type": "Event",
+      "year": "1999",
+      "text": "A&M Records, Inc. v. Napster, Inc.: The Recording Industry Association of America sues the peer-to-peer file-sharing service Napster, alleging copyright infringement."
+    },
+    {
+      "type": "Event",
+      "year": "1939",
+      "text": "Winter War: The Red Army's advance on the Karelian Isthmus is stopped by Finns at the Mannerheim Line during the Battle of Taipale."
+    },
+    {
+      "type": "Death",
+      "year": "1980",
+      "text": "Charles Deutsch, French engineer and businessman, co-founded DB (born 1911)"
+    },
+    {
+      "type": "Event",
+      "year": "1967",
+      "text": "Adrian Kantrowitz performs the first human heart transplant in the United States."
+    },
+    {
+      "type": "Birth",
+      "year": "1917",
+      "text": "Dean Hess, American minister and colonel (died 2015)"
+    },
+    {
+      "type": "Birth",
+      "year": "1942",
+      "text": "Peter Handke, Austrian author and playwright, Nobel Prize laureate"
     },
     {
       "type": "Event",
       "year": "1790",
       "text": "The U.S. Congress moves from New York City to Philadelphia."
+    },
+    {
+      "type": "Birth",
+      "year": "1900",
+      "text": "Agnes Moorehead, American actress (died 1974)"
+    },
+    {
+      "type": "Birth",
+      "year": "1938",
+      "text": "Patrick Bauchau, Belgian-American actor"
+    },
+    {
+      "type": "Birth",
+      "year": "1971",
+      "text": "Craig Brewer, American director, producer, and screenwriter"
+    },
+    {
+      "type": "Event",
+      "year": "1992",
+      "text": "The Babri Masjid in Ayodhya, India, is demolished, leading to widespread riots causing the death of over 1,500 people."
+    },
+    {
+      "type": "Event",
+      "year": "1917",
+      "text": "World War I: USS Jacob Jones is the first American destroyer to be sunk by enemy action when it is torpedoed by German submarine SM U-53."
+    },
+    {
+      "type": "Birth",
+      "year": "1955",
+      "text": "Graeme Hughes, Australian cricketer, rugby league player, and sportscaster"
+    },
+    {
+      "type": "Death",
+      "year": "1305",
+      "text": "Maximus, Metropolitan of Kyiv"
     },
     {
       "type": "Event",
@@ -267,39 +217,89 @@
       "text": "After exploring the island of Cuba (which he had mistaken for Japan) for gold, Christopher Columbus lands on an island he names Hispaniola."
     },
     {
-      "type": "Event",
-      "year": "1904",
-      "text": "Theodore Roosevelt articulated his \"Corollary\" to the Monroe Doctrine, stating that the U.S. would intervene in the Western Hemisphere should Latin American governments prove incapable or unstable."
-    },
-    {
       "type": "Birth",
       "year": "1917",
       "text": "Irv Robbins, Canadian-American businessman, co-founded Baskin-Robbins (died 2008)"
     },
     {
       "type": "Event",
-      "year": "1648",
-      "text": "Pride's Purge removes royalist sympathizers from Parliament so that the High Court of Justice could put the King on trial."
+      "year": "1998",
+      "text": "in Venezuela, Hugo Chávez is victorious in presidential elections."
+    },
+    {
+      "type": "Event",
+      "year": "1957",
+      "text": "Project Vanguard: A launchpad explosion of Vanguard TV3 thwarts the first United States attempt to launch a satellite into Earth orbit."
+    },
+    {
+      "type": "Event",
+      "year": "1917",
+      "text": "Halifax Explosion: A munitions explosion near Halifax, Nova Scotia kills more than 1,900 people in the largest artificial explosion up to that time."
+    },
+    {
+      "type": "Event",
+      "year": "2006",
+      "text": "NASA reveals photographs taken by Mars Global Surveyor suggesting the presence of liquid water on Mars."
     },
     {
       "type": "Birth",
-      "year": "1952",
-      "text": "Shio Satō, Japanese illustrator (died 2010)"
+      "year": "1941",
+      "text": "Richard Speck, American murderer (died 1991)"
     },
     {
       "type": "Birth",
-      "year": "1921",
-      "text": "Otto Graham, American football player and coach (died 2003)"
+      "year": "1976",
+      "text": "Lindsay Price, American actress"
+    },
+    {
+      "type": "Event",
+      "year": "1973",
+      "text": "The Twenty-fifth Amendment: The United States House of Representatives votes 387–35 to confirm Gerald Ford as Vice President of the United States. (On November 27, the Senate confirmed him 92–3.)"
+    },
+    {
+      "type": "Event",
+      "year": "2017",
+      "text": "Donald Trump's administration officially announces the recognition of Jerusalem as the capital of Israel."
     },
     {
       "type": "Birth",
-      "year": "1971",
-      "text": "Ryan White, American activist (died 1990)"
+      "year": "1988",
+      "text": "Adam Eaton, American baseball player"
     },
     {
       "type": "Event",
       "year": "1978",
       "text": "Spain ratifies the Spanish Constitution of 1978 in a referendum."
+    },
+    {
+      "type": "Event",
+      "year": "1882",
+      "text": "Transit of Venus, second and last of the 19th century."
+    },
+    {
+      "type": "Event",
+      "year": "1995",
+      "text": "The United States Food and Drug Administration approves Saquinavir, the first protease inhibitor to treat HIV/AIDS. Within 2 years of its approval, annual deaths from AIDS in the United States fall from over 50,000 to approximately 18,000."
+    },
+    {
+      "type": "Event",
+      "year": "1912",
+      "text": "The Nefertiti Bust is discovered."
+    },
+    {
+      "type": "Birth",
+      "year": "1962",
+      "text": "Janine Turner, American actress"
+    },
+    {
+      "type": "Event",
+      "year": "1884",
+      "text": "The Washington Monument in Washington, D.C., is completed."
+    },
+    {
+      "type": "Event",
+      "year": "1907",
+      "text": "A coal mine explosion at Monongah, West Virginia, kills 362 workers."
     }
   ],
   "source": "Wikipedia"
