@@ -2,14 +2,9 @@
   "date": "2026-12-07",
   "items": [
     {
-      "type": "Birth",
-      "year": "1942",
-      "text": "Alex Johnson, American baseball player (died 2015)"
-    },
-    {
-      "type": "Birth",
-      "year": "1958",
-      "text": "Rick Rude, American wrestler and sportscaster (died 1999)"
+      "type": "Event",
+      "year": "1987",
+      "text": "Pacific Southwest Airlines Flight 1771, a British Aerospace 146-200A, crashes near Paso Robles, California, killing all 43 on board, after a disgruntled passenger shoots his ex-boss traveling on the flight, then shoots both pilots and steers the plane into the ground."
     },
     {
       "type": "Birth",
@@ -17,14 +12,54 @@
       "text": "Susan Collins, American politician"
     },
     {
+      "type": "Birth",
+      "year": "1963",
+      "text": "Katsuya Terada, Japanese illustrator"
+    },
+    {
       "type": "Event",
-      "year": "2003",
-      "text": "The Conservative Party of Canada is officially registered, following the merger of the Canadian Alliance and the Progressive Conservative Party of Canada."
+      "year": "1932",
+      "text": "German-born Swiss physicist Albert Einstein is granted an American visa."
+    },
+    {
+      "type": "Event",
+      "year": "1936",
+      "text": "Australian cricketer Jack Fingleton becomes the first player to score centuries in four consecutive Test innings."
     },
     {
       "type": "Birth",
-      "year": "1888",
-      "text": "Hamilton Fish III, American captain and politician (died 1991)"
+      "year": "1838",
+      "text": "Thomas Bent, Australian businessman and politician, 22nd Premier of Victoria (died 1909)"
+    },
+    {
+      "type": "Birth",
+      "year": "1994",
+      "text": "Pete Alonso, American baseball player"
+    },
+    {
+      "type": "Event",
+      "year": "1982",
+      "text": "In Texas, Charles Brooks Jr., becomes the first person to be executed by lethal injection in the United States."
+    },
+    {
+      "type": "Event",
+      "year": "1946",
+      "text": "A fire at the Winecoff Hotel in Atlanta, Georgia kills 119 people, the deadliest hotel fire in U.S. history."
+    },
+    {
+      "type": "Birth",
+      "year": "2000",
+      "text": "Dane Belton, American football player"
+    },
+    {
+      "type": "Birth",
+      "year": "1942",
+      "text": "Peter Tomarken, American game show host and producer (died 2006)"
+    },
+    {
+      "type": "Event",
+      "year": "2024",
+      "text": "Battle of Damascus (2024): Syrian opposition forces enter the Rif Dimashq Governorate, reaching within 20 km of the capital Damascus."
     },
     {
       "type": "Birth",
@@ -33,18 +68,18 @@
     },
     {
       "type": "Birth",
-      "year": "1994",
-      "text": "Hunter Henry, American football player"
+      "year": "1958",
+      "text": "Rick Rude, American wrestler and sportscaster (died 1999)"
     },
     {
       "type": "Birth",
-      "year": "1999",
-      "text": "Boo Buie, American basketball player"
+      "year": "2001",
+      "text": "Jalen McMillan, American football player"
     },
     {
       "type": "Event",
-      "year": "927",
-      "text": "The Sajid emir of Adharbayjan, Yusuf ibn Abi'l-Saj is defeated and captured by the Qarmatians near Kufa."
+      "year": "1917",
+      "text": "World War I: The United States declares war on Austria-Hungary."
     },
     {
       "type": "Event",
@@ -53,18 +88,23 @@
     },
     {
       "type": "Event",
+      "year": "1703",
+      "text": "The Great Storm of 1703, the greatest windstorm ever recorded in the southern part of Great Britain, makes landfall. Winds gust up to 120 mph, and 9,000 people die."
+    },
+    {
+      "type": "Birth",
+      "year": "1972",
+      "text": "Tammy Lynn Sytch, American wrestler and manager"
+    },
+    {
+      "type": "Event",
       "year": "1963",
       "text": "Instant replay makes its debut during the Army-Navy football game in Philadelphia, Pennsylvania, United States."
     },
     {
-      "type": "Event",
-      "year": "1965",
-      "text": "Pope Paul VI and Patriarch Athenagoras I simultaneously revoke mutual excommunications that had been in place since 1054."
-    },
-    {
       "type": "Birth",
-      "year": "1810",
-      "text": "Josef Hyrtl, Hungarian-Austrian anatomist and biologist (died 1894)"
+      "year": "1915",
+      "text": "Eli Wallach, American actor (died 2014)"
     },
     {
       "type": "Event",
@@ -73,13 +113,158 @@
     },
     {
       "type": "Event",
+      "year": "927",
+      "text": "The Sajid emir of Adharbayjan, Yusuf ibn Abi'l-Saj is defeated and captured by the Qarmatians near Kufa."
+    },
+    {
+      "type": "Birth",
+      "year": "1928",
+      "text": "Mickey Thompson, American race car driver (died 1988)"
+    },
+    {
+      "type": "Event",
+      "year": "1949",
+      "text": "Chinese Civil War: The Government of the Republic of China moves from Nanjing to Taipei, Taiwan."
+    },
+    {
+      "type": "Event",
+      "year": "1842",
+      "text": "First concert of the New York Philharmonic, founded by Ureli Corelli Hill."
+    },
+    {
+      "type": "Death",
+      "year": "1985",
+      "text": "Potter Stewart, American soldier and jurist (born 1915)"
+    },
+    {
+      "type": "Event",
+      "year": "2003",
+      "text": "The Conservative Party of Canada is officially registered, following the merger of the Canadian Alliance and the Progressive Conservative Party of Canada."
+    },
+    {
+      "type": "Event",
+      "year": "1962",
+      "text": "Prince Rainier III of Monaco revises the principality's constitution, devolving some of his power to advisory and legislative councils."
+    },
+    {
+      "type": "Event",
+      "year": "574",
+      "text": "Byzantine Emperor Justin II, suffering recurring seizures of insanity, adopts his general Tiberius and proclaims him as Caesar."
+    },
+    {
+      "type": "Birth",
+      "year": "1954",
+      "text": "Mary Fallin, American businesswoman and politician, 27th Governor of Oklahoma"
+    },
+    {
+      "type": "Event",
+      "year": "1965",
+      "text": "Pope Paul VI and Patriarch Athenagoras I simultaneously revoke mutual excommunications that had been in place since 1054."
+    },
+    {
+      "type": "Event",
+      "year": "2005",
+      "text": "Rigoberto Alpizar, a passenger on American Airlines Flight 924 who allegedly claimed to have a bomb, is shot and killed by a team of U.S. federal air marshals at Miami International Airport."
+    },
+    {
+      "type": "Birth",
+      "year": "1999",
+      "text": "Boo Buie, American basketball player"
+    },
+    {
+      "type": "Death",
+      "year": "2012",
+      "text": "Marty Reisman, American table tennis player and author (born 1930)"
+    },
+    {
+      "type": "Birth",
+      "year": "1997",
+      "text": "Tommy Nelson, American actor"
+    },
+    {
+      "type": "Birth",
+      "year": "1756",
+      "text": "John Littlejohn, American sheriff and Methodist preacher (died 1836)"
+    },
+    {
+      "type": "Birth",
+      "year": "1987",
+      "text": "Aaron Carter, American singer-songwriter, rapper, dancer, and actor (died 2022)"
+    },
+    {
+      "type": "Birth",
+      "year": "1885",
+      "text": "Peter Sturholdt, American boxer and painter (died 1919)"
+    },
+    {
+      "type": "Event",
+      "year": "-43",
+      "text": "Marcus Tullius Cicero is assassinated in Formia on orders of Marcus Antonius."
+    },
+    {
+      "type": "Event",
+      "year": "1724",
+      "text": "Tumult of Thorn: Religious unrest is followed by the execution of nine Protestant citizens and the mayor of Thorn (Toruń) by Polish authorities."
+    },
+    {
+      "type": "Event",
       "year": "1776",
       "text": "Gilbert du Motier, Marquis de Lafayette, arranges to enter the American military as a major general."
     },
     {
+      "type": "Event",
+      "year": "1995",
+      "text": "Khabarovsk United Air Group Flight 3949 crashes into the Bo-Dzhausa Mountain, killing 98."
+    },
+    {
       "type": "Birth",
-      "year": "1959",
-      "text": "Saleem Yousuf, Pakistani cricketer"
+      "year": "1885",
+      "text": "Mason Phelps, American golfer (died 1945)"
+    },
+    {
+      "type": "Death",
+      "year": "2020",
+      "text": "Chuck Yeager, American aviator (born 1923)"
+    },
+    {
+      "type": "Event",
+      "year": "1944",
+      "text": "An earthquake along the coast of Wakayama Prefecture in Japan causes a tsunami which kills 1,223 people."
+    },
+    {
+      "type": "Event",
+      "year": "1732",
+      "text": "The Royal Opera House opens at Covent Garden, London, England."
+    },
+    {
+      "type": "Birth",
+      "year": "1948",
+      "text": "Tony Thomas, American screenwriter and producer"
+    },
+    {
+      "type": "Birth",
+      "year": "1994",
+      "text": "Hunter Henry, American football player"
+    },
+    {
+      "type": "Birth",
+      "year": "1923",
+      "text": "Intizar Hussain, Indian-Pakistani author and scholar (died 2016)"
+    },
+    {
+      "type": "Birth",
+      "year": "1966",
+      "text": "Louise Post, American singer-songwriter and guitarist"
+    },
+    {
+      "type": "Birth",
+      "year": "1988",
+      "text": "Angelina Gabueva, Russian tennis player"
+    },
+    {
+      "type": "Birth",
+      "year": "1984",
+      "text": "Aaron Gray, American basketball player"
     },
     {
       "type": "Event",
@@ -92,44 +277,14 @@
       "text": "The JAXA probe Akatsuki successfully enters orbit around Venus five years after the first attempt."
     },
     {
-      "type": "Event",
-      "year": "1995",
-      "text": "Khabarovsk United Air Group Flight 3949 crashes into the Bo-Dzhausa Mountain, killing 98."
-    },
-    {
-      "type": "Event",
-      "year": "1946",
-      "text": "A fire at the Winecoff Hotel in Atlanta, Georgia kills 119 people, the deadliest hotel fire in U.S. history."
-    },
-    {
-      "type": "Event",
-      "year": "1703",
-      "text": "The Great Storm of 1703, the greatest windstorm ever recorded in the southern part of Great Britain, makes landfall. Winds gust up to 120 mph, and 9,000 people die."
+      "type": "Birth",
+      "year": "1955",
+      "text": "John Watkins, Australian educator and politician, 14th Deputy Premier of New South Wales"
     },
     {
       "type": "Birth",
-      "year": "1948",
-      "text": "Tony Thomas, American screenwriter and producer"
-    },
-    {
-      "type": "Event",
-      "year": "1982",
-      "text": "In Texas, Charles Brooks Jr., becomes the first person to be executed by lethal injection in the United States."
-    },
-    {
-      "type": "Event",
-      "year": "1732",
-      "text": "The Royal Opera House opens at Covent Garden, London, England."
-    },
-    {
-      "type": "Birth",
-      "year": "1915",
-      "text": "Eli Wallach, American actor (died 2014)"
-    },
-    {
-      "type": "Event",
-      "year": "1932",
-      "text": "German-born Swiss physicist Albert Einstein is granted an American visa."
+      "year": "1980",
+      "text": "Dan Bilzerian, American poker player and internet celebrity"
     },
     {
       "type": "Birth",
@@ -137,169 +292,14 @@
       "text": "Jack S. Blanton, American businessman and philanthropist (died 2013)"
     },
     {
-      "type": "Event",
-      "year": "1917",
-      "text": "World War I: The United States declares war on Austria-Hungary."
-    },
-    {
       "type": "Birth",
-      "year": "1894",
-      "text": "Freddie Adkins, English author and illustrator (died 1986)"
-    },
-    {
-      "type": "Event",
-      "year": "1936",
-      "text": "Australian cricketer Jack Fingleton becomes the first player to score centuries in four consecutive Test innings."
-    },
-    {
-      "type": "Birth",
-      "year": "1957",
-      "text": "Geoff Lawson, Australian cricketer, coach, and sportscaster"
-    },
-    {
-      "type": "Event",
-      "year": "2005",
-      "text": "Rigoberto Alpizar, a passenger on American Airlines Flight 924 who allegedly claimed to have a bomb, is shot and killed by a team of U.S. federal air marshals at Miami International Airport."
-    },
-    {
-      "type": "Death",
-      "year": "2020",
-      "text": "Dick Allen, American baseball player and tenor (born 1942)"
-    },
-    {
-      "type": "Birth",
-      "year": "1983",
-      "text": "Al Thornton, American basketball player"
-    },
-    {
-      "type": "Birth",
-      "year": "1869",
-      "text": "Frank Laver, Australian cricketer (died 1919)"
-    },
-    {
-      "type": "Event",
-      "year": "1944",
-      "text": "An earthquake along the coast of Wakayama Prefecture in Japan causes a tsunami which kills 1,223 people."
-    },
-    {
-      "type": "Birth",
-      "year": "1994",
-      "text": "Geno Chiarelli, American politician"
-    },
-    {
-      "type": "Event",
-      "year": "1724",
-      "text": "Tumult of Thorn: Religious unrest is followed by the execution of nine Protestant citizens and the mayor of Thorn (Toruń) by Polish authorities."
-    },
-    {
-      "type": "Birth",
-      "year": "1943",
-      "text": "Susan Isaacs, American author and screenwriter"
-    },
-    {
-      "type": "Birth",
-      "year": "1838",
-      "text": "Thomas Bent, Australian businessman and politician, 22nd Premier of Victoria (died 1909)"
-    },
-    {
-      "type": "Birth",
-      "year": "1963",
-      "text": "Katsuya Terada, Japanese illustrator"
-    },
-    {
-      "type": "Birth",
-      "year": "1989",
-      "text": "Kyle Hendricks, American baseball player"
-    },
-    {
-      "type": "Birth",
-      "year": "1860",
-      "text": "Joseph Cook, English-born Australian politician, 6th Prime Minister of Australia (died 1947)"
+      "year": "1988",
+      "text": "Andrew Goudelock, American basketball player"
     },
     {
       "type": "Event",
       "year": "1941",
       "text": "World War II: Attack on Pearl Harbor: The Imperial Japanese Navy carries out a surprise attack on the United States Pacific Fleet and its defending Army and Marine air forces at Pearl Harbor, Hawaii. (For Japan's near-simultaneous attacks on Eastern Hemisphere targets, see December 8.)"
-    },
-    {
-      "type": "Event",
-      "year": "1949",
-      "text": "Chinese Civil War: The Government of the Republic of China moves from Nanjing to Taipei, Taiwan."
-    },
-    {
-      "type": "Birth",
-      "year": "1545",
-      "text": "Henry Stuart, English-Scottish husband of Mary, Queen of Scots (died 1567)"
-    },
-    {
-      "type": "Event",
-      "year": "1842",
-      "text": "First concert of the New York Philharmonic, founded by Ureli Corelli Hill."
-    },
-    {
-      "type": "Event",
-      "year": "1987",
-      "text": "Pacific Southwest Airlines Flight 1771, a British Aerospace 146-200A, crashes near Paso Robles, California, killing all 43 on board, after a disgruntled passenger shoots his ex-boss traveling on the flight, then shoots both pilots and steers the plane into the ground."
-    },
-    {
-      "type": "Event",
-      "year": "-43",
-      "text": "Marcus Tullius Cicero is assassinated in Formia on orders of Marcus Antonius."
-    },
-    {
-      "type": "Birth",
-      "year": "1928",
-      "text": "Mickey Thompson, American race car driver (died 1988)"
-    },
-    {
-      "type": "Death",
-      "year": "2008",
-      "text": "Herbert Hutner, American banker and lawyer (born 1908)"
-    },
-    {
-      "type": "Birth",
-      "year": "1979",
-      "text": "Eric Bauza, Canadian-American voice actor and comedian (died 2026)"
-    },
-    {
-      "type": "Event",
-      "year": "574",
-      "text": "Byzantine Emperor Justin II, suffering recurring seizures of insanity, adopts his general Tiberius and proclaims him as Caesar."
-    },
-    {
-      "type": "Death",
-      "year": "1975",
-      "text": "Hardie Albright, American actor (born 1903)"
-    },
-    {
-      "type": "Birth",
-      "year": "1932",
-      "text": "Bobby Whitton, Australian rugby league player (died 2008)"
-    },
-    {
-      "type": "Event",
-      "year": "2024",
-      "text": "Battle of Damascus (2024): Syrian opposition forces enter the Rif Dimashq Governorate, reaching within 20 km of the capital Damascus."
-    },
-    {
-      "type": "Birth",
-      "year": "1892",
-      "text": "Stuart Davis, American painter and academic (died 1964)"
-    },
-    {
-      "type": "Birth",
-      "year": "1967",
-      "text": "Nina Turner, American politician"
-    },
-    {
-      "type": "Event",
-      "year": "1962",
-      "text": "Prince Rainier III of Monaco revises the principality's constitution, devolving some of his power to advisory and legislative councils."
-    },
-    {
-      "type": "Birth",
-      "year": "1885",
-      "text": "Peter Sturholdt, American boxer and painter (died 1919)"
     }
   ],
   "source": "Wikipedia"
