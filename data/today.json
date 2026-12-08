@@ -1,305 +1,305 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "items": [
     {
-      "type": "Death",
-      "year": "1998",
-      "text": "George Wilson, American comics artist (born 1921)"
+      "type": "Birth",
+      "year": "1939",
+      "text": "Soko Richardson, American drummer (died 2004)"
     },
     {
       "type": "Event",
-      "year": "1917",
-      "text": "World War I: The United States declares war on Austria-Hungary."
-    },
-    {
-      "type": "Birth",
-      "year": "1975",
-      "text": "Mia Love, American politician (died 2025)"
-    },
-    {
-      "type": "Birth",
-      "year": "1963",
-      "text": "Katsuya Terada, Japanese illustrator"
-    },
-    {
-      "type": "Birth",
-      "year": "1954",
-      "text": "Mary Fallin, American businesswoman and politician, 27th Governor of Oklahoma"
+      "year": "1985",
+      "text": "The South Asian Association for Regional Cooperation, the regional intergovernmental organization and geopolitical union in South Asia, is established."
     },
     {
       "type": "Event",
-      "year": "1965",
-      "text": "Pope Paul VI and Patriarch Athenagoras I simultaneously revoke mutual excommunications that had been in place since 1054."
+      "year": "1864",
+      "text": "Pope Pius IX promulgates the encyclical Quanta cura and its appendix, the Syllabus of Errors, outlining the authority of the Catholic Church and condemning various liberal ideas."
     },
     {
       "type": "Birth",
-      "year": "1972",
-      "text": "Hermann Maier, Austrian skier"
-    },
-    {
-      "type": "Birth",
-      "year": "1860",
-      "text": "Joseph Cook, English-born Australian politician, 6th Prime Minister of Australia (died 1947)"
-    },
-    {
-      "type": "Birth",
-      "year": "1892",
-      "text": "Stuart Davis, American painter and academic (died 1964)"
+      "year": "1985",
+      "text": "Dwight Howard, American basketball player"
     },
     {
       "type": "Event",
-      "year": "1936",
-      "text": "Australian cricketer Jack Fingleton becomes the first player to score centuries in four consecutive Test innings."
+      "year": "2010",
+      "text": "The Japanese solar-sail spacecraft IKAROS passes the planet Venus at a distance of about 80,800 km (50,200 mi)."
     },
     {
       "type": "Birth",
-      "year": "1954",
-      "text": "Mark Hofmann, a.k.a. the Mormon Murderer; American counterfeiter, forger of fake Mormon historical documents, and convicted murderer"
-    },
-    {
-      "type": "Event",
-      "year": "-43",
-      "text": "Marcus Tullius Cicero is assassinated in Formia on orders of Marcus Antonius."
-    },
-    {
-      "type": "Birth",
-      "year": "1905",
-      "text": "Gerard Kuiper, Dutch-American astronomer and academic (died 1973)"
-    },
-    {
-      "type": "Birth",
-      "year": "1994",
-      "text": "Hunter Henry, American football player"
-    },
-    {
-      "type": "Birth",
-      "year": "1990",
-      "text": "Aleksandr Menkov, Russian long jumper"
-    },
-    {
-      "type": "Event",
-      "year": "1982",
-      "text": "In Texas, Charles Brooks Jr., becomes the first person to be executed by lethal injection in the United States."
-    },
-    {
-      "type": "Event",
-      "year": "1732",
-      "text": "The Royal Opera House opens at Covent Garden, London, England."
-    },
-    {
-      "type": "Event",
-      "year": "2005",
-      "text": "Rigoberto Alpizar, a passenger on American Airlines Flight 924 who allegedly claimed to have a bomb, is shot and killed by a team of U.S. federal air marshals at Miami International Airport."
-    },
-    {
-      "type": "Birth",
-      "year": "1935",
-      "text": "Armando Manzanero, Mexican musician, singer and composer (died 2020)"
-    },
-    {
-      "type": "Event",
       "year": "1930",
-      "text": "W1XAV in Boston, Massachusetts telecasts video from the CBS radio orchestra program, The Fox Trappers. The telecast also includes the first television advertisement in the United States, for I.J. Fox Furriers, which also sponsored the radio show."
-    },
-    {
-      "type": "Birth",
-      "year": "1952",
-      "text": "Susan Collins, American politician"
-    },
-    {
-      "type": "Birth",
-      "year": "1885",
-      "text": "Peter Sturholdt, American boxer and painter (died 1919)"
-    },
-    {
-      "type": "Birth",
-      "year": "1983",
-      "text": "Al Thornton, American basketball player"
+      "text": "Maximilian Schell, Austrian-Swiss actor, director, producer, and screenwriter (died 2014)"
     },
     {
       "type": "Event",
-      "year": "1962",
-      "text": "Prince Rainier III of Monaco revises the principality's constitution, devolving some of his power to advisory and legislative councils."
-    },
-    {
-      "type": "Event",
-      "year": "1724",
-      "text": "Tumult of Thorn: Religious unrest is followed by the execution of nine Protestant citizens and the mayor of Thorn (Toruń) by Polish authorities."
-    },
-    {
-      "type": "Birth",
-      "year": "1932",
-      "text": "Bobby Whitton, Australian rugby league player (died 2008)"
-    },
-    {
-      "type": "Birth",
-      "year": "1967",
-      "text": "Tino Martinez, American baseball player, coach, and sportscaster"
-    },
-    {
-      "type": "Event",
-      "year": "2015",
-      "text": "The JAXA probe Akatsuki successfully enters orbit around Venus five years after the first attempt."
-    },
-    {
-      "type": "Event",
-      "year": "2024",
-      "text": "Battle of Damascus (2024): Syrian opposition forces enter the Rif Dimashq Governorate, reaching within 20 km of the capital Damascus."
-    },
-    {
-      "type": "Event",
-      "year": "1946",
-      "text": "A fire at the Winecoff Hotel in Atlanta, Georgia kills 119 people, the deadliest hotel fire in U.S. history."
-    },
-    {
-      "type": "Birth",
-      "year": "1923",
-      "text": "Intizar Hussain, Indian-Pakistani author and scholar (died 2016)"
-    },
-    {
-      "type": "Event",
-      "year": "1944",
-      "text": "An earthquake along the coast of Wakayama Prefecture in Japan causes a tsunami which kills 1,223 people."
-    },
-    {
-      "type": "Birth",
-      "year": "1915",
-      "text": "Leigh Brackett, American author and screenwriter (died 1978)"
-    },
-    {
-      "type": "Event",
-      "year": "1776",
-      "text": "Gilbert du Motier, Marquis de Lafayette, arranges to enter the American military as a major general."
-    },
-    {
-      "type": "Event",
-      "year": "1963",
-      "text": "Instant replay makes its debut during the Army-Navy football game in Philadelphia, Pennsylvania, United States."
-    },
-    {
-      "type": "Birth",
-      "year": "1545",
-      "text": "Henry Stuart, English-Scottish husband of Mary, Queen of Scots (died 1567)"
-    },
-    {
-      "type": "Birth",
-      "year": "1979",
-      "text": "Eric Bauza, Canadian-American voice actor and comedian (died 2026)"
-    },
-    {
-      "type": "Death",
-      "year": "2015",
-      "text": "Hyron Spinrad, American astronomer and academic (born 1934)"
-    },
-    {
-      "type": "Birth",
-      "year": "1993",
-      "text": "Alex Singleton, American football player"
-    },
-    {
-      "type": "Event",
-      "year": "1787",
-      "text": "Delaware becomes the first state to ratify the United States Constitution."
-    },
-    {
-      "type": "Birth",
-      "year": "1992",
-      "text": "Sean Couturier, American-Canadian ice hockey player"
-    },
-    {
-      "type": "Event",
-      "year": "1993",
-      "text": "Long Island Rail Road shooting: Passenger Colin Ferguson murders six people and injures 19 others on the LIRR in Nassau County, New York."
-    },
-    {
-      "type": "Birth",
-      "year": "1894",
-      "text": "Freddie Adkins, English author and illustrator (died 1986)"
-    },
-    {
-      "type": "Event",
-      "year": "1842",
-      "text": "First concert of the New York Philharmonic, founded by Ureli Corelli Hill."
-    },
-    {
-      "type": "Event",
-      "year": "1932",
-      "text": "German-born Swiss physicist Albert Einstein is granted an American visa."
-    },
-    {
-      "type": "Birth",
-      "year": "1966",
-      "text": "C. Thomas Howell, American actor, director,"
+      "year": "1854",
+      "text": "In his Apostolic constitution Ineffabilis Deus, Pope Pius IX proclaims the dogmatic definition of Immaculate Conception, which holds that the Blessed Virgin Mary was conceived free of Original Sin."
     },
     {
       "type": "Event",
       "year": "1987",
-      "text": "Pacific Southwest Airlines Flight 1771, a British Aerospace 146-200A, crashes near Paso Robles, California, killing all 43 on board, after a disgruntled passenger shoots his ex-boss traveling on the flight, then shoots both pilots and steers the plane into the ground."
+      "text": "Cold War: The Intermediate-Range Nuclear Forces Treaty is signed by U.S. President Ronald Reagan and Soviet leader Mikhail Gorbachev in the White House."
+    },
+    {
+      "type": "Event",
+      "year": "1962",
+      "text": "Workers at four New York City newspapers (this later increases to nine) go on strike for 114 days."
     },
     {
       "type": "Birth",
-      "year": "1926",
-      "text": "William John McNaughton, American bishop (died 2020)"
+      "year": "1953",
+      "text": "Kim Basinger, American actress"
+    },
+    {
+      "type": "Birth",
+      "year": "1959",
+      "text": "Mark Steyn, Canadian-American author and critic"
+    },
+    {
+      "type": "Birth",
+      "year": "1939",
+      "text": "Dariush Mehrjui, Iranian director, producer, and screenwriter (died 2023)"
     },
     {
       "type": "Event",
-      "year": "2003",
-      "text": "The Conservative Party of Canada is officially registered, following the merger of the Canadian Alliance and the Progressive Conservative Party of Canada."
+      "year": "1912",
+      "text": "Leaders of the German Empire hold an Imperial War Council to discuss the possibility that war might break out."
     },
     {
-      "type": "Event",
-      "year": "927",
-      "text": "The Sajid emir of Adharbayjan, Yusuf ibn Abi'l-Saj is defeated and captured by the Qarmatians near Kufa."
+      "type": "Birth",
+      "year": "1951",
+      "text": "Bill Bryson, American essayist, travel and science writer"
     },
     {
-      "type": "Event",
-      "year": "1995",
-      "text": "Khabarovsk United Air Group Flight 3949 crashes into the Bo-Dzhausa Mountain, killing 98."
-    },
-    {
-      "type": "Event",
-      "year": "574",
-      "text": "Byzantine Emperor Justin II, suffering recurring seizures of insanity, adopts his general Tiberius and proclaims him as Caesar."
-    },
-    {
-      "type": "Event",
-      "year": "1703",
-      "text": "The Great Storm of 1703, the greatest windstorm ever recorded in the southern part of Great Britain, makes landfall. Winds gust up to 120 mph, and 9,000 people die."
+      "type": "Birth",
+      "year": "1949",
+      "text": "Mary Gordon, American author, critic, and academic"
     },
     {
       "type": "Birth",
       "year": "1943",
-      "text": "John Bennett Ramsey, American businessman and pilot"
+      "text": "Jim Morrison, American singer-songwriter and poet (died 1971)"
     },
     {
       "type": "Event",
-      "year": "1949",
-      "text": "Chinese Civil War: The Government of the Republic of China moves from Nanjing to Taipei, Taiwan."
+      "year": "1901",
+      "text": "Italian football club Juventus debut their iconic black and white kits, inspired and sourced by the world's oldest professional football club, Notts County."
     },
     {
       "type": "Event",
-      "year": "1941",
-      "text": "World War II: Attack on Pearl Harbor: The Imperial Japanese Navy carries out a surprise attack on the United States Pacific Fleet and its defending Army and Marine air forces at Pearl Harbor, Hawaii. (For Japan's near-simultaneous attacks on Eastern Hemisphere targets, see December 8.)"
-    },
-    {
-      "type": "Death",
-      "year": "1976",
-      "text": "Paul Bragg, American nutritionist (born 1895)"
-    },
-    {
-      "type": "Birth",
-      "year": "1930",
-      "text": "Hal Smith, American baseball player (died 2020)"
-    },
-    {
-      "type": "Birth",
-      "year": "1928",
-      "text": "Mickey Thompson, American race car driver (died 1988)"
+      "year": "1953",
+      "text": "U.S. President Dwight D. Eisenhower delivers his \"Atoms for Peace\" speech, which leads to an American program to supply equipment and information on nuclear power to schools, hospitals, and research institutions around the world."
     },
     {
       "type": "Birth",
       "year": "1942",
-      "text": "Peter Tomarken, American game show host and producer (died 2006)"
+      "text": "Bob Love, American basketball player (died 2024)"
+    },
+    {
+      "type": "Event",
+      "year": "1991",
+      "text": "The leaders of Russia, Belarus and Ukraine sign an agreement dissolving the Soviet Union and establishing the Commonwealth of Independent States."
+    },
+    {
+      "type": "Event",
+      "year": "1988",
+      "text": "A United States Air Force A-10 Thunderbolt II crashes into an apartment complex in Remscheid, Germany, killing six people and injuring 50 others."
+    },
+    {
+      "type": "Birth",
+      "year": "1984",
+      "text": "Sam Hunt, American singer-songwriter"
+    },
+    {
+      "type": "Birth",
+      "year": "1953",
+      "text": "Roy Firestone, American sportscaster and journalist"
+    },
+    {
+      "type": "Event",
+      "year": "1907",
+      "text": "King Gustaf V of Sweden accedes to the Swedish throne."
+    },
+    {
+      "type": "Event",
+      "year": "1863",
+      "text": "Between two and three thousand churchgoers die in the Church of the Company Fire, possibly the largest single building fire by number of victims in modern history."
+    },
+    {
+      "type": "Event",
+      "year": "1941",
+      "text": "World War II: U.S. President Franklin D. Roosevelt declares December 7 to be \"a date which will live in infamy\", after which the U.S. declares war on Japan."
+    },
+    {
+      "type": "Birth",
+      "year": "1960",
+      "text": "Aaron Allston, American game designer and author (died 2014)"
+    },
+    {
+      "type": "Birth",
+      "year": "1956",
+      "text": "Slick, American wrestler and manager"
+    },
+    {
+      "type": "Death",
+      "year": "1982",
+      "text": "Marty Robbins, American singer-songwriter and race car driver (born 1925)"
+    },
+    {
+      "type": "Birth",
+      "year": "1997",
+      "text": "Hakeem Adeniji, American football player"
+    },
+    {
+      "type": "Birth",
+      "year": "1978",
+      "text": "Ian Somerhalder, American actor"
+    },
+    {
+      "type": "Event",
+      "year": "1941",
+      "text": "World War II: Japanese forces simultaneously invade Shanghai International Settlement, Malaya, Thailand, Hong Kong, the Philippines, and the Dutch East Indies. (See December 7 for the concurrent attack on Pearl Harbor in the Western Hemisphere.)"
+    },
+    {
+      "type": "Event",
+      "year": "757",
+      "text": "The poet Du Fu returns to Chang'an as a member of Emperor Xuanzong's court, after having escaped the city during the An Lushan Rebellion."
+    },
+    {
+      "type": "Birth",
+      "year": "1950",
+      "text": "Rick Baker, American actor and makeup artist"
+    },
+    {
+      "type": "Birth",
+      "year": "1948",
+      "text": "John Waters, English-Australian actor, singer-songwriter, and guitarist"
+    },
+    {
+      "type": "Death",
+      "year": "2012",
+      "text": "Jerry Brown, American football player (born 1987)"
+    },
+    {
+      "type": "Birth",
+      "year": "1926",
+      "text": "Ralph Puckett, American Army officer (died 2024)"
+    },
+    {
+      "type": "Event",
+      "year": "2024",
+      "text": "Damascus falls to rebels after Syrian troops withdraw and president Bashar al-Assad leaves the country as his government collapses. Israel as a result invaded into the buffer zone between Syria and the Israeli-occupied Golan Heights."
+    },
+    {
+      "type": "Birth",
+      "year": "1954",
+      "text": "Harold Hongju Koh, American lawyer, academic, and politician"
+    },
+    {
+      "type": "Event",
+      "year": "1980",
+      "text": "John Lennon is murdered by Mark David Chapman in front of The Dakota in New York City."
+    },
+    {
+      "type": "Birth",
+      "year": "1995",
+      "text": "Thatcher Demko, American ice hockey player"
+    },
+    {
+      "type": "Birth",
+      "year": "1961",
+      "text": "Ann Coulter, American political commentator and author"
+    },
+    {
+      "type": "Birth",
+      "year": "1981",
+      "text": "Philip Rivers, American football player"
+    },
+    {
+      "type": "Birth",
+      "year": "1957",
+      "text": "James Cama, American martial artist and educator (died 2014)"
+    },
+    {
+      "type": "Birth",
+      "year": "1967",
+      "text": "Jeff George, American football player"
+    },
+    {
+      "type": "Event",
+      "year": "2004",
+      "text": "The Cusco Declaration is signed in Cusco, Peru, establishing the South American Community of Nations."
+    },
+    {
+      "type": "Event",
+      "year": "2013",
+      "text": "Metallica performs a show in Antarctica, making them the first musical act to perform on all seven continents."
+    },
+    {
+      "type": "Event",
+      "year": "2004",
+      "text": "Columbus nightclub shooting: Nathan Gale opens fire at the Alrosa Villa nightclub in Columbus, Ohio, killing former Pantera guitarist Dimebag Darrell and three others before being shot dead by a police officer."
+    },
+    {
+      "type": "Birth",
+      "year": "1962",
+      "text": "Marty Friedman, American-Japanese guitarist, songwriter, and television host"
+    },
+    {
+      "type": "Birth",
+      "year": "1951",
+      "text": "Richard Desmond, English publisher and businessman, founded Northern & Shell"
+    },
+    {
+      "type": "Birth",
+      "year": "1976",
+      "text": "Reed Johnson, American baseball player"
+    },
+    {
+      "type": "Birth",
+      "year": "1999",
+      "text": "Tyrus Wheat, American football player"
+    },
+    {
+      "type": "Birth",
+      "year": "1943",
+      "text": "Mary Woronov, American actress, director, and screenwriter"
+    },
+    {
+      "type": "Birth",
+      "year": "1979",
+      "text": "Daniel Fitzhenry, Australian rugby player"
+    },
+    {
+      "type": "Event",
+      "year": "1963",
+      "text": "Pan Am Flight 214, a Boeing 707, is struck by lightning and crashes near Elkton, Maryland, killing all 81 people on board."
+    },
+    {
+      "type": "Death",
+      "year": "1984",
+      "text": "Luther Adler, American actor (born 1903)"
+    },
+    {
+      "type": "Birth",
+      "year": "1964",
+      "text": "Teri Hatcher, American actress"
+    },
+    {
+      "type": "Birth",
+      "year": "1994",
+      "text": "Conseslus Kipruto, Kenyan runner"
+    },
+    {
+      "type": "Birth",
+      "year": "2000",
+      "text": "Bayron Matos, Dominican American football player"
+    },
+    {
+      "type": "Event",
+      "year": "1504",
+      "text": "Ahmad ibn Abi Jum'ah writes his Oran fatwa, arguing for the relaxation of Islamic law requirements for the forcibly converted Muslims in Spain."
     }
   ],
   "source": "Wikipedia"
