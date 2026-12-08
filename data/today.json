@@ -2,144 +2,9 @@
   "date": "2026-12-08",
   "items": [
     {
-      "type": "Event",
-      "year": "1980",
-      "text": "John Lennon is murdered by Mark David Chapman in front of The Dakota in New York City."
-    },
-    {
       "type": "Birth",
-      "year": "1942",
-      "text": "Bob Love, American basketball player (died 2024)"
-    },
-    {
-      "type": "Event",
-      "year": "1963",
-      "text": "Pan Am Flight 214, a Boeing 707, is struck by lightning and crashes near Elkton, Maryland, killing all 81 people on board."
-    },
-    {
-      "type": "Birth",
-      "year": "1958",
-      "text": "Bob Greene, American physiologist and author"
-    },
-    {
-      "type": "Birth",
-      "year": "1953",
-      "text": "Roy Firestone, American sportscaster and journalist"
-    },
-    {
-      "type": "Birth",
-      "year": "1943",
-      "text": "Larry Martin, American paleontologist and ornithologist (died 2013)"
-    },
-    {
-      "type": "Birth",
-      "year": "1951",
-      "text": "Richard Desmond, English publisher and businessman, founded Northern & Shell"
-    },
-    {
-      "type": "Birth",
-      "year": "1932",
-      "text": "Claus Luthe,  German automotive designer (died 2008)"
-    },
-    {
-      "type": "Event",
-      "year": "2004",
-      "text": "The Cusco Declaration is signed in Cusco, Peru, establishing the South American Community of Nations."
-    },
-    {
-      "type": "Event",
-      "year": "2010",
-      "text": "The Japanese solar-sail spacecraft IKAROS passes the planet Venus at a distance of about 80,800 km (50,200 mi)."
-    },
-    {
-      "type": "Birth",
-      "year": "1943",
-      "text": "James Tate, American poet (died 2015)"
-    },
-    {
-      "type": "Event",
-      "year": "1907",
-      "text": "King Gustaf V of Sweden accedes to the Swedish throne."
-    },
-    {
-      "type": "Birth",
-      "year": "1939",
-      "text": "Dariush Mehrjui, Iranian director, producer, and screenwriter (died 2023)"
-    },
-    {
-      "type": "Event",
-      "year": "1985",
-      "text": "The South Asian Association for Regional Cooperation, the regional intergovernmental organization and geopolitical union in South Asia, is established."
-    },
-    {
-      "type": "Event",
-      "year": "1912",
-      "text": "Leaders of the German Empire hold an Imperial War Council to discuss the possibility that war might break out."
-    },
-    {
-      "type": "Event",
-      "year": "1941",
-      "text": "World War II: Japanese forces simultaneously invade Shanghai International Settlement, Malaya, Thailand, Hong Kong, the Philippines, and the Dutch East Indies. (See December 7 for the concurrent attack on Pearl Harbor in the Western Hemisphere.)"
-    },
-    {
-      "type": "Birth",
-      "year": "1937",
-      "text": "James MacArthur, American actor (died 2010)"
-    },
-    {
-      "type": "Birth",
-      "year": "1960",
-      "text": "Aaron Allston, American game designer and author (died 2014)"
-    },
-    {
-      "type": "Birth",
-      "year": "1929",
-      "text": "Victor Nosach, chronicler of the history of workers and trade union of Russia (died 2011)"
-    },
-    {
-      "type": "Birth",
-      "year": "1975",
-      "text": "Kevin Harvick, American race car driver"
-    },
-    {
-      "type": "Event",
-      "year": "1901",
-      "text": "Italian football club Juventus debut their iconic black and white kits, inspired and sourced by the world's oldest professional football club, Notts County."
-    },
-    {
-      "type": "Birth",
-      "year": "1997",
-      "text": "Hakeem Adeniji, American football player"
-    },
-    {
-      "type": "Birth",
-      "year": "1974",
-      "text": "Nick Zinner, American guitarist, songwriter, and producer"
-    },
-    {
-      "type": "Birth",
-      "year": "1936",
-      "text": "David Carradine, American actor, director, and producer (died 2009)"
-    },
-    {
-      "type": "Event",
-      "year": "1988",
-      "text": "A United States Air Force A-10 Thunderbolt II crashes into an apartment complex in Remscheid, Germany, killing six people and injuring 50 others."
-    },
-    {
-      "type": "Birth",
-      "year": "1967",
-      "text": "Jeff George, American football player"
-    },
-    {
-      "type": "Event",
-      "year": "1941",
-      "text": "World War II: U.S. President Franklin D. Roosevelt declares December 7 to be \"a date which will live in infamy\", after which the U.S. declares war on Japan."
-    },
-    {
-      "type": "Birth",
-      "year": "1980",
-      "text": "Brandt Snedeker, American golfer"
+      "year": "1949",
+      "text": "Robert Sternberg, American psychologist and academic"
     },
     {
       "type": "Birth",
@@ -148,98 +13,18 @@
     },
     {
       "type": "Birth",
-      "year": "1968",
-      "text": "Michael Cole, American sportscaster and journalist"
-    },
-    {
-      "type": "Event",
-      "year": "1991",
-      "text": "The leaders of Russia, Belarus and Ukraine sign an agreement dissolving the Soviet Union and establishing the Commonwealth of Independent States."
-    },
-    {
-      "type": "Event",
-      "year": "1987",
-      "text": "Cold War: The Intermediate-Range Nuclear Forces Treaty is signed by U.S. President Ronald Reagan and Soviet leader Mikhail Gorbachev in the White House."
-    },
-    {
-      "type": "Death",
-      "year": "1984",
-      "text": "Luther Adler, American actor (born 1903)"
-    },
-    {
-      "type": "Birth",
       "year": "1963",
-      "text": "Ricky Walford, Australian rugby league player"
-    },
-    {
-      "type": "Event",
-      "year": "2013",
-      "text": "Metallica performs a show in Antarctica, making them the first musical act to perform on all seven continents."
+      "text": "Wendell Pierce, American actor"
     },
     {
       "type": "Birth",
-      "year": "1950",
-      "text": "Dan Hartman, American singer-songwriter and producer  (died 1994)"
+      "year": "1962",
+      "text": "Marty Friedman, American-Japanese guitarist, songwriter, and television host"
     },
     {
       "type": "Birth",
-      "year": "1994",
-      "text": "Conseslus Kipruto, Kenyan runner"
-    },
-    {
-      "type": "Event",
-      "year": "1864",
-      "text": "Pope Pius IX promulgates the encyclical Quanta cura and its appendix, the Syllabus of Errors, outlining the authority of the Catholic Church and condemning various liberal ideas."
-    },
-    {
-      "type": "Birth",
-      "year": "1941",
-      "text": "Ed Brinkman, American baseball player and coach (died 2008)"
-    },
-    {
-      "type": "Event",
-      "year": "1854",
-      "text": "In his Apostolic constitution Ineffabilis Deus, Pope Pius IX proclaims the dogmatic definition of Immaculate Conception, which holds that the Blessed Virgin Mary was conceived free of Original Sin."
-    },
-    {
-      "type": "Birth",
-      "year": "1961",
-      "text": "Mikey Robins, Australian comedian and television host"
-    },
-    {
-      "type": "Event",
-      "year": "1863",
-      "text": "Between two and three thousand churchgoers die in the Church of the Company Fire, possibly the largest single building fire by number of victims in modern history."
-    },
-    {
-      "type": "Birth",
-      "year": "1943",
-      "text": "Mary Woronov, American actress, director, and screenwriter"
-    },
-    {
-      "type": "Death",
-      "year": "1982",
-      "text": "Marty Robbins, American singer-songwriter and race car driver (born 1925)"
-    },
-    {
-      "type": "Event",
-      "year": "1504",
-      "text": "Ahmad ibn Abi Jum'ah writes his Oran fatwa, arguing for the relaxation of Islamic law requirements for the forcibly converted Muslims in Spain."
-    },
-    {
-      "type": "Event",
-      "year": "757",
-      "text": "The poet Du Fu returns to Chang'an as a member of Emperor Xuanzong's court, after having escaped the city during the An Lushan Rebellion."
-    },
-    {
-      "type": "Birth",
-      "year": "1939",
-      "text": "Jerry Butler, American singer-songwriter and producer (died 2025)"
-    },
-    {
-      "type": "Death",
-      "year": "2019",
-      "text": "René Auberjonois, American actor (born 1940)"
+      "year": "1951",
+      "text": "Richard Desmond, English publisher and businessman, founded Northern & Shell"
     },
     {
       "type": "Birth",
@@ -247,34 +32,34 @@
       "text": "Johnny Green, American basketball player (died 2023)"
     },
     {
-      "type": "Birth",
-      "year": "1998",
-      "text": "Josh Dunne, American ice hockey player"
-    },
-    {
-      "type": "Birth",
-      "year": "1948",
-      "text": "Luis Caffarelli, Argentinian-American mathematician and academic"
-    },
-    {
-      "type": "Birth",
-      "year": "1939",
-      "text": "Soko Richardson, American drummer (died 2004)"
-    },
-    {
       "type": "Event",
       "year": "2024",
       "text": "Damascus falls to rebels after Syrian troops withdraw and president Bashar al-Assad leaves the country as his government collapses. Israel as a result invaded into the buffer zone between Syria and the Israeli-occupied Golan Heights."
     },
     {
+      "type": "Birth",
+      "year": "1947",
+      "text": "Margaret Geller, American astrophysicist, astronomer, and academic"
+    },
+    {
       "type": "Event",
-      "year": "2004",
-      "text": "Columbus nightclub shooting: Nathan Gale opens fire at the Alrosa Villa nightclub in Columbus, Ohio, killing former Pantera guitarist Dimebag Darrell and three others before being shot dead by a police officer."
+      "year": "1980",
+      "text": "John Lennon is murdered by Mark David Chapman in front of The Dakota in New York City."
     },
     {
       "type": "Birth",
-      "year": "1968",
-      "text": "Mike Mussina, American baseball player and coach"
+      "year": "1943",
+      "text": "James Tate, American poet (died 2015)"
+    },
+    {
+      "type": "Birth",
+      "year": "1950",
+      "text": "Rick Baker, American actor and makeup artist"
+    },
+    {
+      "type": "Birth",
+      "year": "1940",
+      "text": "Brant Alyea, American baseball player (died 2024)"
     },
     {
       "type": "Birth",
@@ -283,23 +68,238 @@
     },
     {
       "type": "Event",
-      "year": "1962",
-      "text": "Workers at four New York City newspapers (this later increases to nine) go on strike for 114 days."
+      "year": "1901",
+      "text": "Italian football club Juventus debut their iconic black and white kits, inspired and sourced by the world's oldest professional football club, Notts County."
+    },
+    {
+      "type": "Event",
+      "year": "1941",
+      "text": "World War II: U.S. President Franklin D. Roosevelt declares December 7 to be \"a date which will live in infamy\", after which the U.S. declares war on Japan."
+    },
+    {
+      "type": "Event",
+      "year": "1854",
+      "text": "In his Apostolic constitution Ineffabilis Deus, Pope Pius IX proclaims the dogmatic definition of Immaculate Conception, which holds that the Blessed Virgin Mary was conceived free of Original Sin."
     },
     {
       "type": "Birth",
-      "year": "1998",
-      "text": "Owen Teague, American actor"
+      "year": "1935",
+      "text": "Tatiana Zatulovskaya, Russian-Israeli chess player (died 2017)"
+    },
+    {
+      "type": "Event",
+      "year": "1912",
+      "text": "Leaders of the German Empire hold an Imperial War Council to discuss the possibility that war might break out."
     },
     {
       "type": "Birth",
-      "year": "1953",
-      "text": "Norman Finkelstein, American author, academic, and activist"
+      "year": "1943",
+      "text": "Jim Morrison, American singer-songwriter and poet (died 1971)"
+    },
+    {
+      "type": "Death",
+      "year": "2019",
+      "text": "Caroll Spinney, American puppeteer and actor (born 1933)"
+    },
+    {
+      "type": "Event",
+      "year": "1504",
+      "text": "Ahmad ibn Abi Jum'ah writes his Oran fatwa, arguing for the relaxation of Islamic law requirements for the forcibly converted Muslims in Spain."
+    },
+    {
+      "type": "Event",
+      "year": "1907",
+      "text": "King Gustaf V of Sweden accedes to the Swedish throne."
+    },
+    {
+      "type": "Event",
+      "year": "2013",
+      "text": "Metallica performs a show in Antarctica, making them the first musical act to perform on all seven continents."
+    },
+    {
+      "type": "Event",
+      "year": "1941",
+      "text": "World War II: Japanese forces simultaneously invade Shanghai International Settlement, Malaya, Thailand, Hong Kong, the Philippines, and the Dutch East Indies. (See December 7 for the concurrent attack on Pearl Harbor in the Western Hemisphere.)"
     },
     {
       "type": "Event",
       "year": "1953",
       "text": "U.S. President Dwight D. Eisenhower delivers his \"Atoms for Peace\" speech, which leads to an American program to supply equipment and information on nuclear power to schools, hospitals, and research institutions around the world."
+    },
+    {
+      "type": "Event",
+      "year": "757",
+      "text": "The poet Du Fu returns to Chang'an as a member of Emperor Xuanzong's court, after having escaped the city during the An Lushan Rebellion."
+    },
+    {
+      "type": "Birth",
+      "year": "1958",
+      "text": "Rob Byrnes, American author and blogger"
+    },
+    {
+      "type": "Birth",
+      "year": "1961",
+      "text": "Mikey Robins, Australian comedian and television host"
+    },
+    {
+      "type": "Birth",
+      "year": "1948",
+      "text": "John Waters, English-Australian actor, singer-songwriter, and guitarist"
+    },
+    {
+      "type": "Birth",
+      "year": "1994",
+      "text": "Conseslus Kipruto, Kenyan runner"
+    },
+    {
+      "type": "Birth",
+      "year": "1947",
+      "text": "Gregg Allman, American musician (died 2017)"
+    },
+    {
+      "type": "Birth",
+      "year": "1974",
+      "text": "Nick Zinner, American guitarist, songwriter, and producer"
+    },
+    {
+      "type": "Birth",
+      "year": "2000",
+      "text": "Bayron Matos, Dominican American football player"
+    },
+    {
+      "type": "Birth",
+      "year": "1956",
+      "text": "Andrius Kubilius, Lithuanian academic and politician, 9th Prime Minister of Lithuania"
+    },
+    {
+      "type": "Birth",
+      "year": "2004",
+      "text": "Billie Starkz, American professional wrestler"
+    },
+    {
+      "type": "Birth",
+      "year": "1981",
+      "text": "Philip Rivers, American football player"
+    },
+    {
+      "type": "Event",
+      "year": "1988",
+      "text": "A United States Air Force A-10 Thunderbolt II crashes into an apartment complex in Remscheid, Germany, killing six people and injuring 50 others."
+    },
+    {
+      "type": "Death",
+      "year": "1946",
+      "text": "Tex O'Reilly, American mercenary (born 1880)"
+    },
+    {
+      "type": "Death",
+      "year": "1885",
+      "text": "William Henry Vanderbilt, American businessman and philanthropist (born 1821)"
+    },
+    {
+      "type": "Birth",
+      "year": "1941",
+      "text": "Ed Brinkman, American baseball player and coach (died 2008)"
+    },
+    {
+      "type": "Birth",
+      "year": "1968",
+      "text": "Mike Mussina, American baseball player and coach"
+    },
+    {
+      "type": "Event",
+      "year": "1963",
+      "text": "Pan Am Flight 214, a Boeing 707, is struck by lightning and crashes near Elkton, Maryland, killing all 81 people on board."
+    },
+    {
+      "type": "Event",
+      "year": "1985",
+      "text": "The South Asian Association for Regional Cooperation, the regional intergovernmental organization and geopolitical union in South Asia, is established."
+    },
+    {
+      "type": "Event",
+      "year": "2010",
+      "text": "The Japanese solar-sail spacecraft IKAROS passes the planet Venus at a distance of about 80,800 km (50,200 mi)."
+    },
+    {
+      "type": "Birth",
+      "year": "2000",
+      "text": "DeMario Douglas, American football player"
+    },
+    {
+      "type": "Birth",
+      "year": "1933",
+      "text": "Flip Wilson, American actor and comedian (died 1998)"
+    },
+    {
+      "type": "Event",
+      "year": "1987",
+      "text": "Cold War: The Intermediate-Range Nuclear Forces Treaty is signed by U.S. President Ronald Reagan and Soviet leader Mikhail Gorbachev in the White House."
+    },
+    {
+      "type": "Birth",
+      "year": "1937",
+      "text": "Arne Næss Jr., German-Norwegian mountaineer and businessman (died 2004)"
+    },
+    {
+      "type": "Event",
+      "year": "2004",
+      "text": "The Cusco Declaration is signed in Cusco, Peru, establishing the South American Community of Nations."
+    },
+    {
+      "type": "Birth",
+      "year": "1932",
+      "text": "Claus Luthe,  German automotive designer (died 2008)"
+    },
+    {
+      "type": "Birth",
+      "year": "1978",
+      "text": "Vernon Wells, American baseball player"
+    },
+    {
+      "type": "Event",
+      "year": "1863",
+      "text": "Between two and three thousand churchgoers die in the Church of the Company Fire, possibly the largest single building fire by number of victims in modern history."
+    },
+    {
+      "type": "Birth",
+      "year": "1982",
+      "text": "Chrisette Michele, American singer-songwriter"
+    },
+    {
+      "type": "Birth",
+      "year": "1969",
+      "text": "Kristin Lauter, American mathematician and cryptographer"
+    },
+    {
+      "type": "Event",
+      "year": "1962",
+      "text": "Workers at four New York City newspapers (this later increases to nine) go on strike for 114 days."
+    },
+    {
+      "type": "Birth",
+      "year": "1964",
+      "text": "Chigusa Nagayo, Japanese wrestler"
+    },
+    {
+      "type": "Event",
+      "year": "2004",
+      "text": "Columbus nightclub shooting: Nathan Gale opens fire at the Alrosa Villa nightclub in Columbus, Ohio, killing former Pantera guitarist Dimebag Darrell and three others before being shot dead by a police officer."
+    },
+    {
+      "type": "Birth",
+      "year": "1961",
+      "text": "Ann Coulter, American political commentator and author"
+    },
+    {
+      "type": "Event",
+      "year": "1864",
+      "text": "Pope Pius IX promulgates the encyclical Quanta cura and its appendix, the Syllabus of Errors, outlining the authority of the Catholic Church and condemning various liberal ideas."
+    },
+    {
+      "type": "Event",
+      "year": "1991",
+      "text": "The leaders of Russia, Belarus and Ukraine sign an agreement dissolving the Soviet Union and establishing the Commonwealth of Independent States."
     }
   ],
   "source": "Wikipedia"
