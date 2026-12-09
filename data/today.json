@@ -3,43 +3,98 @@
   "items": [
     {
       "type": "Event",
-      "year": "1432",
-      "text": "The first battle between the forces of Švitrigaila and Sigismund Kęstutaitis is fought near the town of Ashmyany, launching the most active phase of the Lithuanian Civil War."
-    },
-    {
-      "type": "Birth",
-      "year": "1922",
-      "text": "Redd Foxx, American actor (died 1991)"
-    },
-    {
-      "type": "Death",
-      "year": "2013",
-      "text": "John Wilbur, American football player (born 1943)"
-    },
-    {
-      "type": "Event",
-      "year": "2017",
-      "text": "The Marriage Amendment Bill receives royal assent and comes into effect, making Australia the 26th country to legalize same-sex marriage."
-    },
-    {
-      "type": "Birth",
-      "year": "1941",
-      "text": "Dan Hicks, American singer-songwriter and guitarist (died 2016)"
-    },
-    {
-      "type": "Event",
       "year": "1835",
       "text": "Texas Revolution: The Texian Army captures San Antonio following the Siege of Béxar."
     },
     {
+      "type": "Event",
+      "year": "1969",
+      "text": "U.S. Secretary of State William P. Rogers proposes his plan for a ceasefire in the War of Attrition; Egypt and Jordan accept it over the objections of the PLO, which leads to civil war in Jordan in September 1970."
+    },
+    {
       "type": "Birth",
-      "year": "1925",
-      "text": "Roy Rubin, American basketball player and coach (died 2013)"
+      "year": "1991",
+      "text": "Langston Galloway, American basketball player"
     },
     {
       "type": "Event",
-      "year": "1911",
-      "text": "A mine explosion near Briceville, Tennessee, kills 84 miners despite rescue efforts led by the United States Bureau of Mines."
+      "year": "1917",
+      "text": "World War I: Field Marshal Allenby captures Jerusalem from the Ottoman Empire, ending 401 years of Ottoman occupation."
+    },
+    {
+      "type": "Event",
+      "year": "1987",
+      "text": "Israeli–Palestinian conflict: The First Intifada begins in the Gaza Strip and West Bank."
+    },
+    {
+      "type": "Death",
+      "year": "2012",
+      "text": "Norman Joseph Woodland, American inventor, co-created the bar code (born 1921)"
+    },
+    {
+      "type": "Event",
+      "year": "1935",
+      "text": "Walter Liggett, an American newspaper editor and muckraker, is killed in a gangland murder."
+    },
+    {
+      "type": "Event",
+      "year": "1965",
+      "text": "Kecksburg UFO incident: A fireball is seen from Michigan to Pennsylvania; with witnesses reporting something crashing in the woods near Pittsburgh."
+    },
+    {
+      "type": "Birth",
+      "year": "1968",
+      "text": "Brian Bell, American singer-songwriter and guitarist"
+    },
+    {
+      "type": "Event",
+      "year": "2008",
+      "text": "Governor of Illinois Rod Blagojevich is arrested by federal officials for crimes including attempting to sell the U.S. Senate seat being vacated by President-elect Barack Obama."
+    },
+    {
+      "type": "Event",
+      "year": "1868",
+      "text": "The first traffic lights are installed, outside the Palace of Westminster in London. Resembling railway signals, they use semaphore arms and are illuminated at night by red and green gas lamps."
+    },
+    {
+      "type": "Birth",
+      "year": "1935",
+      "text": "David Houston, American singer-songwriter and guitarist (died 1993)"
+    },
+    {
+      "type": "Event",
+      "year": "1714",
+      "text": "The Ottoman Empire starts the Ottoman–Venetian War of 1714–1718, accusing the Republic of Venice of alleged piracy and support of the Montenegrin independence uprising."
+    },
+    {
+      "type": "Birth",
+      "year": "1943",
+      "text": "Kenny Vance, American singer-songwriter and music producer"
+    },
+    {
+      "type": "Birth",
+      "year": "1974",
+      "text": "Wendy Dillinger, American soccer player, coach, and manager"
+    },
+    {
+      "type": "Birth",
+      "year": "1970",
+      "text": "Lance Krall, American actor, director, producer, and screenwriter"
+    },
+    {
+      "type": "Death",
+      "year": "638",
+      "text": "Sergius I of Constantinople"
+    },
+    {
+      "type": "Birth",
+      "year": "1972",
+      "text": "Tré Cool, German-American drummer and songwriter"
+    },
+    {
+      "type": "Birth",
+      "year": "1941",
+      "text": "Beau Bridges, American actor, director, and producer"
     },
     {
       "type": "Event",
@@ -47,29 +102,14 @@
       "text": "The Constituent Cortes approves a constitution which establishes the Second Spanish Republic."
     },
     {
-      "type": "Birth",
-      "year": "1983",
-      "text": "Jermaine Beckford, English-Jamaican footballer"
+      "type": "Event",
+      "year": "536",
+      "text": "Gothic War: The Byzantine general Belisarius enters Rome unopposed; the Gothic garrison flees the capital."
     },
     {
-      "type": "Birth",
-      "year": "1942",
-      "text": "William Turnage, American conservationist (died 2017)"
-    },
-    {
-      "type": "Birth",
-      "year": "1990",
-      "text": "Ashleigh Brewer, Australian actress"
-    },
-    {
-      "type": "Birth",
-      "year": "1990",
-      "text": "SungWon Cho, American YouTuber and actor"
-    },
-    {
-      "type": "Birth",
-      "year": "1978",
-      "text": "Jesse Metcalfe, American actor and musician"
+      "type": "Event",
+      "year": "2017",
+      "text": "The Marriage Amendment Bill receives royal assent and comes into effect, making Australia the 26th country to legalize same-sex marriage."
     },
     {
       "type": "Event",
@@ -83,33 +123,8 @@
     },
     {
       "type": "Event",
-      "year": "536",
-      "text": "Gothic War: The Byzantine general Belisarius enters Rome unopposed; the Gothic garrison flees the capital."
-    },
-    {
-      "type": "Birth",
-      "year": "1972",
-      "text": "Tré Cool, German-American drummer and songwriter"
-    },
-    {
-      "type": "Event",
-      "year": "1979",
-      "text": "The eradication of the smallpox virus is certified, making smallpox the first of only two diseases that have been driven to extinction (with rinderpest in 2011 being the other)."
-    },
-    {
-      "type": "Birth",
-      "year": "1996",
-      "text": "AleXa, American singer based in South Korea"
-    },
-    {
-      "type": "Event",
-      "year": "1868",
-      "text": "The first traffic lights are installed, outside the Palace of Westminster in London. Resembling railway signals, they use semaphore arms and are illuminated at night by red and green gas lamps."
-    },
-    {
-      "type": "Event",
-      "year": "1822",
-      "text": "French physicist Augustin-Jean Fresnel, in a memoir read to the Academy of Sciences, coins the terms linear polarization, circular polarization, and elliptical polarization, and reports a direct refraction experiment verifying his theory that optical rotation is a form of birefringence."
+      "year": "1968",
+      "text": "Douglas Engelbart gave what became known as \"The Mother of All Demos\", publicly debuting the computer mouse, hypertext, and the bit-mapped graphical user interface using the oN-Line System (NLS)."
     },
     {
       "type": "Event",
@@ -118,48 +133,13 @@
     },
     {
       "type": "Event",
-      "year": "1992",
-      "text": "American troops land in Somalia for Operation Restore Hope."
-    },
-    {
-      "type": "Event",
-      "year": "1987",
-      "text": "Israeli–Palestinian conflict: The First Intifada begins in the Gaza Strip and West Bank."
-    },
-    {
-      "type": "Event",
-      "year": "1714",
-      "text": "The Ottoman Empire starts the Ottoman–Venetian War of 1714–1718, accusing the Republic of Venice of alleged piracy and support of the Montenegrin independence uprising."
-    },
-    {
-      "type": "Event",
-      "year": "1872",
-      "text": "In Louisiana, P. B. S. Pinchback becomes the first African American governor of a U.S. state following the impeachment of Henry C. Warmoth."
-    },
-    {
-      "type": "Event",
-      "year": "2008",
-      "text": "Governor of Illinois Rod Blagojevich is arrested by federal officials for crimes including attempting to sell the U.S. Senate seat being vacated by President-elect Barack Obama."
+      "year": "2006",
+      "text": "Space Shuttle program: Space Shuttle Discovery is launched on STS-116 carrying the P5 truss segment of the International Space Station."
     },
     {
       "type": "Birth",
-      "year": "1932",
-      "text": "Donald Byrd, American trumpet player and academic (died 2013)"
-    },
-    {
-      "type": "Birth",
-      "year": "1934",
-      "text": "Junior Wells, American blues singer-songwriter and harmonica player (died 1998)"
-    },
-    {
-      "type": "Birth",
-      "year": "1912",
-      "text": "Jim Turnesa, American golfer (died 1971)"
-    },
-    {
-      "type": "Birth",
-      "year": "1931",
-      "text": "Cliff Hagan, American basketball player-coach (died 2026)"
+      "year": "1983",
+      "text": "Jermaine Beckford, English-Jamaican footballer"
     },
     {
       "type": "Event",
@@ -167,34 +147,19 @@
       "text": "The subsequent Nuremberg trials begin with the Doctors' Trial, prosecuting physicians and officers alleged to be involved in Nazi human experimentation and mass murder under the guise of euthanasia."
     },
     {
-      "type": "Death",
-      "year": "2012",
-      "text": "Charles Rosen, American pianist and musicologist (born 1927)"
+      "type": "Birth",
+      "year": "1932",
+      "text": "Billy Edd Wheeler, American singer-songwriter, guitarist, and playwright (died 2024)"
     },
     {
       "type": "Birth",
-      "year": "1974",
-      "text": "Wendy Dillinger, American soccer player, coach, and manager"
+      "year": "1916",
+      "text": "Colin McCool, Australian cricketer (died 1986)"
     },
     {
       "type": "Birth",
-      "year": "1973",
-      "text": "Vénuste Niyongabo, Burundian runner"
-    },
-    {
-      "type": "Birth",
-      "year": "1969",
-      "text": "Lori Greiner, American businesswoman and television personality"
-    },
-    {
-      "type": "Event",
-      "year": "1917",
-      "text": "World War I: Field Marshal Allenby captures Jerusalem from the Ottoman Empire, ending 401 years of Ottoman occupation."
-    },
-    {
-      "type": "Event",
-      "year": "1950",
-      "text": "Cold War: Harry Gold is sentenced to 30 years in jail for helping Klaus Fuchs pass information about the Manhattan Project to the Soviet Union. His testimony is later instrumental in the prosecution of Julius and Ethel Rosenberg."
+      "year": "1964",
+      "text": "Les Kiss, Australian rugby league player"
     },
     {
       "type": "Event",
@@ -202,49 +167,49 @@
       "text": "During the Anglo-Persian War, the Iranian city of Bushehr surrenders to occupying British forces."
     },
     {
-      "type": "Event",
-      "year": "1893",
-      "text": "National Assembly bombing by Auguste Vaillant during the Ère des attentats (1892–1894)."
-    },
-    {
       "type": "Birth",
-      "year": "1977",
-      "text": "Shayne Graham, American football player"
-    },
-    {
-      "type": "Event",
-      "year": "1965",
-      "text": "Kecksburg UFO incident: A fireball is seen from Michigan to Pennsylvania; with witnesses reporting something crashing in the woods near Pittsburgh."
-    },
-    {
-      "type": "Birth",
-      "year": "1947",
-      "text": "Tom Daschle, American soldier, academic, and politician"
-    },
-    {
-      "type": "Event",
       "year": "1968",
-      "text": "Douglas Engelbart gave what became known as \"The Mother of All Demos\", publicly debuting the computer mouse, hypertext, and the bit-mapped graphical user interface using the oN-Line System (NLS)."
+      "text": "Brent Price, American basketball player"
+    },
+    {
+      "type": "Event",
+      "year": "1432",
+      "text": "The first battle between the forces of Švitrigaila and Sigismund Kęstutaitis is fought near the town of Ashmyany, launching the most active phase of the Lithuanian Civil War."
     },
     {
       "type": "Birth",
-      "year": "1960",
-      "text": "Stefen Fangmeier, American visual effects designer and director"
+      "year": "1987",
+      "text": "Mat Latos, American baseball player"
+    },
+    {
+      "type": "Event",
+      "year": "1950",
+      "text": "Cold War: Harry Gold is sentenced to 30 years in jail for helping Klaus Fuchs pass information about the Manhattan Project to the Soviet Union. His testimony is later instrumental in the prosecution of Julius and Ethel Rosenberg."
+    },
+    {
+      "type": "Death",
+      "year": "2014",
+      "text": "Sacvan Bercovitch, Canadian-American author, critic, and academic (born 1933)"
     },
     {
       "type": "Birth",
-      "year": "1915",
-      "text": "Elisabeth Schwarzkopf, German-Austrian soprano and actress (died 2006)"
+      "year": "1961",
+      "text": "Joe Lando, American actor"
     },
     {
       "type": "Birth",
-      "year": "1914",
-      "text": "Ljubica Sokić, Serbian painter and illustrator (died 2009)"
+      "year": "1983",
+      "text": "Dariusz Dudka, Polish footballer"
     },
     {
       "type": "Birth",
-      "year": "1914",
-      "text": "Max Manus, Norwegian lieutenant (died 1996)"
+      "year": "1942",
+      "text": "Joe McGinniss, American journalist and author (died 2014)"
+    },
+    {
+      "type": "Birth",
+      "year": "1987",
+      "text": "Gerald Henderson Jr., American basketball player"
     },
     {
       "type": "Birth",
@@ -254,32 +219,27 @@
     {
       "type": "Birth",
       "year": "1964",
-      "text": "Michael Foster, American drummer"
+      "text": "Ross Harrington, Australian rugby league player"
     },
     {
       "type": "Birth",
-      "year": "1932",
-      "text": "Bill Hartack, American jockey (died 2007)"
+      "year": "1969",
+      "text": "Allison Smith, American actress"
+    },
+    {
+      "type": "Birth",
+      "year": "1986",
+      "text": "Aron Baynes, Australian basketball player"
     },
     {
       "type": "Event",
-      "year": "1969",
-      "text": "U.S. Secretary of State William P. Rogers proposes his plan for a ceasefire in the War of Attrition; Egypt and Jordan accept it over the objections of the PLO, which leads to civil war in Jordan in September 1970."
-    },
-    {
-      "type": "Death",
-      "year": "1975",
-      "text": "William A. Wellman, American actor, director, producer, and screenwriter (born 1896)"
+      "year": "1911",
+      "text": "A mine explosion near Briceville, Tennessee, kills 84 miners despite rescue efforts led by the United States Bureau of Mines."
     },
     {
       "type": "Birth",
-      "year": "1930",
-      "text": "Buck Henry, American actor, director, and screenwriter (died 2020)"
-    },
-    {
-      "type": "Birth",
-      "year": "1956",
-      "text": "Sylvia, American country singer-songwriter"
+      "year": "1973",
+      "text": "Vénuste Niyongabo, Burundian runner"
     },
     {
       "type": "Event",
@@ -288,18 +248,58 @@
     },
     {
       "type": "Event",
-      "year": "1935",
-      "text": "Walter Liggett, an American newspaper editor and muckraker, is killed in a gangland murder."
+      "year": "1992",
+      "text": "American troops land in Somalia for Operation Restore Hope."
     },
     {
       "type": "Event",
-      "year": "2006",
-      "text": "Space Shuttle program: Space Shuttle Discovery is launched on STS-116 carrying the P5 truss segment of the International Space Station."
+      "year": "1893",
+      "text": "National Assembly bombing by Auguste Vaillant during the Ère des attentats (1892–1894)."
     },
     {
       "type": "Birth",
-      "year": "1962",
-      "text": "Roxanne Swentzell, Santa Clara Pueblo (Native American) ceramic sculptor"
+      "year": "1911",
+      "text": "Ryūzō Sejima, Japanese colonel and businessman (died 2007)"
+    },
+    {
+      "type": "Birth",
+      "year": "1934",
+      "text": "Junior Wells, American blues singer-songwriter and harmonica player (died 1998)"
+    },
+    {
+      "type": "Event",
+      "year": "1822",
+      "text": "French physicist Augustin-Jean Fresnel, in a memoir read to the Academy of Sciences, coins the terms linear polarization, circular polarization, and elliptical polarization, and reports a direct refraction experiment verifying his theory that optical rotation is a form of birefringence."
+    },
+    {
+      "type": "Birth",
+      "year": "1977",
+      "text": "Shayne Graham, American football player"
+    },
+    {
+      "type": "Event",
+      "year": "1872",
+      "text": "In Louisiana, P. B. S. Pinchback becomes the first African American governor of a U.S. state following the impeachment of Henry C. Warmoth."
+    },
+    {
+      "type": "Event",
+      "year": "1979",
+      "text": "The eradication of the smallpox virus is certified, making smallpox the first of only two diseases that have been driven to extinction (with rinderpest in 2011 being the other)."
+    },
+    {
+      "type": "Birth",
+      "year": "1930",
+      "text": "Buck Henry, American actor, director, and screenwriter (died 2020)"
+    },
+    {
+      "type": "Birth",
+      "year": "1989",
+      "text": "Eric Bledsoe, American basketball player"
+    },
+    {
+      "type": "Birth",
+      "year": "1974",
+      "text": "Canibus, Jamaican-American rapper"
     }
   ],
   "source": "Wikipedia"
