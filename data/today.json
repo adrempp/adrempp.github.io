@@ -2,234 +2,14 @@
   "date": "2026-12-13",
   "items": [
     {
-      "type": "Birth",
-      "year": "1903",
-      "text": "Ella Baker, American activist (died 1986)"
-    },
-    {
-      "type": "Birth",
-      "year": "1988",
-      "text": "Rickie Fowler, American golfer"
-    },
-    {
-      "type": "Birth",
-      "year": "1993",
-      "text": "Jamal Fogarty, Australian rugby league player"
-    },
-    {
-      "type": "Event",
-      "year": "1962",
-      "text": "NASA launches Relay 1, the first active repeater communications satellite in orbit."
-    },
-    {
-      "type": "Death",
-      "year": "1911",
-      "text": "Reggie Duff, Australian cricketer (born 1878)"
-    },
-    {
-      "type": "Birth",
-      "year": "1936",
-      "text": "Prince Karim al-Husayn Shāh, Aga Khan IV, Swiss humanitarian and religious leader (died 2025)"
-    },
-    {
-      "type": "Event",
-      "year": "1994",
-      "text": "Flagship Airlines Flight 3379 crashes in Morrisville, North Carolina, near Raleigh–Durham International Airport, killing 15."
-    },
-    {
-      "type": "Birth",
-      "year": "1956",
-      "text": "Phil Hubbard, American basketball player and coach"
-    },
-    {
-      "type": "Birth",
-      "year": "1928",
-      "text": "Solomon Feferman, American philosopher and mathematician (died 2016)"
-    },
-    {
-      "type": "Birth",
-      "year": "1971",
-      "text": "Scott Sattler, Australian rugby league player"
-    },
-    {
-      "type": "Event",
-      "year": "1949",
-      "text": "The Knesset votes to move the capital of Israel from Tel Aviv to Jerusalem."
-    },
-    {
-      "type": "Birth",
-      "year": "1967",
-      "text": "Jamie Foxx, American actor, singer, songwriter, producer, and comedian"
-    },
-    {
-      "type": "Birth",
-      "year": "1975",
-      "text": "Matthew LeCroy, American baseball player and manager"
-    },
-    {
-      "type": "Birth",
-      "year": "1981",
-      "text": "Amy Lee, American singer, songwriter and pianist"
-    },
-    {
-      "type": "Event",
-      "year": "1643",
-      "text": "English Civil War: The Battle of Alton takes place in Hampshire."
-    },
-    {
-      "type": "Death",
-      "year": "1922",
-      "text": "Arthur Wesley Dow, American painter and photographer (born 1857)"
-    },
-    {
-      "type": "Birth",
-      "year": "1900",
-      "text": "Jonel Perlea, Romanian-American conductor and educator (died 1970)"
-    },
-    {
-      "type": "Death",
-      "year": "1969",
-      "text": "Raymond A. Spruance, American admiral and diplomat, United States Ambassador to the Philippines (born 1886)"
-    },
-    {
-      "type": "Event",
-      "year": "1862",
-      "text": "American Civil War: At the Battle of Fredericksburg, Confederate General Robert E. Lee repulses attacks by Union Major General Ambrose Burnside on Marye's Heights, inflicting heavy casualties."
-    },
-    {
-      "type": "Birth",
-      "year": "1908",
-      "text": "Van Heflin, American film actor (died 1971)"
-    },
-    {
-      "type": "Birth",
-      "year": "1975",
-      "text": "Tom DeLonge, American singer-songwriter, guitarist, author, and filmmaker"
-    },
-    {
-      "type": "Birth",
-      "year": "1953",
-      "text": "Ben Bernanke, American economist"
-    },
-    {
-      "type": "Birth",
-      "year": "1913",
-      "text": "Archie Moore, American boxer and actor (died 1998)"
-    },
-    {
-      "type": "Birth",
-      "year": "1911",
-      "text": "Kenneth Patchen, American poet and painter (died 1972)"
-    },
-    {
-      "type": "Birth",
-      "year": "1989",
-      "text": "Taylor Swift, American singer-songwriter"
-    },
-    {
-      "type": "Birth",
-      "year": "1960",
-      "text": "Richard Dent, American football player"
-    },
-    {
-      "type": "Event",
-      "year": "2001",
-      "text": "Indian Parliament attack: Sansad Bhavan, the building housing the Indian Parliament, is attacked by five Jaish-e-Mohammed terrorists. Twelve people are killed, including the terrorists."
-    },
-    {
-      "type": "Event",
-      "year": "2003",
-      "text": "Iraq War: Operation Red Dawn: Former Iraqi President Saddam Hussein is captured near his home town of Tikrit."
-    },
-    {
-      "type": "Event",
-      "year": "1957",
-      "text": "The Mw 6.5 Farsinaj earthquake strikes Iran with a maximum Mercalli intensity of VII, causing at least 1,119 deaths and damaging over 5,000 homes."
-    },
-    {
-      "type": "Event",
-      "year": "1937",
-      "text": "Second Sino-Japanese War: Battle of Nanking: The city of Nanjing, defended by the National Revolutionary Army under the command of General Tang Shengzhi, falls to the Japanese. This is followed by the Nanking Massacre, in which Japanese troops rape and slaughter hundreds of thousands of civilians."
-    },
-    {
-      "type": "Birth",
-      "year": "1925",
-      "text": "Dick Van Dyke, American actor, singer, and dancer"
-    },
-    {
-      "type": "Birth",
-      "year": "1856",
-      "text": "Svetozar Boroević, Croatian-Austrian field marshal (died 1920)"
-    },
-    {
-      "type": "Event",
-      "year": "1864",
-      "text": "American Civil War: Sherman's March to the Sea: The Second Battle of Fort McAllister ends with the fort being seized by Union forces under General William B. Hazen, threatening the city of Savannah with investment."
-    },
-    {
-      "type": "Birth",
-      "year": "1936",
-      "text": "J. C. Martin, American baseball player"
-    },
-    {
-      "type": "Event",
-      "year": "1938",
-      "text": "The Holocaust: The Neuengamme concentration camp opens in the Bergedorf district of Hamburg, Germany."
-    },
-    {
-      "type": "Birth",
-      "year": "1724",
-      "text": "Franz Aepinus, German astronomer and philosopher (died 1802)"
-    },
-    {
-      "type": "Event",
-      "year": "2007",
-      "text": "The Treaty of Lisbon is signed by the EU member states to amend both the Treaty of Rome and the Maastricht Treaty which together form the constitutional basis of the EU. The Treaty of Lisbon is effective from 1 December 2009."
-    },
-    {
-      "type": "Birth",
-      "year": "1920",
-      "text": "George P. Shultz, American economist and politician, 60th United States Secretary of State (died 2021)"
-    },
-    {
-      "type": "Birth",
-      "year": "1998",
-      "text": "Ian Seymour, American baseball pitcher"
-    },
-    {
-      "type": "Birth",
-      "year": "1978",
-      "text": "Cameron Douglas, American actor"
-    },
-    {
-      "type": "Birth",
-      "year": "1990",
-      "text": "Fletcher Cox, American football player"
-    },
-    {
-      "type": "Event",
-      "year": "1988",
-      "text": "PLO Chairman Yasser Arafat gives a speech at a UN General Assembly meeting in Geneva, Switzerland, after United States authorities refused to grant him a visa to visit UN headquarters in New York."
-    },
-    {
-      "type": "Birth",
-      "year": "1897",
-      "text": "Drew Pearson, American journalist and author (died 1969)"
-    },
-    {
       "type": "Event",
       "year": "2002",
       "text": "European Union enlargement: The EU announces that Cyprus, the Czech Republic, Estonia, Hungary, Latvia, Lithuania, Malta, Poland, Slovakia, and Slovenia will become members on May 1, 2004."
     },
     {
-      "type": "Event",
-      "year": "1623",
-      "text": "The Plymouth Colony establishes the system of trial by 12-men jury in the American colonies."
-    },
-    {
       "type": "Birth",
-      "year": "1942",
-      "text": "Ferguson Jenkins, Canadian baseball player"
+      "year": "1856",
+      "text": "Svetozar Boroević, Croatian-Austrian field marshal (died 1920)"
     },
     {
       "type": "Birth",
@@ -238,38 +18,8 @@
     },
     {
       "type": "Birth",
-      "year": "1982",
-      "text": "Ricky Nolasco, American baseball player"
-    },
-    {
-      "type": "Birth",
-      "year": "1964",
-      "text": "Krišjānis Kariņš, American-Latvian politician, 23rd Prime Minister of Latvia"
-    },
-    {
-      "type": "Event",
-      "year": "1294",
-      "text": "Saint Celestine V resigns the papacy after only five months to return to his previous life as an ascetic hermit."
-    },
-    {
-      "type": "Event",
-      "year": "1959",
-      "text": "Archbishop Makarios III becomes the first President of Cyprus."
-    },
-    {
-      "type": "Birth",
       "year": "1902",
       "text": "Talcott Parsons, American sociologist and academic (died 1979)"
-    },
-    {
-      "type": "Event",
-      "year": "1636",
-      "text": "The Massachusetts Bay Colony organizes three militia regiments to defend the colony against the Pequot Indians, a date now considered the founding of the National Guard of the United States."
-    },
-    {
-      "type": "Birth",
-      "year": "1990",
-      "text": "Arantxa Rus, Dutch tennis player"
     },
     {
       "type": "Event",
@@ -278,18 +28,88 @@
     },
     {
       "type": "Birth",
-      "year": "1962",
-      "text": "Rex Ryan, American football coach and analyst"
+      "year": "1905",
+      "text": "Ann Barzel, American writer and dance critic (died 2007)"
     },
     {
       "type": "Birth",
-      "year": "1993",
-      "text": "Danielle Collins, American tennis player"
+      "year": "1923",
+      "text": "Larry Doby, American baseball player (died 2003)"
+    },
+    {
+      "type": "Event",
+      "year": "2003",
+      "text": "Iraq War: Operation Red Dawn: Former Iraqi President Saddam Hussein is captured near his home town of Tikrit."
+    },
+    {
+      "type": "Event",
+      "year": "1988",
+      "text": "PLO Chairman Yasser Arafat gives a speech at a UN General Assembly meeting in Geneva, Switzerland, after United States authorities refused to grant him a visa to visit UN headquarters in New York."
     },
     {
       "type": "Birth",
+      "year": "1927",
+      "text": "James Wright, American poet and academic (died 1980)"
+    },
+    {
+      "type": "Event",
+      "year": "1636",
+      "text": "The Massachusetts Bay Colony organizes three militia regiments to defend the colony against the Pequot Indians, a date now considered the founding of the National Guard of the United States."
+    },
+    {
+      "type": "Birth",
+      "year": "1991",
+      "text": "Vladimir Tarasenko, Russian ice hockey player"
+    },
+    {
+      "type": "Birth",
+      "year": "1967",
+      "text": "Jamie Foxx, American actor, singer, songwriter, producer, and comedian"
+    },
+    {
+      "type": "Event",
       "year": "1959",
-      "text": "Johnny Whitaker, American actor"
+      "text": "Archbishop Makarios III becomes the first President of Cyprus."
+    },
+    {
+      "type": "Birth",
+      "year": "2001",
+      "text": "Jayden Goodwin, Australian cricketer"
+    },
+    {
+      "type": "Death",
+      "year": "1944",
+      "text": "Wassily Kandinsky, Russian-French painter and theorist (born 1866)"
+    },
+    {
+      "type": "Birth",
+      "year": "1942",
+      "text": "Ferguson Jenkins, Canadian baseball player"
+    },
+    {
+      "type": "Birth",
+      "year": "1816",
+      "text": "Werner von Siemens, German engineer and businessman, founded Siemens (died 1892)"
+    },
+    {
+      "type": "Event",
+      "year": "2007",
+      "text": "The Treaty of Lisbon is signed by the EU member states to amend both the Treaty of Rome and the Maastricht Treaty which together form the constitutional basis of the EU. The Treaty of Lisbon is effective from 1 December 2009."
+    },
+    {
+      "type": "Death",
+      "year": "1992",
+      "text": "Cornelius Vanderbilt Whitney, American businessman and philanthropist (born 1899)"
+    },
+    {
+      "type": "Event",
+      "year": "1957",
+      "text": "The Mw 6.5 Farsinaj earthquake strikes Iran with a maximum Mercalli intensity of VII, causing at least 1,119 deaths and damaging over 5,000 homes."
+    },
+    {
+      "type": "Birth",
+      "year": "1936",
+      "text": "Prince Karim al-Husayn Shāh, Aga Khan IV, Swiss humanitarian and religious leader (died 2025)"
     },
     {
       "type": "Event",
@@ -297,9 +117,189 @@
       "text": "Brazilian President Artur da Costa e Silva issues AI-5 (Institutional Act No. 5), enabling government by decree and suspending habeas corpus."
     },
     {
+      "type": "Event",
+      "year": "1938",
+      "text": "The Holocaust: The Neuengamme concentration camp opens in the Bergedorf district of Hamburg, Germany."
+    },
+    {
+      "type": "Birth",
+      "year": "1882",
+      "text": "Jane Edna Hunter, African-American social worker (died 1971)"
+    },
+    {
+      "type": "Birth",
+      "year": "1945",
+      "text": "Herman Cain, American businessman, politician, and activist (died 2020)"
+    },
+    {
+      "type": "Birth",
+      "year": "1978",
+      "text": "Cameron Douglas, American actor"
+    },
+    {
+      "type": "Birth",
+      "year": "1911",
+      "text": "Kenneth Patchen, American poet and painter (died 1972)"
+    },
+    {
+      "type": "Birth",
+      "year": "1948",
+      "text": "Jeff Baxter, American guitarist, songwriter, and producer"
+    },
+    {
+      "type": "Birth",
+      "year": "1993",
+      "text": "Jamal Fogarty, Australian rugby league player"
+    },
+    {
+      "type": "Event",
+      "year": "1623",
+      "text": "The Plymouth Colony establishes the system of trial by 12-men jury in the American colonies."
+    },
+    {
+      "type": "Event",
+      "year": "1994",
+      "text": "Flagship Airlines Flight 3379 crashes in Morrisville, North Carolina, near Raleigh–Durham International Airport, killing 15."
+    },
+    {
+      "type": "Birth",
+      "year": "1928",
+      "text": "Solomon Feferman, American philosopher and mathematician (died 2016)"
+    },
+    {
+      "type": "Birth",
+      "year": "1484",
+      "text": "Paul Speratus, German Lutheran (died 1551)"
+    },
+    {
       "type": "Birth",
       "year": "1957",
       "text": "Steve Buscemi, American actor and director"
+    },
+    {
+      "type": "Birth",
+      "year": "1952",
+      "text": "Muhsin Kenon, American basketball player"
+    },
+    {
+      "type": "Birth",
+      "year": "1959",
+      "text": "Johnny Whitaker, American actor"
+    },
+    {
+      "type": "Birth",
+      "year": "1998",
+      "text": "Ian Seymour, American baseball pitcher"
+    },
+    {
+      "type": "Birth",
+      "year": "1885",
+      "text": "Annie Dale Biddle Andrews, American mathematician (died 1940)"
+    },
+    {
+      "type": "Birth",
+      "year": "1975",
+      "text": "Matthew LeCroy, American baseball player and manager"
+    },
+    {
+      "type": "Birth",
+      "year": "1887",
+      "text": "Alvin C. York, American colonel, Medal of Honor recipient (died 1964)"
+    },
+    {
+      "type": "Event",
+      "year": "1864",
+      "text": "American Civil War: Sherman's March to the Sea: The Second Battle of Fort McAllister ends with the fort being seized by Union forces under General William B. Hazen, threatening the city of Savannah with investment."
+    },
+    {
+      "type": "Birth",
+      "year": "1950",
+      "text": "Wendie Malick, American actress"
+    },
+    {
+      "type": "Birth",
+      "year": "1993",
+      "text": "Danielle Collins, American tennis player"
+    },
+    {
+      "type": "Event",
+      "year": "2001",
+      "text": "Indian Parliament attack: Sansad Bhavan, the building housing the Indian Parliament, is attacked by five Jaish-e-Mohammed terrorists. Twelve people are killed, including the terrorists."
+    },
+    {
+      "type": "Birth",
+      "year": "1874",
+      "text": "Josef Lhévinne, Russian pianist and educator (died 1944)"
+    },
+    {
+      "type": "Birth",
+      "year": "2002",
+      "text": "Brock Bowers, American football player"
+    },
+    {
+      "type": "Event",
+      "year": "1949",
+      "text": "The Knesset votes to move the capital of Israel from Tel Aviv to Jerusalem."
+    },
+    {
+      "type": "Birth",
+      "year": "1988",
+      "text": "Rickie Fowler, American golfer"
+    },
+    {
+      "type": "Event",
+      "year": "1962",
+      "text": "NASA launches Relay 1, the first active repeater communications satellite in orbit."
+    },
+    {
+      "type": "Birth",
+      "year": "1908",
+      "text": "Van Heflin, American film actor (died 1971)"
+    },
+    {
+      "type": "Birth",
+      "year": "1989",
+      "text": "Taylor Swift, American singer-songwriter"
+    },
+    {
+      "type": "Event",
+      "year": "1862",
+      "text": "American Civil War: At the Battle of Fredericksburg, Confederate General Robert E. Lee repulses attacks by Union Major General Ambrose Burnside on Marye's Heights, inflicting heavy casualties."
+    },
+    {
+      "type": "Birth",
+      "year": "1975",
+      "text": "James Kyson, American actor"
+    },
+    {
+      "type": "Birth",
+      "year": "1990",
+      "text": "Arantxa Rus, Dutch tennis player"
+    },
+    {
+      "type": "Event",
+      "year": "1294",
+      "text": "Saint Celestine V resigns the papacy after only five months to return to his previous life as an ascetic hermit."
+    },
+    {
+      "type": "Event",
+      "year": "1937",
+      "text": "Second Sino-Japanese War: Battle of Nanking: The city of Nanjing, defended by the National Revolutionary Army under the command of General Tang Shengzhi, falls to the Japanese. This is followed by the Nanking Massacre, in which Japanese troops rape and slaughter hundreds of thousands of civilians."
+    },
+    {
+      "type": "Birth",
+      "year": "1499",
+      "text": "Justus Menius, German Lutheran pastor (died 1558)"
+    },
+    {
+      "type": "Death",
+      "year": "1947",
+      "text": "Henry James, American lawyer and author (born 1879)"
+    },
+    {
+      "type": "Event",
+      "year": "1643",
+      "text": "English Civil War: The Battle of Alton takes place in Hampshire."
     }
   ],
   "source": "Wikipedia"
