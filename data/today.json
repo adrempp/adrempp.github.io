@@ -2,9 +2,144 @@
   "date": "2026-12-14",
   "items": [
     {
+      "type": "Birth",
+      "year": "1974",
+      "text": "Billy Koch, American baseball player"
+    },
+    {
+      "type": "Birth",
+      "year": "1982",
+      "text": "Josh Fields, American baseball player"
+    },
+    {
+      "type": "Birth",
+      "year": "1996",
+      "text": "Barbie Ferreira, American actress and model"
+    },
+    {
       "type": "Event",
-      "year": "1962",
-      "text": "NASA's Mariner 2 becomes the first spacecraft to fly by Venus."
+      "year": "1992",
+      "text": "War in Abkhazia: Siege of Tkvarcheli: A helicopter carrying evacuees from Tkvarcheli is shot down, resulting in at least 52 deaths, including 25 children. The incident catalyses more concerted Russian military intervention on behalf of Abkhazia."
+    },
+    {
+      "type": "Death",
+      "year": "1943",
+      "text": "John Harvey Kellogg, American physician and businessman, co-invented corn flakes (born 1852)"
+    },
+    {
+      "type": "Event",
+      "year": "1955",
+      "text": "Albania, Austria, Bulgaria, Cambodia, Ceylon, Finland, Hungary, Ireland, Italy, Jordan, Laos, Libya, Nepal, Portugal, Romania and Spain join the United Nations through United Nations Security Council Resolution 109."
+    },
+    {
+      "type": "Birth",
+      "year": "1932",
+      "text": "Abbe Lane, American actress, singer, and dancer (died 2026)"
+    },
+    {
+      "type": "Birth",
+      "year": "1998",
+      "text": "Lonnie Walker IV, American basketball player"
+    },
+    {
+      "type": "Birth",
+      "year": "1941",
+      "text": "Karan Armstrong, American soprano and actress (died 2021)"
+    },
+    {
+      "type": "Birth",
+      "year": "1991",
+      "text": "Offset, American rapper"
+    },
+    {
+      "type": "Birth",
+      "year": "1908",
+      "text": "Morey Amsterdam, American actor, singer, and screenwriter (died 1996)"
+    },
+    {
+      "type": "Event",
+      "year": "1963",
+      "text": "The dam containing the Baldwin Hills Reservoir bursts, killing five people and damaging hundreds of homes in Los Angeles, California."
+    },
+    {
+      "type": "Event",
+      "year": "1918",
+      "text": "Giacomo Puccini's comic opera Gianni Schicchi premieres at the Metropolitan Opera in New York City."
+    },
+    {
+      "type": "Birth",
+      "year": "1918",
+      "text": "James T. Aubrey, American broadcaster (died 1994)"
+    },
+    {
+      "type": "Event",
+      "year": "2003",
+      "text": "Pakistani President Pervez Musharraf narrowly escapes an assassination attempt."
+    },
+    {
+      "type": "Birth",
+      "year": "1975",
+      "text": "Justin Furstenfeld, American singer-songwriter, guitarist, and producer"
+    },
+    {
+      "type": "Event",
+      "year": "1863",
+      "text": "American Civil War: The Confederate victory under General James Longstreet at the Battle of Bean's Station in East Tennessee ends the Knoxville Campaign, but achieves very little as Longstreet returns to Virginia next spring."
+    },
+    {
+      "type": "Birth",
+      "year": "1916",
+      "text": "Shirley Jackson, American novelist and short story writer (died 1965)"
+    },
+    {
+      "type": "Event",
+      "year": "1902",
+      "text": "The Commercial Pacific Cable Company lays the first Pacific telegraph cable, from San Francisco to Honolulu."
+    },
+    {
+      "type": "Birth",
+      "year": "1979",
+      "text": "Autumn Durald Arkapaw, American cinematographer"
+    },
+    {
+      "type": "Birth",
+      "year": "1960",
+      "text": "Don Franklin, American actor"
+    },
+    {
+      "type": "Event",
+      "year": "1812",
+      "text": "The French invasion of Russia comes to an end as the remnants of the Grande Armée are expelled from Russia."
+    },
+    {
+      "type": "Event",
+      "year": "1903",
+      "text": "The Wright brothers make their first attempt to fly with the Wright Flyer at Kitty Hawk, North Carolina."
+    },
+    {
+      "type": "Event",
+      "year": "1940",
+      "text": "Plutonium (specifically Pu-238) is first isolated at Berkeley, California."
+    },
+    {
+      "type": "Birth",
+      "year": "1955",
+      "text": "Jill Pipher, American mathematician and academic"
+    },
+    {
+      "type": "Event",
+      "year": "2025",
+      "text": "At least 16 people are killed, including one gunman, and 43 injured in a mass shooting during a Hanukkah celebration at Bondi Beach in the deadliest terror incident in Australia."
+    },
+    {
+      "type": "Event",
+      "year": "1981",
+      "text": "Arab–Israeli conflict: Israel's Knesset ratifies the Golan Heights Law, extending Israeli law to the Golan Heights."
+    },
+    {
+      "type": "Birth",
+      "year": "1969",
+      "text": "Dave Nilsson, Australian baseball player and manager"
     },
     {
       "type": "Event",
@@ -13,8 +148,43 @@
     },
     {
       "type": "Event",
-      "year": "1998",
-      "text": "Yugoslav Wars: The Yugoslav Army ambushes a group of Kosovo Liberation Army fighters attempting to smuggle weapons from Albania into Kosovo, killing 36."
+      "year": "1964",
+      "text": "American Civil Rights Movement: Heart of Atlanta Motel v. United States: The Supreme Court of the United States rules that Congress can use the Constitution's Commerce Clause to fight discrimination."
+    },
+    {
+      "type": "Birth",
+      "year": "1947",
+      "text": "Dilma Rousseff, Brazilian economist and politician, 36th President of Brazil"
+    },
+    {
+      "type": "Event",
+      "year": "1814",
+      "text": "War of 1812: The Royal Navy seizes control of Lake Borgne, Louisiana."
+    },
+    {
+      "type": "Birth",
+      "year": "1904",
+      "text": "Virginia Coffey, American civil rights activist (died 2003)"
+    },
+    {
+      "type": "Birth",
+      "year": "1902",
+      "text": "Frances Bavier, American actress (died 1989)"
+    },
+    {
+      "type": "Event",
+      "year": "2012",
+      "text": "Sandy Hook Elementary School shooting: Twenty-eight people, including the gunman, are killed in Sandy Hook, Connecticut."
+    },
+    {
+      "type": "Birth",
+      "year": "2001",
+      "text": "Joshua Rush, American actor and activist"
+    },
+    {
+      "type": "Birth",
+      "year": "1934",
+      "text": "Charlie Hodge, American guitarist and singer (died 2006)"
     },
     {
       "type": "Birth",
@@ -23,28 +193,23 @@
     },
     {
       "type": "Event",
-      "year": "1963",
-      "text": "The dam containing the Baldwin Hills Reservoir bursts, killing five people and damaging hundreds of homes in Los Angeles, California."
+      "year": "1836",
+      "text": "The Toledo War unofficially ends as the \"Frostbitten Convention\" votes to accept Congress' terms for admitting Michigan as a U.S. state."
     },
     {
       "type": "Birth",
-      "year": "1997",
-      "text": "DK Metcalf, American football player"
+      "year": "1946",
+      "text": "Michael Ovitz, American talent agent, co-founded Creative Artists Agency"
     },
     {
       "type": "Birth",
-      "year": "1908",
-      "text": "Morey Amsterdam, American actor, singer, and screenwriter (died 1996)"
+      "year": "1932",
+      "text": "Charlie Rich, American singer-songwriter and guitarist (died 1995)"
     },
     {
       "type": "Birth",
-      "year": "1902",
-      "text": "Frances Bavier, American actress (died 1989)"
-    },
-    {
-      "type": "Birth",
-      "year": "1918",
-      "text": "James T. Aubrey, American broadcaster (died 1994)"
+      "year": "1987",
+      "text": "Kenneth Medwood, Belizean-American hurdler"
     },
     {
       "type": "Event",
@@ -57,184 +222,29 @@
       "text": "New South Wales Premier Charles Wade signs the Seat of Government Surrender Act 1909, formally completing the transfer of State land to the Commonwealth to create the Australian Capital Territory."
     },
     {
-      "type": "Event",
-      "year": "1992",
-      "text": "War in Abkhazia: Siege of Tkvarcheli: A helicopter carrying evacuees from Tkvarcheli is shot down, resulting in at least 52 deaths, including 25 children. The incident catalyses more concerted Russian military intervention on behalf of Abkhazia."
+      "type": "Birth",
+      "year": "1927",
+      "text": "Richard Cassilly, American tenor and actor (died 1998)"
     },
     {
-      "type": "Event",
-      "year": "1836",
-      "text": "The Toledo War unofficially ends as the \"Frostbitten Convention\" votes to accept Congress' terms for admitting Michigan as a U.S. state."
-    },
-    {
-      "type": "Event",
-      "year": "1940",
-      "text": "Plutonium (specifically Pu-238) is first isolated at Berkeley, California."
+      "type": "Birth",
+      "year": "1984",
+      "text": "Jackson Rathbone, American actor, singer, and musician"
     },
     {
       "type": "Event",
-      "year": "2012",
-      "text": "Sandy Hook Elementary School shooting: Twenty-eight people, including the gunman, are killed in Sandy Hook, Connecticut."
-    },
-    {
-      "type": "Event",
-      "year": "1819",
-      "text": "Alabama becomes the 22nd U.S. state."
-    },
-    {
-      "type": "Birth",
-      "year": "1946",
-      "text": "Michael Ovitz, American talent agent, co-founded Creative Artists Agency"
-    },
-    {
-      "type": "Event",
-      "year": "1964",
-      "text": "American Civil Rights Movement: Heart of Atlanta Motel v. United States: The Supreme Court of the United States rules that Congress can use the Constitution's Commerce Clause to fight discrimination."
-    },
-    {
-      "type": "Birth",
-      "year": "1946",
-      "text": "Patty Duke, American actress (died 2016)"
-    },
-    {
-      "type": "Event",
-      "year": "1863",
-      "text": "American Civil War: The Confederate victory under General James Longstreet at the Battle of Bean's Station in East Tennessee ends the Knoxville Campaign, but achieves very little as Longstreet returns to Virginia next spring."
-    },
-    {
-      "type": "Birth",
-      "year": "1952",
-      "text": "John Lurie, American actor, saxophonist, painter, director, and producer"
-    },
-    {
-      "type": "Birth",
-      "year": "1966",
-      "text": "Anthony Mason, American basketball player (died 2015)"
-    },
-    {
-      "type": "Birth",
-      "year": "1995",
-      "text": "Ivan Barbashev, Russian ice hockey player"
-    },
-    {
-      "type": "Birth",
-      "year": "1922",
-      "text": "Junior J. Spurrier, American sergeant, Medal of Honor recipient (died 1984)"
-    },
-    {
-      "type": "Event",
-      "year": "1780",
-      "text": "Founding Father Alexander Hamilton marries Elizabeth Schuyler Hamilton at the Schuyler Mansion in Albany, New York."
-    },
-    {
-      "type": "Event",
-      "year": "1814",
-      "text": "War of 1812: The Royal Navy seizes control of Lake Borgne, Louisiana."
-    },
-    {
-      "type": "Birth",
-      "year": "1965",
-      "text": "Ted Raimi, American actor, director, and screenwriter"
-    },
-    {
-      "type": "Birth",
-      "year": "1932",
-      "text": "Charlie Rich, American singer-songwriter and guitarist (died 1995)"
-    },
-    {
-      "type": "Event",
-      "year": "2003",
-      "text": "Pakistani President Pervez Musharraf narrowly escapes an assassination attempt."
-    },
-    {
-      "type": "Birth",
-      "year": "1959",
-      "text": "Bob Paris, American-Canadian bodybuilder and actor"
-    },
-    {
-      "type": "Birth",
-      "year": "1991",
-      "text": "Offset, American rapper"
-    },
-    {
-      "type": "Birth",
-      "year": "1975",
-      "text": "KaDee Strickland, American actress"
-    },
-    {
-      "type": "Event",
-      "year": "1999",
-      "text": "Torrential rains cause flash floods in Vargas, Venezuela, resulting in tens of thousands of deaths, the destruction of thousands of homes, and the complete collapse of the state's infrastructure."
-    },
-    {
-      "type": "Birth",
-      "year": "1932",
-      "text": "Abbe Lane, American actress, singer, and dancer (died 2026)"
-    },
-    {
-      "type": "Birth",
-      "year": "1948",
-      "text": "Dee Wallace, American actress"
-    },
-    {
-      "type": "Event",
-      "year": "1902",
-      "text": "The Commercial Pacific Cable Company lays the first Pacific telegraph cable, from San Francisco to Honolulu."
-    },
-    {
-      "type": "Birth",
-      "year": "1988",
-      "text": "Vanessa Hudgens, American actress and singer"
-    },
-    {
-      "type": "Birth",
-      "year": "1976",
-      "text": "Leland Chapman, American bounty hunter"
-    },
-    {
-      "type": "Birth",
-      "year": "1939",
-      "text": "Ernie Davis, American football player (died 1963)"
-    },
-    {
-      "type": "Death",
-      "year": "1935",
-      "text": "Stanley G. Weinbaum, American author (born 1902)"
-    },
-    {
-      "type": "Birth",
-      "year": "1931",
-      "text": "Vladimir-Georg Karassev-Orgusaar, Estonian director and politician (died 2015)"
-    },
-    {
-      "type": "Birth",
-      "year": "1909",
-      "text": "Edward Lawrie Tatum, American geneticist and academic, Nobel Prize laureate (died 1975)"
-    },
-    {
-      "type": "Event",
-      "year": "1812",
-      "text": "The French invasion of Russia comes to an end as the remnants of the Grande Armée are expelled from Russia."
-    },
-    {
-      "type": "Birth",
       "year": "1998",
-      "text": "Lonnie Walker IV, American basketball player"
-    },
-    {
-      "type": "Event",
-      "year": "2025",
-      "text": "At least 16 people are killed, including one gunman, and 43 injured in a mass shooting during a Hanukkah celebration at Bondi Beach in the deadliest terror incident in Australia."
+      "text": "Yugoslav Wars: The Yugoslav Army ambushes a group of Kosovo Liberation Army fighters attempting to smuggle weapons from Albania into Kosovo, killing 36."
     },
     {
       "type": "Birth",
-      "year": "1947",
-      "text": "Christopher Parkening, American guitarist and educator"
+      "year": "1911",
+      "text": "Hans von Ohain, German-American physicist and engineer (died 1998)"
     },
     {
-      "type": "Death",
-      "year": "1994",
-      "text": "Orval Faubus, American soldier and politician, 36th Governor of Arkansas (born 1910)"
+      "type": "Birth",
+      "year": "1930",
+      "text": "Fred Gray, American attorney, civil rights movement legal representative"
     },
     {
       "type": "Event",
@@ -242,19 +252,14 @@
       "text": "St. Lucia's flood: The Zuiderzee sea wall in the Netherlands collapses, killing over 50,000 people."
     },
     {
-      "type": "Birth",
-      "year": "1963",
-      "text": "Diana Gansky, German discus thrower"
+      "type": "Event",
+      "year": "1999",
+      "text": "Torrential rains cause flash floods in Vargas, Venezuela, resulting in tens of thousands of deaths, the destruction of thousands of homes, and the complete collapse of the state's infrastructure."
     },
     {
-      "type": "Birth",
-      "year": "1981",
-      "text": "Johnny Jeter, American wrestler"
-    },
-    {
-      "type": "Birth",
-      "year": "1996",
-      "text": "Barbie Ferreira, American actress and model"
+      "type": "Death",
+      "year": "2024",
+      "text": "Isak Andic, Turkish-Spanish billionaire businessman (born 1953)"
     },
     {
       "type": "Birth",
@@ -263,28 +268,13 @@
     },
     {
       "type": "Birth",
+      "year": "1944",
+      "text": "Graham Kirkham, Baron Kirkham, English businessman, founded DFS"
+    },
+    {
+      "type": "Birth",
       "year": "1963",
       "text": "William Bedford, American basketball player"
-    },
-    {
-      "type": "Event",
-      "year": "1918",
-      "text": "Giacomo Puccini's comic opera Gianni Schicchi premieres at the Metropolitan Opera in New York City."
-    },
-    {
-      "type": "Event",
-      "year": "1981",
-      "text": "Arab–Israeli conflict: Israel's Knesset ratifies the Golan Heights Law, extending Israeli law to the Golan Heights."
-    },
-    {
-      "type": "Death",
-      "year": "2014",
-      "text": "Bess Myerson, American model, activist, game show panelist and television personality; Miss America 1945 (born 1924)"
-    },
-    {
-      "type": "Event",
-      "year": "1955",
-      "text": "Albania, Austria, Bulgaria, Cambodia, Ceylon, Finland, Hungary, Ireland, Italy, Jordan, Laos, Libya, Nepal, Portugal, Romania and Spain join the United Nations through United Nations Security Council Resolution 109."
     },
     {
       "type": "Birth",
@@ -292,14 +282,24 @@
       "text": "John Brown, American basketball player"
     },
     {
-      "type": "Event",
-      "year": "1903",
-      "text": "The Wright brothers make their first attempt to fly with the Wright Flyer at Kitty Hawk, North Carolina."
+      "type": "Death",
+      "year": "2014",
+      "text": "Fred Thurston, American football player (born 1933)"
     },
     {
-      "type": "Birth",
-      "year": "1922",
-      "text": "Nikolay Basov, Russian physicist and academic, Nobel Prize laureate (died 2001)"
+      "type": "Event",
+      "year": "1962",
+      "text": "NASA's Mariner 2 becomes the first spacecraft to fly by Venus."
+    },
+    {
+      "type": "Event",
+      "year": "1819",
+      "text": "Alabama becomes the 22nd U.S. state."
+    },
+    {
+      "type": "Event",
+      "year": "1780",
+      "text": "Founding Father Alexander Hamilton marries Elizabeth Schuyler Hamilton at the Schuyler Mansion in Albany, New York."
     }
   ],
   "source": "Wikipedia"
