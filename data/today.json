@@ -3,193 +3,13 @@
   "items": [
     {
       "type": "Birth",
-      "year": "1863",
-      "text": "Arthur Dehon Little, American chemist and engineer (died 1935)"
+      "year": "1953",
+      "text": "Robert Charles Wilson, American-Canadian author"
     },
     {
       "type": "Birth",
-      "year": "1907",
-      "text": "Gordon Douglas, American actor, director, and screenwriter (died 1993)"
-    },
-    {
-      "type": "Birth",
-      "year": "1909",
-      "text": "Sattar Bahlulzade, Azerbaijani-Russian painter (died 1974)"
-    },
-    {
-      "type": "Birth",
-      "year": "1991",
-      "text": "Alana Haim, American musician and actress"
-    },
-    {
-      "type": "Birth",
-      "year": "1951",
-      "text": "George Donikian, Australian radio and television host"
-    },
-    {
-      "type": "Event",
-      "year": "1917",
-      "text": "World War I: An armistice between Russia and the Central Powers is signed."
-    },
-    {
-      "type": "Event",
-      "year": "1970",
-      "text": "Soviet spacecraft Venera 7 successfully lands on Venus. It is the first successful soft landing on another planet."
-    },
-    {
-      "type": "Event",
-      "year": "1942",
-      "text": "World War II: The Battle of Mount Austen, the Galloping Horse, and the Sea Horse begins during the Guadalcanal campaign."
-    },
-    {
-      "type": "Event",
-      "year": "1893",
-      "text": "Symphony No. 9 (\"From the New World\" a.k.a. the \"New World Symphony\") by Antonín Dvořák premieres in a public afternoon rehearsal at Carnegie Hall in New York City, followed by a concert premiere on the evening of December 16."
-    },
-    {
-      "type": "Event",
-      "year": "1973",
-      "text": "John Paul Getty III, grandson of American billionaire J. Paul Getty, is found alive near Naples, Italy, after being kidnapped by an Italian gang on July 10."
-    },
-    {
-      "type": "Event",
-      "year": "1944",
-      "text": "World War II: a single-engine UC-64A Norseman aeroplane carrying United States Army Air Forces Major Glenn Miller is lost in a flight over the English Channel."
-    },
-    {
-      "type": "Birth",
-      "year": "1983",
-      "text": "Sophia Young, Vincentian-American basketball player"
-    },
-    {
-      "type": "Birth",
-      "year": "1918",
-      "text": "Jeff Chandler, American actor (died 1961)"
-    },
-    {
-      "type": "Event",
-      "year": "1864",
-      "text": "American Civil War: The Battle of Nashville begins at Nashville, Tennessee, and ends the following day with the destruction of the Confederate Army of Tennessee under General John Bell Hood as a fighting force by the Union Army of the Cumberland under General George H. Thomas."
-    },
-    {
-      "type": "Event",
-      "year": "1914",
-      "text": "World War I: The Serbian Army recaptures Belgrade from the invading Austro-Hungarian Army."
-    },
-    {
-      "type": "Birth",
-      "year": "1886",
-      "text": "Florence Jepperson Madsen, American contralto singer and professor of music (died 1977)"
-    },
-    {
-      "type": "Death",
-      "year": "2003",
-      "text": "George Fisher, American cartoonist (born 1923)"
-    },
-    {
-      "type": "Birth",
-      "year": "1926",
-      "text": "Bill Pitt, Australian race car driver (died 2017)"
-    },
-    {
-      "type": "Event",
-      "year": "1903",
-      "text": "Italian American food-cart vendor Italo Marchiony receives a U.S. patent for inventing a machine that makes ice cream cones."
-    },
-    {
-      "type": "Event",
-      "year": "2013",
-      "text": "The South Sudanese Civil War begins when opposition leaders Dr. Riek Machar, Pagan Amum and Rebecca Nyandeng vote to boycott the meeting of the National Liberation Council at Nyakuron."
-    },
-    {
-      "type": "Event",
-      "year": "1836",
-      "text": "The U.S. Patent Office building in Washington, D.C., nearly burns to the ground, destroying all 9,957 patents issued by the federal government to that date, as well as 7,000 related patent models."
-    },
-    {
-      "type": "Birth",
-      "year": "1910",
-      "text": "John Hammond, American record producer and critic (died 1987)"
-    },
-    {
-      "type": "Birth",
-      "year": "130",
-      "text": "Lucius Verus, Roman emperor (died 169)"
-    },
-    {
-      "type": "Birth",
-      "year": "1963",
-      "text": "Ellie Cornell, American actress and producer"
-    },
-    {
-      "type": "Event",
-      "year": "1862",
-      "text": "American Civil War: The Battle of Fredericksburg ends in a Union defeat as General Ambrose Burnside withdraws the Army of the Potomac across the Rappahannock River."
-    },
-    {
-      "type": "Event",
-      "year": "533",
-      "text": "Vandalic War: Byzantine general Belisarius defeats the Vandals, commanded by King Gelimer, at the Battle of Tricamarum."
-    },
-    {
-      "type": "Birth",
-      "year": "1981",
-      "text": "Roman Pavlyuchenko, Russian footballer"
-    },
-    {
-      "type": "Birth",
-      "year": "1948",
-      "text": "Charlie Scott, American basketball player"
-    },
-    {
-      "type": "Event",
-      "year": "1791",
-      "text": "The United States Bill of Rights becomes law when ratified by the Virginia General Assembly."
-    },
-    {
-      "type": "Birth",
-      "year": "1951",
-      "text": "Tim Webster, Australian radio and television host"
-    },
-    {
-      "type": "Event",
-      "year": "2001",
-      "text": "The Leaning Tower of Pisa reopens after 11 years and $27,000,000 spent to stabilize it, without fixing its famous lean."
-    },
-    {
-      "type": "Birth",
-      "year": "2000",
-      "text": "Kayvon Thibodeaux, American football player"
-    },
-    {
-      "type": "Birth",
-      "year": "1988",
-      "text": "Erik Gustafsson, Swedish ice hockey player"
-    },
-    {
-      "type": "Event",
-      "year": "2005",
-      "text": "Introduction of the Lockheed Martin F-22 Raptor into USAF active service."
-    },
-    {
-      "type": "Death",
-      "year": "1958",
-      "text": "Wolfgang Pauli, Austrian-Swiss physicist and academic, Nobel Prize laureate (born 1900)"
-    },
-    {
-      "type": "Birth",
-      "year": "1924",
-      "text": "Frank W. J. Olver, English-American mathematician and academic (died 2013)"
-    },
-    {
-      "type": "Birth",
-      "year": "1974",
-      "text": "P. J. Byrne, American actor"
-    },
-    {
-      "type": "Event",
-      "year": "1778",
-      "text": "American Revolutionary War: British and French fleets clash in the Battle of St. Lucia."
+      "year": "1997",
+      "text": "Maude Apatow, American actress"
     },
     {
       "type": "Event",
@@ -198,23 +18,198 @@
     },
     {
       "type": "Event",
-      "year": "1871",
-      "text": "Sixteen-year-old telegraphist Ella Stewart keys and sends the first telegraphed message from Arizona Territory at the Deseret Telegraph Company office in Pipe Spring."
+      "year": "1970",
+      "text": "Soviet spacecraft Venera 7 successfully lands on Venus. It is the first successful soft landing on another planet."
     },
     {
       "type": "Birth",
-      "year": "1918",
-      "text": "Chihiro Iwasaki, Japanese painter and illustrator (died 1974)"
+      "year": "1928",
+      "text": "Friedensreich Hundertwasser, Austrian-New Zealand painter and architect (died 2000)"
     },
     {
       "type": "Birth",
-      "year": "1891",
-      "text": "A.P. Carter, American country singer-songwriter and musician (died 1960)"
+      "year": "2000",
+      "text": "Kayvon Thibodeaux, American football player"
+    },
+    {
+      "type": "Event",
+      "year": "2001",
+      "text": "The Leaning Tower of Pisa reopens after 11 years and $27,000,000 spent to stabilize it, without fixing its famous lean."
+    },
+    {
+      "type": "Event",
+      "year": "1973",
+      "text": "The American Psychiatric Association votes 13–0 to remove homosexuality from its official list of psychiatric disorders, the Diagnostic and Statistical Manual of Mental Disorders."
+    },
+    {
+      "type": "Event",
+      "year": "2005",
+      "text": "Introduction of the Lockheed Martin F-22 Raptor into USAF active service."
+    },
+    {
+      "type": "Event",
+      "year": "1914",
+      "text": "A gas explosion at Mitsubishi Hōjō coal mine, in Kyushu, Japan, kills 687."
+    },
+    {
+      "type": "Birth",
+      "year": "1950",
+      "text": "Melanie Chartoff, American actress and comedian"
+    },
+    {
+      "type": "Birth",
+      "year": "1983",
+      "text": "Ronnie Radke, American singer-songwriter, guitarist, and producer"
+    },
+    {
+      "type": "Birth",
+      "year": "1948",
+      "text": "Charlie Scott, American basketball player"
+    },
+    {
+      "type": "Birth",
+      "year": "1950",
+      "text": "Sylvester James Gates, American theoretical physicist and professor"
+    },
+    {
+      "type": "Event",
+      "year": "1965",
+      "text": "Project Gemini: Gemini 6A, crewed by Wally Schirra and Thomas Stafford, is launched from Cape Kennedy, Florida. Four orbits later, it achieves the first space rendezvous, with Gemini 7."
+    },
+    {
+      "type": "Birth",
+      "year": "1960",
+      "text": "Walter Werzowa, Austrian composer and producer"
+    },
+    {
+      "type": "Birth",
+      "year": "1956",
+      "text": "John Lee Hancock, American screenwriter, film director, and producer"
+    },
+    {
+      "type": "Event",
+      "year": "533",
+      "text": "Vandalic War: Byzantine general Belisarius defeats the Vandals, commanded by King Gelimer, at the Battle of Tricamarum."
+    },
+    {
+      "type": "Birth",
+      "year": "1939",
+      "text": "Cindy Birdsong, American singer-songwriter"
+    },
+    {
+      "type": "Event",
+      "year": "2010",
+      "text": "A boat carrying 90 asylum seekers crashes into rocks off the coast of Christmas Island, Australia, killing 48 people."
+    },
+    {
+      "type": "Event",
+      "year": "1905",
+      "text": "The Pushkin House is established in Saint Petersburg, Russia, to preserve the cultural heritage of Alexander Pushkin."
+    },
+    {
+      "type": "Birth",
+      "year": "1892",
+      "text": "J. Paul Getty, American-English businessman and art collector, founded Getty Oil (died 1976)"
+    },
+    {
+      "type": "Event",
+      "year": "1978",
+      "text": "U.S. President Jimmy Carter announces that the United States will recognize the People's Republic of China and sever diplomatic relations with the Republic of China (Taiwan)."
+    },
+    {
+      "type": "Event",
+      "year": "1944",
+      "text": "World War II: a single-engine UC-64A Norseman aeroplane carrying United States Army Air Forces Major Glenn Miller is lost in a flight over the English Channel."
+    },
+    {
+      "type": "Death",
+      "year": "2011",
+      "text": "Bob Brookmeyer, American trombone player and composer (born 1929)"
+    },
+    {
+      "type": "Event",
+      "year": "1778",
+      "text": "American Revolutionary War: British and French fleets clash in the Battle of St. Lucia."
+    },
+    {
+      "type": "Event",
+      "year": "1973",
+      "text": "John Paul Getty III, grandson of American billionaire J. Paul Getty, is found alive near Naples, Italy, after being kidnapped by an Italian gang on July 10."
+    },
+    {
+      "type": "Event",
+      "year": "1862",
+      "text": "American Civil War: The Battle of Fredericksburg ends in a Union defeat as General Ambrose Burnside withdraws the Army of the Potomac across the Rappahannock River."
+    },
+    {
+      "type": "Event",
+      "year": "1864",
+      "text": "American Civil War: The Battle of Nashville begins at Nashville, Tennessee, and ends the following day with the destruction of the Confederate Army of Tennessee under General John Bell Hood as a fighting force by the Union Army of the Cumberland under General George H. Thomas."
+    },
+    {
+      "type": "Birth",
+      "year": "1923",
+      "text": "Pierre Cossette, American producer and manager (died 2009)"
+    },
+    {
+      "type": "Event",
+      "year": "1917",
+      "text": "World War I: An armistice between Russia and the Central Powers is signed."
+    },
+    {
+      "type": "Birth",
+      "year": "1926",
+      "text": "Bill Pitt, Australian race car driver (died 2017)"
+    },
+    {
+      "type": "Birth",
+      "year": "1923",
+      "text": "Freeman Dyson, English-American physicist and mathematician (died 2020)"
+    },
+    {
+      "type": "Event",
+      "year": "687",
+      "text": "Pope Sergius I is elected as a compromise between antipopes Paschal and Theodore."
+    },
+    {
+      "type": "Birth",
+      "year": "1896",
+      "text": "Betty Smith, American author and playwright (died 1972)"
     },
     {
       "type": "Event",
       "year": "1651",
       "text": "Castle Cornet in Guernsey, the last stronghold which had supported the King in the Third English Civil War, surrenders."
+    },
+    {
+      "type": "Event",
+      "year": "1871",
+      "text": "Sixteen-year-old telegraphist Ella Stewart keys and sends the first telegraphed message from Arizona Territory at the Deseret Telegraph Company office in Pipe Spring."
+    },
+    {
+      "type": "Event",
+      "year": "1893",
+      "text": "Symphony No. 9 (\"From the New World\" a.k.a. the \"New World Symphony\") by Antonín Dvořák premieres in a public afternoon rehearsal at Carnegie Hall in New York City, followed by a concert premiere on the evening of December 16."
+    },
+    {
+      "type": "Event",
+      "year": "1960",
+      "text": "Richard Pavlick is arrested for plotting to assassinate U.S. President-Elect John F. Kennedy."
+    },
+    {
+      "type": "Birth",
+      "year": "1888",
+      "text": "Maxwell Anderson, American journalist and playwright (died 1959)"
+    },
+    {
+      "type": "Birth",
+      "year": "1946",
+      "text": "Carmine Appice, American drummer and songwriter"
+    },
+    {
+      "type": "Birth",
+      "year": "1963",
+      "text": "Ellie Cornell, American actress and producer"
     },
     {
       "type": "Event",
@@ -227,59 +222,29 @@
       "text": "The Holocaust in Ukraine: German troops murder over 15,000 Jews at Drobytsky Yar, a ravine southeast of the city of Kharkiv."
     },
     {
+      "type": "Death",
+      "year": "1812",
+      "text": "Shneur Zalman, Russian rabbi, author and founder of Chabad (born 1745)"
+    },
+    {
       "type": "Event",
-      "year": "1905",
-      "text": "The Pushkin House is established in Saint Petersburg, Russia, to preserve the cultural heritage of Alexander Pushkin."
+      "year": "1903",
+      "text": "Italian American food-cart vendor Italo Marchiony receives a U.S. patent for inventing a machine that makes ice cream cones."
     },
     {
       "type": "Birth",
-      "year": "1949",
-      "text": "Don Johnson, American actor"
-    },
-    {
-      "type": "Event",
-      "year": "1960",
-      "text": "Richard Pavlick is arrested for plotting to assassinate U.S. President-Elect John F. Kennedy."
+      "year": "1932",
+      "text": "Jesse Belvin, American singer-songwriter and pianist (died 1960)"
     },
     {
       "type": "Birth",
-      "year": "1928",
-      "text": "Friedensreich Hundertwasser, Austrian-New Zealand painter and architect (died 2000)"
-    },
-    {
-      "type": "Event",
-      "year": "1978",
-      "text": "U.S. President Jimmy Carter announces that the United States will recognize the People's Republic of China and sever diplomatic relations with the Republic of China (Taiwan)."
+      "year": "1567",
+      "text": "Christoph Demantius, German composer, poet, and theorist (died 1643)"
     },
     {
       "type": "Birth",
-      "year": "1959",
-      "text": "Greg Matthews, Australian cricketer"
-    },
-    {
-      "type": "Event",
-      "year": "1965",
-      "text": "Project Gemini: Gemini 6A, crewed by Wally Schirra and Thomas Stafford, is launched from Cape Kennedy, Florida. Four orbits later, it achieves the first space rendezvous, with Gemini 7."
-    },
-    {
-      "type": "Event",
-      "year": "1939",
-      "text": "Gone with the Wind (the highest-grossing film of all-time when adjusted for inflation) receives its premiere at Loew's Grand Theatre in Atlanta, Georgia, United States."
-    },
-    {
-      "type": "Event",
-      "year": "1914",
-      "text": "A gas explosion at Mitsubishi Hōjō coal mine, in Kyushu, Japan, kills 687."
-    },
-    {
-      "type": "Birth",
-      "year": "1896",
-      "text": "Betty Smith, American author and playwright (died 1972)"
-    },
-    {
-      "type": "Event",
-      "year": "1973",
-      "text": "The American Psychiatric Association votes 13–0 to remove homosexuality from its official list of psychiatric disorders, the Diagnostic and Statistical Manual of Mental Disorders."
+      "year": "1963",
+      "text": "Helen Slater, American actress"
     },
     {
       "type": "Event",
@@ -287,19 +252,54 @@
       "text": "King Mahendra of Nepal suspends the country's constitution, dissolves parliament, dismisses the cabinet, and imposes direct rule."
     },
     {
+      "type": "Event",
+      "year": "1942",
+      "text": "World War II: The Battle of Mount Austen, the Galloping Horse, and the Sea Horse begins during the Guadalcanal campaign."
+    },
+    {
+      "type": "Event",
+      "year": "1836",
+      "text": "The U.S. Patent Office building in Washington, D.C., nearly burns to the ground, destroying all 9,957 patents issued by the federal government to that date, as well as 7,000 related patent models."
+    },
+    {
+      "type": "Event",
+      "year": "1939",
+      "text": "Gone with the Wind (the highest-grossing film of all-time when adjusted for inflation) receives its premiere at Loew's Grand Theatre in Atlanta, Georgia, United States."
+    },
+    {
+      "type": "Birth",
+      "year": "1913",
+      "text": "Roger Gaudry, Canadian chemist and businessman (died 2001)"
+    },
+    {
       "type": "Death",
-      "year": "1947",
-      "text": "Crawford Vaughan, Australian politician, 27th Premier of South Australia (born 1874)"
+      "year": "2003",
+      "text": "George Fisher, American cartoonist (born 1923)"
     },
     {
       "type": "Event",
-      "year": "2010",
-      "text": "A boat carrying 90 asylum seekers crashes into rocks off the coast of Christmas Island, Australia, killing 48 people."
+      "year": "1791",
+      "text": "The United States Bill of Rights becomes law when ratified by the Virginia General Assembly."
     },
     {
       "type": "Event",
-      "year": "687",
-      "text": "Pope Sergius I is elected as a compromise between antipopes Paschal and Theodore."
+      "year": "1914",
+      "text": "World War I: The Serbian Army recaptures Belgrade from the invading Austro-Hungarian Army."
+    },
+    {
+      "type": "Birth",
+      "year": "1909",
+      "text": "Eliza Atkins Gleason, American librarian (died 2009)"
+    },
+    {
+      "type": "Birth",
+      "year": "1942",
+      "text": "Kathleen Blanco, American educator and politician, 54th Governor of Louisiana (died 2019)"
+    },
+    {
+      "type": "Event",
+      "year": "2013",
+      "text": "The South Sudanese Civil War begins when opposition leaders Dr. Riek Machar, Pagan Amum and Rebecca Nyandeng vote to boycott the meeting of the National Liberation Council at Nyakuron."
     }
   ],
   "source": "Wikipedia"
