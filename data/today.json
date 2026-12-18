@@ -3,33 +3,98 @@
   "items": [
     {
       "type": "Birth",
-      "year": "1933",
-      "text": "Lonnie Brooks, American blues singer and guitarist (died 2017)"
+      "year": "1968",
+      "text": "Casper Van Dien, American actor and producer"
     },
     {
       "type": "Event",
-      "year": "1932",
-      "text": "The Chicago Bears defeat the Portsmouth Spartans in the first NFL playoff game to win the NFL Championship."
-    },
-    {
-      "type": "Birth",
       "year": "1972",
-      "text": "Raymond Herrera, American drummer and songwriter"
+      "text": "Vietnam War: President Richard Nixon announces that the United States will engage North Vietnam in Operation Linebacker II, a series of Christmas bombings, after peace talks collapsed with North Vietnam on the 13th."
+    },
+    {
+      "type": "Event",
+      "year": "1981",
+      "text": "First flight of the Russian heavy strategic bomber Tu-160, the world's largest combat aircraft, largest supersonic aircraft and largest variable-sweep wing aircraft built."
+    },
+    {
+      "type": "Event",
+      "year": "1966",
+      "text": "Saturn's moon Epimetheus is discovered by astronomer Richard Walker."
     },
     {
       "type": "Birth",
-      "year": "1980",
-      "text": "Christina Aguilera, American singer-songwriter, producer, and actress"
+      "year": "1978",
+      "text": "Ali Curtis, American soccer player"
+    },
+    {
+      "type": "Event",
+      "year": "1957",
+      "text": "A violent F5 tornado wipes out the entire community of Sunfield, Illinois."
+    },
+    {
+      "type": "Death",
+      "year": "2020",
+      "text": "Jerry Relph, American politician and member of the Minnesota Senate (born 1944)"
     },
     {
       "type": "Birth",
-      "year": "1913",
-      "text": "Alfred Bester, American author and screenwriter (died 1987)"
+      "year": "1954",
+      "text": "Ray Liotta, American actor (died 2022)"
     },
     {
       "type": "Birth",
-      "year": "1937",
-      "text": "Nancy Ryles, American politician (died 1990)"
+      "year": "1970",
+      "text": "Rob Van Dam, American wrestler"
+    },
+    {
+      "type": "Birth",
+      "year": "1961",
+      "text": "Angie Stone, American singer, songwriter, and actress (died 2025)"
+    },
+    {
+      "type": "Birth",
+      "year": "1916",
+      "text": "Douglas Fraser, Scottish-American trade union leader and academic (died 2008)"
+    },
+    {
+      "type": "Birth",
+      "year": "1931",
+      "text": "Allen Klein, American businessman and music publisher (died 2009)"
+    },
+    {
+      "type": "Birth",
+      "year": "1888",
+      "text": "Robert Moses, American urban planner (died 1981)"
+    },
+    {
+      "type": "Birth",
+      "year": "1970",
+      "text": "Norman Brown, American singer and guitarist"
+    },
+    {
+      "type": "Birth",
+      "year": "1867",
+      "text": "Foxhall P. Keene, American polo player and horse breeder (died 1941)"
+    },
+    {
+      "type": "Birth",
+      "year": "1935",
+      "text": "Jacques Pépin, French-American chef and author"
+    },
+    {
+      "type": "Event",
+      "year": "1916",
+      "text": "World War I: The Battle of Verdun ends when the second French offensive pushes the Germans back two or three kilometres, causing them to cease their attacks."
+    },
+    {
+      "type": "Birth",
+      "year": "1994",
+      "text": "Natália Kelly, American-Austrian singer"
+    },
+    {
+      "type": "Birth",
+      "year": "1975",
+      "text": "Trish Stratus, Canadian wrestler and actress"
     },
     {
       "type": "Birth",
@@ -42,89 +107,9 @@
       "text": "The Chadian Civil War begins when rebel groups, allegedly backed by neighbouring Sudan, launch an attack in Adré."
     },
     {
-      "type": "Birth",
-      "year": "1969",
-      "text": "Justin Edinburgh, English footballer and manager (died 2019)"
-    },
-    {
-      "type": "Event",
-      "year": "1966",
-      "text": "Saturn's moon Epimetheus is discovered by astronomer Richard Walker."
-    },
-    {
-      "type": "Event",
-      "year": "1957",
-      "text": "A violent F5 tornado wipes out the entire community of Sunfield, Illinois."
-    },
-    {
-      "type": "Birth",
-      "year": "1888",
-      "text": "Robert Moses, American urban planner (died 1981)"
-    },
-    {
-      "type": "Event",
-      "year": "1977",
-      "text": "United Airlines Flight 2860 crashes near Kaysville, Utah, killing all three crew members on board."
-    },
-    {
-      "type": "Birth",
-      "year": "1869",
-      "text": "Edward Willis Redfield, American painter and educator (died 1965)"
-    },
-    {
-      "type": "Birth",
-      "year": "1990",
-      "text": "Sierra Kay, American singer-songwriter"
-    },
-    {
-      "type": "Birth",
-      "year": "1927",
-      "text": "Ramsey Clark, American lawyer and politician, 66th United States Attorney General (died 2021)"
-    },
-    {
-      "type": "Birth",
-      "year": "1922",
-      "text": "Esther Lederberg, American microbiologist (died 2006)"
-    },
-    {
-      "type": "Birth",
-      "year": "1961",
-      "text": "Leila Steinberg, American singer, producer, author, and poet"
-    },
-    {
-      "type": "Event",
-      "year": "1972",
-      "text": "Vietnam War: President Richard Nixon announces that the United States will engage North Vietnam in Operation Linebacker II, a series of Christmas bombings, after peace talks collapsed with North Vietnam on the 13th."
-    },
-    {
       "type": "Event",
       "year": "2017",
       "text": "Amtrak Cascades passenger train 501, derailed near DuPont, Washington, a city in United States near Olympia, Washington killing six people, and injuring 70 others."
-    },
-    {
-      "type": "Event",
-      "year": "1892",
-      "text": "The Nutcracker by Pyotr Ilyich Tchaikovsky premiers in Saint Petersburg, Russia."
-    },
-    {
-      "type": "Event",
-      "year": "1499",
-      "text": "A rebellion breaks out in Alpujarras in response to the forced conversions of Muslims in Spain."
-    },
-    {
-      "type": "Birth",
-      "year": "1860",
-      "text": "Edward MacDowell, American pianist and composer (died 1908)"
-    },
-    {
-      "type": "Birth",
-      "year": "1997",
-      "text": "Alex DeBrincat, American ice hockey player"
-    },
-    {
-      "type": "Event",
-      "year": "1917",
-      "text": "The resolution containing the language of the Eighteenth Amendment to enact Prohibition is passed by the United States Congress."
     },
     {
       "type": "Event",
@@ -132,64 +117,14 @@
       "text": "Kublai Khan renames his empire \"Yuan\" (元 yuán), officially marking the start of the Yuan dynasty of Mongolia and China."
     },
     {
-      "type": "Event",
-      "year": "1916",
-      "text": "World War I: The Battle of Verdun ends when the second French offensive pushes the Germans back two or three kilometres, causing them to cease their attacks."
+      "type": "Birth",
+      "year": "1951",
+      "text": "Bobby Jones, American basketball player"
     },
     {
       "type": "Birth",
-      "year": "1913",
-      "text": "Ray Meyer, American basketball player and coach (died 2006)"
-    },
-    {
-      "type": "Birth",
-      "year": "1984",
-      "text": "Derrick Tribbett, American bass player and singer"
-    },
-    {
-      "type": "Birth",
-      "year": "1932",
-      "text": "Roger Smith, American actor, producer, and screenwriter (died 2017)"
-    },
-    {
-      "type": "Event",
-      "year": "1981",
-      "text": "First flight of the Russian heavy strategic bomber Tu-160, the world's largest combat aircraft, largest supersonic aircraft and largest variable-sweep wing aircraft built."
-    },
-    {
-      "type": "Event",
-      "year": "1777",
-      "text": "The United States celebrates its first Thanksgiving, marking the recent victory by the American rebels over British General John Burgoyne at Saratoga in October."
-    },
-    {
-      "type": "Event",
-      "year": "1999",
-      "text": "NASA launches into orbit the Terra platform carrying five Earth Observation instruments, including ASTER, CERES, MISR, MODIS and MOPITT."
-    },
-    {
-      "type": "Birth",
-      "year": "1938",
-      "text": "Joel Hirschhorn, American songwriter and composer (died 2005)"
-    },
-    {
-      "type": "Birth",
-      "year": "1950",
-      "text": "Leonard Maltin, American historian, author, and critic"
-    },
-    {
-      "type": "Event",
-      "year": "1787",
-      "text": "New Jersey becomes the third state to ratify the U.S. Constitution."
-    },
-    {
-      "type": "Birth",
-      "year": "1978",
-      "text": "Josh Dallas, American actor"
-    },
-    {
-      "type": "Birth",
-      "year": "1946",
-      "text": "Steve Biko, South African activist, founded the Black Consciousness Movement (died 1977)"
+      "year": "1977",
+      "text": "Axwell, Swedish DJ, record producer, member of Swedish House Mafia"
     },
     {
       "type": "Event",
@@ -198,78 +133,28 @@
     },
     {
       "type": "Birth",
-      "year": "1970",
-      "text": "Lucious Harris, American basketball player"
+      "year": "1952",
+      "text": "John Leventhal, American songwriter and producer"
+    },
+    {
+      "type": "Event",
+      "year": "1932",
+      "text": "The Chicago Bears defeat the Portsmouth Spartans in the first NFL playoff game to win the NFL Championship."
     },
     {
       "type": "Death",
-      "year": "1995",
-      "text": "Ross Thomas, American author (born 1926)"
-    },
-    {
-      "type": "Death",
-      "year": "1996",
-      "text": "Yulii Borisovich Khariton, Russian physicist and academic (born 1904)"
+      "year": "2014",
+      "text": "Larry Henley, American singer-songwriter (born 1937)"
     },
     {
       "type": "Birth",
-      "year": "1873",
-      "text": "Francis Burton Harrison, American general and politician, 6th Governor-General of the Philippines (died 1957)"
-    },
-    {
-      "type": "Birth",
-      "year": "1989",
-      "text": "Ashley Benson, American actress and singer"
+      "year": "2001",
+      "text": "Billie Eilish, American singer"
     },
     {
       "type": "Birth",
       "year": "1970",
-      "text": "Norman Brown, American singer and guitarist"
-    },
-    {
-      "type": "Death",
-      "year": "1995",
-      "text": "Konrad Zuse, German engineer, designed the Z3 computer (born 1910)"
-    },
-    {
-      "type": "Birth",
-      "year": "1941",
-      "text": "Sam Andrew, American singer-songwriter and guitarist  (died 2015)"
-    },
-    {
-      "type": "Birth",
-      "year": "1949",
-      "text": "David A. Johnston, American volcanologist and geologist (died 1980)"
-    },
-    {
-      "type": "Birth",
-      "year": "1897",
-      "text": "Fletcher Henderson, American pianist and composer (died 1952)"
-    },
-    {
-      "type": "Event",
-      "year": "1898",
-      "text": "Gaston de Chasseloup-Laubat sets the first officially recognized land speed record of 63.159 km/h (39.245 mph) in a Jeantaud electric car."
-    },
-    {
-      "type": "Birth",
-      "year": "1994",
-      "text": "Natália Kelly, American-Austrian singer"
-    },
-    {
-      "type": "Event",
-      "year": "2002",
-      "text": "California gubernatorial recall: Then Governor of California Gray Davis announces that the state would face a record budget deficit of $35 billion, roughly double the figure reported during his reelection campaign one month earlier."
-    },
-    {
-      "type": "Birth",
-      "year": "1929",
-      "text": "Gino Cimoli, American baseball player (died 2011)"
-    },
-    {
-      "type": "Birth",
-      "year": "1972",
-      "text": "DJ Lethal, Latvian-American musician"
+      "text": "DMX, American rapper and actor (died 2021)"
     },
     {
       "type": "Event",
@@ -278,13 +163,33 @@
     },
     {
       "type": "Birth",
-      "year": "1986",
-      "text": "Chris Carter, American baseball player"
+      "year": "1975",
+      "text": "Randy Houser, American singer-songwriter and guitarist"
+    },
+    {
+      "type": "Event",
+      "year": "1917",
+      "text": "The resolution containing the language of the Eighteenth Amendment to enact Prohibition is passed by the United States Congress."
+    },
+    {
+      "type": "Event",
+      "year": "1499",
+      "text": "A rebellion breaks out in Alpujarras in response to the forced conversions of Muslims in Spain."
     },
     {
       "type": "Birth",
-      "year": "1917",
-      "text": "Ossie Davis, American actor and activist (died 2005)"
+      "year": "1897",
+      "text": "Fletcher Henderson, American pianist and composer (died 1952)"
+    },
+    {
+      "type": "Birth",
+      "year": "1980",
+      "text": "Benjamin Watson, American football player"
+    },
+    {
+      "type": "Birth",
+      "year": "1913",
+      "text": "Alfred Bester, American author and screenwriter (died 1987)"
     },
     {
       "type": "Event",
@@ -293,13 +198,108 @@
     },
     {
       "type": "Event",
-      "year": "1833",
-      "text": "The national anthem of the Russian Empire, \"God Save the Tsar!\", is first performed."
+      "year": "1787",
+      "text": "New Jersey becomes the third state to ratify the U.S. Constitution."
+    },
+    {
+      "type": "Event",
+      "year": "1977",
+      "text": "United Airlines Flight 2860 crashes near Kaysville, Utah, killing all three crew members on board."
+    },
+    {
+      "type": "Event",
+      "year": "1892",
+      "text": "The Nutcracker by Pyotr Ilyich Tchaikovsky premiers in Saint Petersburg, Russia."
+    },
+    {
+      "type": "Event",
+      "year": "1999",
+      "text": "NASA launches into orbit the Terra platform carrying five Earth Observation instruments, including ASTER, CERES, MISR, MODIS and MOPITT."
+    },
+    {
+      "type": "Birth",
+      "year": "1955",
+      "text": "Bogusław Mamiński, Polish runner"
+    },
+    {
+      "type": "Event",
+      "year": "1777",
+      "text": "The United States celebrates its first Thanksgiving, marking the recent victory by the American rebels over British General John Burgoyne at Saratoga in October."
+    },
+    {
+      "type": "Birth",
+      "year": "1986",
+      "text": "Usman Khawaja, Pakistani-Australian cricketer"
     },
     {
       "type": "Event",
       "year": "1944",
       "text": "The Supreme Court of the United States issued its decision in Korematsu v. United States supporting Franklin D. Roosevelt's Executive Order 9066 which cleared the way for the incarceration of nearly all 120,000 Japanese Americans, two-thirds of whom were U.S. citizens, born and raised in the United States."
+    },
+    {
+      "type": "Death",
+      "year": "2024",
+      "text": "John Marsden, Australian writer (born 1950)"
+    },
+    {
+      "type": "Birth",
+      "year": "1934",
+      "text": "Boris Volynov, Russian colonel, engineer, and cosmonaut"
+    },
+    {
+      "type": "Birth",
+      "year": "1958",
+      "text": "Julia Wolfe, American composer and educator"
+    },
+    {
+      "type": "Birth",
+      "year": "1980",
+      "text": "Christina Aguilera, American singer-songwriter, producer, and actress"
+    },
+    {
+      "type": "Birth",
+      "year": "1949",
+      "text": "David A. Johnston, American volcanologist and geologist (died 1980)"
+    },
+    {
+      "type": "Birth",
+      "year": "1965",
+      "text": "Shawn Christian, American actor, director, and screenwriter"
+    },
+    {
+      "type": "Event",
+      "year": "1833",
+      "text": "The national anthem of the Russian Empire, \"God Save the Tsar!\", is first performed."
+    },
+    {
+      "type": "Event",
+      "year": "2002",
+      "text": "California gubernatorial recall: Then Governor of California Gray Davis announces that the state would face a record budget deficit of $35 billion, roughly double the figure reported during his reelection campaign one month earlier."
+    },
+    {
+      "type": "Birth",
+      "year": "1910",
+      "text": "Abe Burrows, American author, playwright, and director (died 1985)"
+    },
+    {
+      "type": "Birth",
+      "year": "1920",
+      "text": "Robert Leckie, American soldier and author (died 2001)"
+    },
+    {
+      "type": "Birth",
+      "year": "1992",
+      "text": "Bridgit Mendler, American singer-songwriter and actress"
+    },
+    {
+      "type": "Event",
+      "year": "1898",
+      "text": "Gaston de Chasseloup-Laubat sets the first officially recognized land speed record of 63.159 km/h (39.245 mph) in a Jeantaud electric car."
+    },
+    {
+      "type": "Birth",
+      "year": "1984",
+      "text": "Derrick Tribbett, American bass player and singer"
     }
   ],
   "source": "Wikipedia"
