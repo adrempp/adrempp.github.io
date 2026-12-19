@@ -2,224 +2,14 @@
   "date": "2026-12-19",
   "items": [
     {
-      "type": "Birth",
-      "year": "1963",
-      "text": "Jennifer Beals, American model and actress"
-    },
-    {
-      "type": "Birth",
-      "year": "1990",
-      "text": "Torrey Craig, American basketball player"
-    },
-    {
-      "type": "Birth",
-      "year": "1918",
-      "text": "Professor Longhair, American singer-songwriter and pianist (died 1980)"
-    },
-    {
-      "type": "Birth",
-      "year": "1969",
-      "text": "Michael Bates, American sprinter and football player"
-    },
-    {
-      "type": "Birth",
-      "year": "1944",
-      "text": "Tim Reid, American actor and director"
-    },
-    {
-      "type": "Birth",
-      "year": "1945",
-      "text": "John McEuen, American singer-songwriter and guitarist"
-    },
-    {
-      "type": "Birth",
-      "year": "1935",
-      "text": "Joanne Weaver, American baseball player (died 2000)"
-    },
-    {
-      "type": "Birth",
-      "year": "1946",
-      "text": "Rosemary Conley, English businesswoman, author, and broadcaster"
-    },
-    {
-      "type": "Event",
-      "year": "1998",
-      "text": "President Bill Clinton is impeached by the United States House of Representatives, becoming the second president of the United States to be impeached."
-    },
-    {
-      "type": "Birth",
-      "year": "1980",
-      "text": "Jake Gyllenhaal, American actor and producer"
-    },
-    {
-      "type": "Birth",
-      "year": "1975",
-      "text": "Jeremy Soule, American composer"
-    },
-    {
-      "type": "Birth",
-      "year": "1924",
-      "text": "Cicely Tyson, American actress (died 2021)"
-    },
-    {
-      "type": "Birth",
-      "year": "1961",
-      "text": "Matthew Waterhouse, English actor and author"
-    },
-    {
-      "type": "Event",
-      "year": "1907",
-      "text": "Two hundred thirty-nine coal miners die in the Darr Mine Disaster in Jacobs Creek, Pennsylvania."
-    },
-    {
-      "type": "Event",
-      "year": "1828",
-      "text": "Vice President of the United States John C. Calhoun sparks the Nullification Crisis when he anonymously publishes the South Carolina Exposition and Protest, protesting the Tariff of 1828."
-    },
-    {
-      "type": "Event",
-      "year": "1776",
-      "text": "Thomas Paine publishes one of a series of pamphlets in The Pennsylvania Journal entitled \"The American Crisis\"."
-    },
-    {
-      "type": "Birth",
-      "year": "1969",
-      "text": "Kristy Swanson, American actress"
-    },
-    {
-      "type": "Birth",
-      "year": "1970",
-      "text": "Tyson Beckford, American model and actor"
-    },
-    {
-      "type": "Birth",
-      "year": "1966",
-      "text": "Eric Weinrich, American ice hockey player and coach"
-    },
-    {
-      "type": "Event",
-      "year": "1912",
-      "text": "William Van Schaick, captain of the paddle steamer General Slocum which caught fire and killed over one thousand people, is pardoned by U.S. President William Howard Taft after 3+1⁄2 years in Sing Sing prison."
-    },
-    {
-      "type": "Birth",
-      "year": "1949",
-      "text": "Orna Berry, Israeli computer scientist and businesswoman"
-    },
-    {
-      "type": "Event",
-      "year": "2016",
-      "text": "Russian ambassador to Turkey Andrei Karlov is assassinated while at an art exhibition in Ankara. The assassin, Mevlüt Mert Altıntaş, is shot and killed by a Turkish guard."
-    },
-    {
-      "type": "Event",
-      "year": "1777",
-      "text": "American Revolutionary War: George Washington's Continental Army goes into winter quarters at Valley Forge, Pennsylvania."
-    },
-    {
-      "type": "Birth",
-      "year": "1971",
-      "text": "Amy Locane, American actress"
-    },
-    {
-      "type": "Birth",
-      "year": "1926",
-      "text": "Bobby Layne, American football player and coach (died 1986)"
-    },
-    {
-      "type": "Birth",
-      "year": "1959",
-      "text": "Lisa Wilkinson, Australian television host and journalist"
-    },
-    {
-      "type": "Birth",
-      "year": "1944",
-      "text": "William Christie, American-French harpsichord player and conductor"
-    },
-    {
-      "type": "Death",
-      "year": "1953",
-      "text": "Robert Andrews Millikan, American physicist and eugenicist, Nobel Prize laureate (born 1868)"
-    },
-    {
-      "type": "Birth",
-      "year": "1968",
-      "text": "Ken Marino, American actor, director, producer, and screenwriter"
-    },
-    {
-      "type": "Birth",
-      "year": "1986",
-      "text": "Ingrid Burley, American rapper and songwriter"
-    },
-    {
-      "type": "Event",
-      "year": "1900",
-      "text": "Hopetoun Blunder: The first Governor-General of Australia John Hope, 7th Earl of Hopetoun, appoints Sir William Lyne premier of the new state of New South Wales, but he is unable to persuade other colonial politicians to join his government and is forced to resign."
-    },
-    {
-      "type": "Birth",
-      "year": "1942",
-      "text": "Cornell Dupree, American guitarist (died 2011)"
-    },
-    {
-      "type": "Event",
-      "year": "1995",
-      "text": "The United States Government restores federal recognition to the Nottawaseppi Huron Band of Potawatomi Native American tribe."
-    },
-    {
-      "type": "Birth",
-      "year": "1931",
-      "text": "Ginger Stanley, American model, actress and stunt woman (died 2023)"
-    },
-    {
-      "type": "Event",
-      "year": "1997",
-      "text": "SilkAir Flight 185 crashes into the Musi River, near Palembang in Indonesia, killing 104."
-    },
-    {
       "type": "Event",
       "year": "1688",
       "text": "Glorious Revolution: Williamite forces defeat Jacobites at Battle of Reading, forcing James II to flee England."
     },
     {
       "type": "Birth",
-      "year": "1991",
-      "text": "Keiynan Lonsdale, Australian actor, singer-songwriter, and dancer"
-    },
-    {
-      "type": "Birth",
-      "year": "1951",
-      "text": "Alan Rouse, English mountaineer and author (died 1986)"
-    },
-    {
-      "type": "Birth",
-      "year": "1956",
-      "text": "Merzbow, Japanese noise musician"
-    },
-    {
-      "type": "Birth",
-      "year": "1974",
-      "text": "Ricky Ponting, Australian cricketer and sportscaster"
-    },
-    {
-      "type": "Birth",
-      "year": "1943",
-      "text": "Elaine Joyce, American actress, singer, and dancer"
-    },
-    {
-      "type": "Death",
-      "year": "2008",
-      "text": "Carol Chomsky, American linguist and educator (born 1930)"
-    },
-    {
-      "type": "Birth",
-      "year": "1979",
-      "text": "Kevin Devine, American singer-songwriter and guitarist"
-    },
-    {
-      "type": "Birth",
-      "year": "1998",
-      "text": "King Princess, American singer-songwriter and musician"
+      "year": "1944",
+      "text": "Tim Reid, American actor and director"
     },
     {
       "type": "Event",
@@ -228,58 +18,8 @@
     },
     {
       "type": "Event",
-      "year": "1900",
-      "text": "French parliament votes amnesty for all involved in scandalous army treason trial known as Dreyfus affair."
-    },
-    {
-      "type": "Birth",
-      "year": "1932",
-      "text": "Wayne Tippit, American actor (died 2009)"
-    },
-    {
-      "type": "Birth",
-      "year": "1966",
-      "text": "Chuckii Booker, American singer-songwriter and producer"
-    },
-    {
-      "type": "Birth",
-      "year": "1984",
-      "text": "Ian Kennedy, American baseball player"
-    },
-    {
-      "type": "Event",
-      "year": "1974",
-      "text": "Nelson Rockefeller is sworn in as Vice President of the United States under President Gerald Ford under the provisions of the Twenty-fifth Amendment to the United States Constitution."
-    },
-    {
-      "type": "Event",
-      "year": "1967",
-      "text": "Harold Holt, the Prime Minister of Australia, is officially presumed dead."
-    },
-    {
-      "type": "Event",
-      "year": "1796",
-      "text": "French Revolutionary Wars: Two British frigates under Commodore Horatio Nelson and two Spanish frigates under Commodore Don Jacobo Stuart engage in battle off the coast of Murcia."
-    },
-    {
-      "type": "Birth",
-      "year": "1941",
-      "text": "Maurice White, American singer-songwriter and producer (died 2016)"
-    },
-    {
-      "type": "Birth",
-      "year": "1928",
-      "text": "Nathan Oliveira, American painter and sculptor (died 2010)"
-    },
-    {
-      "type": "Birth",
-      "year": "1942",
-      "text": "Gene Okerlund, American sports announcer (died 2019)"
-    },
-    {
-      "type": "Death",
-      "year": "1982",
-      "text": "Dwight Macdonald, American philosopher, author, and critic (born 1906)"
+      "year": "1995",
+      "text": "The United States Government restores federal recognition to the Nottawaseppi Huron Band of Potawatomi Native American tribe."
     },
     {
       "type": "Event",
@@ -288,8 +28,68 @@
     },
     {
       "type": "Event",
-      "year": "1929",
-      "text": "The Indian National Congress promulgates the Purna Swaraj (the Declaration of the Independence of India)."
+      "year": "1900",
+      "text": "French parliament votes amnesty for all involved in scandalous army treason trial known as Dreyfus affair."
+    },
+    {
+      "type": "Birth",
+      "year": "1934",
+      "text": "Casper R. Taylor, Jr., American lawyer and politician (died 2023)"
+    },
+    {
+      "type": "Event",
+      "year": "1912",
+      "text": "William Van Schaick, captain of the paddle steamer General Slocum which caught fire and killed over one thousand people, is pardoned by U.S. President William Howard Taft after 3+1⁄2 years in Sing Sing prison."
+    },
+    {
+      "type": "Event",
+      "year": "1776",
+      "text": "Thomas Paine publishes one of a series of pamphlets in The Pennsylvania Journal entitled \"The American Crisis\"."
+    },
+    {
+      "type": "Birth",
+      "year": "1998",
+      "text": "King Princess, American singer-songwriter and musician"
+    },
+    {
+      "type": "Birth",
+      "year": "1968",
+      "text": "Kristina Keneally, American-Australian politician, 42nd Premier of New South Wales"
+    },
+    {
+      "type": "Birth",
+      "year": "1932",
+      "text": "Lola Hendricks, African American civil rights activist (died 2013)"
+    },
+    {
+      "type": "Event",
+      "year": "1997",
+      "text": "SilkAir Flight 185 crashes into the Musi River, near Palembang in Indonesia, killing 104."
+    },
+    {
+      "type": "Birth",
+      "year": "1935",
+      "text": "Joanne Weaver, American baseball player (died 2000)"
+    },
+    {
+      "type": "Birth",
+      "year": "1983",
+      "text": "Casey Crescenzo, American singer-songwriter and guitarist"
+    },
+    {
+      "type": "Birth",
+      "year": "1956",
+      "text": "Merzbow, Japanese noise musician"
+    },
+    {
+      "type": "Event",
+      "year": "1900",
+      "text": "Hopetoun Blunder: The first Governor-General of Australia John Hope, 7th Earl of Hopetoun, appoints Sir William Lyne premier of the new state of New South Wales, but he is unable to persuade other colonial politicians to join his government and is forced to resign."
+    },
+    {
+      "type": "Birth",
+      "year": "1965",
+      "text": "Chito Martínez, Belizean-American baseball player"
     },
     {
       "type": "Birth",
@@ -297,9 +97,209 @@
       "text": "Kousei Miura, Japanese jockey"
     },
     {
+      "type": "Death",
+      "year": "1968",
+      "text": "Norman Thomas, American minister and politician (born 1884)"
+    },
+    {
+      "type": "Birth",
+      "year": "1969",
+      "text": "Tom Gugliotta, American basketball player"
+    },
+    {
+      "type": "Birth",
+      "year": "1929",
+      "text": "Howard Sackler, American playwright and screenwriter (died 1982)"
+    },
+    {
+      "type": "Birth",
+      "year": "1935",
+      "text": "Bobby Timmons, American pianist and composer (died 1974)"
+    },
+    {
+      "type": "Birth",
+      "year": "1961",
+      "text": "Scott Cohen, American actor"
+    },
+    {
+      "type": "Birth",
+      "year": "1941",
+      "text": "Lee Myung-bak, South Korean businessman and politician, 10th President of South Korea"
+    },
+    {
+      "type": "Birth",
+      "year": "1946",
+      "text": "Rosemary Conley, English businesswoman, author, and broadcaster"
+    },
+    {
+      "type": "Event",
+      "year": "1907",
+      "text": "Two hundred thirty-nine coal miners die in the Darr Mine Disaster in Jacobs Creek, Pennsylvania."
+    },
+    {
+      "type": "Birth",
+      "year": "1951",
+      "text": "Alan Rouse, English mountaineer and author (died 1986)"
+    },
+    {
+      "type": "Birth",
+      "year": "1985",
+      "text": "Neil Kilkenny, English-Australian footballer"
+    },
+    {
+      "type": "Birth",
+      "year": "1986",
+      "text": "Ingrid Burley, American rapper and songwriter"
+    },
+    {
+      "type": "Birth",
+      "year": "1956",
+      "text": "Tom Lawless, American baseball player and manager"
+    },
+    {
+      "type": "Birth",
+      "year": "1968",
+      "text": "Ken Marino, American actor, director, producer, and screenwriter"
+    },
+    {
+      "type": "Event",
+      "year": "1929",
+      "text": "The Indian National Congress promulgates the Purna Swaraj (the Declaration of the Independence of India)."
+    },
+    {
+      "type": "Birth",
+      "year": "1928",
+      "text": "Nathan Oliveira, American painter and sculptor (died 2010)"
+    },
+    {
+      "type": "Birth",
+      "year": "1944",
+      "text": "Mitchell Feigenbaum, American physicist and mathematician (died 2019)"
+    },
+    {
+      "type": "Event",
+      "year": "1974",
+      "text": "Nelson Rockefeller is sworn in as Vice President of the United States under President Gerald Ford under the provisions of the Twenty-fifth Amendment to the United States Constitution."
+    },
+    {
+      "type": "Death",
+      "year": "1878",
+      "text": "Bayard Taylor, American author and poet (born 1825)"
+    },
+    {
+      "type": "Birth",
+      "year": "1938",
+      "text": "Jay Arnette, American basketball player"
+    },
+    {
+      "type": "Birth",
+      "year": "1943",
+      "text": "James L. Jones, American general and politician, 22nd United States National Security Advisor"
+    },
+    {
+      "type": "Event",
+      "year": "1998",
+      "text": "President Bill Clinton is impeached by the United States House of Representatives, becoming the second president of the United States to be impeached."
+    },
+    {
+      "type": "Birth",
+      "year": "1944",
+      "text": "Steve Tyrell, American singer-songwriter and producer"
+    },
+    {
+      "type": "Birth",
+      "year": "1966",
+      "text": "Eric Weinrich, American ice hockey player and coach"
+    },
+    {
+      "type": "Birth",
+      "year": "1971",
+      "text": "Amy Locane, American actress"
+    },
+    {
+      "type": "Birth",
+      "year": "1964",
+      "text": "Randall McDaniel, American football player"
+    },
+    {
+      "type": "Birth",
+      "year": "1924",
+      "text": "Gary Morton, American comedian and producer (died 1999)"
+    },
+    {
+      "type": "Birth",
+      "year": "1941",
+      "text": "Maurice White, American singer-songwriter and producer (died 2016)"
+    },
+    {
+      "type": "Birth",
+      "year": "1966",
+      "text": "Robert MacNaughton, American actor"
+    },
+    {
+      "type": "Birth",
+      "year": "1925",
+      "text": "Robert B. Sherman, American songwriter and screenwriter (died 2012)"
+    },
+    {
+      "type": "Event",
+      "year": "2016",
+      "text": "Russian ambassador to Turkey Andrei Karlov is assassinated while at an art exhibition in Ankara. The assassin, Mevlüt Mert Altıntaş, is shot and killed by a Turkish guard."
+    },
+    {
+      "type": "Death",
+      "year": "1976",
+      "text": "Giuseppe Caselli, Italian painter (born 1893)"
+    },
+    {
       "type": "Birth",
       "year": "1955",
       "text": "Lincoln Hall, Australian mountaineer and author (died 2012)"
+    },
+    {
+      "type": "Birth",
+      "year": "1974",
+      "text": "Jake Plummer, American football player and sportscaster"
+    },
+    {
+      "type": "Birth",
+      "year": "1949",
+      "text": "Claudia Kolb, American swimmer"
+    },
+    {
+      "type": "Birth",
+      "year": "1933",
+      "text": "Kevan Gosper, Australian runner and politician (died 2024)"
+    },
+    {
+      "type": "Event",
+      "year": "1796",
+      "text": "French Revolutionary Wars: Two British frigates under Commodore Horatio Nelson and two Spanish frigates under Commodore Don Jacobo Stuart engage in battle off the coast of Murcia."
+    },
+    {
+      "type": "Event",
+      "year": "1828",
+      "text": "Vice President of the United States John C. Calhoun sparks the Nullification Crisis when he anonymously publishes the South Carolina Exposition and Protest, protesting the Tariff of 1828."
+    },
+    {
+      "type": "Event",
+      "year": "1967",
+      "text": "Harold Holt, the Prime Minister of Australia, is officially presumed dead."
+    },
+    {
+      "type": "Event",
+      "year": "1777",
+      "text": "American Revolutionary War: George Washington's Continental Army goes into winter quarters at Valley Forge, Pennsylvania."
+    },
+    {
+      "type": "Birth",
+      "year": "1974",
+      "text": "Felipe Lopez, Dominican-American basketball player"
+    },
+    {
+      "type": "Birth",
+      "year": "1907",
+      "text": "Jimmy McLarnin, Irish-American boxer, actor, and golfer (died 2004)"
     }
   ],
   "source": "Wikipedia"
