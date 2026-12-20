@@ -2,6 +2,231 @@
   "date": "2026-12-20",
   "items": [
     {
+      "type": "Birth",
+      "year": "1942",
+      "text": "Bob Hayes, American sprinter and football player (died 2002)"
+    },
+    {
+      "type": "Event",
+      "year": "1941",
+      "text": "World War II: First battle of the American Volunteer Group, better known as the \"Flying Tigers\", in Kunming, China."
+    },
+    {
+      "type": "Birth",
+      "year": "1900",
+      "text": "Gabby Hartnett, American baseball player and manager (died 1972)"
+    },
+    {
+      "type": "Birth",
+      "year": "1869",
+      "text": "Charley Grapewin, American actor (died 1956)"
+    },
+    {
+      "type": "Birth",
+      "year": "1954",
+      "text": "Michael Badalucco, American actor"
+    },
+    {
+      "type": "Birth",
+      "year": "1905",
+      "text": "Bill O'Reilly, Australian cricketer and sportscaster (died 1992)"
+    },
+    {
+      "type": "Death",
+      "year": "1326",
+      "text": "Peter of Moscow, Russian metropolitan bishop"
+    },
+    {
+      "type": "Death",
+      "year": "1999",
+      "text": "Hank Snow, Canadian-American singer-songwriter and guitarist (born 1914)"
+    },
+    {
+      "type": "Birth",
+      "year": "1997",
+      "text": "De'Aaron Fox, American basketball player"
+    },
+    {
+      "type": "Birth",
+      "year": "1966",
+      "text": "Veronica Pershina, Russian-American figure skater and coach"
+    },
+    {
+      "type": "Birth",
+      "year": "1981",
+      "text": "Royal Ivey, American basketball player and coach"
+    },
+    {
+      "type": "Event",
+      "year": "1334",
+      "text": "Election of pope Benedict XII, a Cistercian monk, following the death of pope John XXII earlier that month."
+    },
+    {
+      "type": "Event",
+      "year": "1803",
+      "text": "The Louisiana Purchase is completed at a ceremony in New Orleans."
+    },
+    {
+      "type": "Birth",
+      "year": "1888",
+      "text": "Fred Merkle, American baseball player and manager (died 1956)"
+    },
+    {
+      "type": "Birth",
+      "year": "1994",
+      "text": "Calvin Ridley, American football player"
+    },
+    {
+      "type": "Birth",
+      "year": "1958",
+      "text": "James Thomson, American biologist and academic"
+    },
+    {
+      "type": "Birth",
+      "year": "1904",
+      "text": "Yevgenia Ginzburg, Russian author (died 1977)"
+    },
+    {
+      "type": "Event",
+      "year": "1991",
+      "text": "A Missouri court sentences the Palestinian militant Zein Isa and his wife Maria to death for the honor killing of their daughter Palestina."
+    },
+    {
+      "type": "Event",
+      "year": "1968",
+      "text": "The Zodiac Killer murders his first two officially confirmed victims, David Arthur Faraday and Betty Lou Jensen, on Lake Herman Road in Benicia, California, United States."
+    },
+    {
+      "type": "Event",
+      "year": "1946",
+      "text": "It's a Wonderful Life premieres at the Globe Theatre in New York to mixed reviews."
+    },
+    {
+      "type": "Event",
+      "year": "1192",
+      "text": "Richard I of England is captured and imprisoned by Leopold V of Austria on his way home to England after the Third Crusade."
+    },
+    {
+      "type": "Birth",
+      "year": "1917",
+      "text": "David Bohm, American-English physicist, neuropsychologist, and philosopher (died 1992)"
+    },
+    {
+      "type": "Event",
+      "year": "1946",
+      "text": "An earthquake in Nankaidō, Japan causes a tsunami which kills at least one thousand people and destroys 36,000 homes."
+    },
+    {
+      "type": "Event",
+      "year": "1860",
+      "text": "South Carolina becomes the first state to attempt to secede from the United States with the South Carolina Declaration of Secession."
+    },
+    {
+      "type": "Event",
+      "year": "1995",
+      "text": "American Airlines Flight 965, a Boeing 757, crashes into a mountain 50 km north of Cali, Colombia, killing 159 of the 163 people on board."
+    },
+    {
+      "type": "Event",
+      "year": "1987",
+      "text": "In the worst peacetime sea disaster, the passenger ferry Doña Paz sinks after colliding with the oil tanker MT Vector in the Tablas Strait of the Philippines, killing an estimated 4,000 people (1,749 official)."
+    },
+    {
+      "type": "Birth",
+      "year": "1931",
+      "text": "Mala Powers, American actress (died 2007)"
+    },
+    {
+      "type": "Event",
+      "year": "1970",
+      "text": "Koza riot: After a series of hit-and-runs and other vehicular incidents involving American service personnel, roughly 5,000 Okinawans take to the streets, clashing with American law enforcement in protest against the U.S. occupation of Okinawa."
+    },
+    {
+      "type": "Birth",
+      "year": "1904",
+      "text": "Spud Davis, American baseball player, coach, and manager (died 1984)"
+    },
+    {
+      "type": "Birth",
+      "year": "1990",
+      "text": "JoJo, American singer and actress"
+    },
+    {
+      "type": "Birth",
+      "year": "1929",
+      "text": "Milan Panić, Serbian businessman and politician, 1st Prime Minister of FR Yugoslavia (died 2026)"
+    },
+    {
+      "type": "Death",
+      "year": "1916",
+      "text": "Arthur Morgan, Australian politician, 16th Premier of Queensland (born 1856)"
+    },
+    {
+      "type": "Event",
+      "year": "2019",
+      "text": "The United States Space Force becomes the first new branch of the United States Armed Forces since 1947."
+    },
+    {
+      "type": "Birth",
+      "year": "1942",
+      "text": "Rana Bhagwandas, Pakistani lawyer and judge, Chief Justice of Pakistan (died 2015)"
+    },
+    {
+      "type": "Birth",
+      "year": "1929",
+      "text": "Don Sunderlage, American basketball player (died 1961)"
+    },
+    {
+      "type": "Event",
+      "year": "1989",
+      "text": "The United States invasion of Panama deposes Manuel Noriega."
+    },
+    {
+      "type": "Birth",
+      "year": "1991",
+      "text": "Jillian Rose Reed, American actress"
+    },
+    {
+      "type": "Event",
+      "year": "2007",
+      "text": "The Portrait of Suzanne Bloch (1904), by the Spanish artist Pablo Picasso, and O Lavrador de Café by Brazilian modernist painter Cândido Portinari, are stolen from the São Paulo Museum of Art in Brazil. Both will be recovered a few weeks later."
+    },
+    {
+      "type": "Birth",
+      "year": "1921",
+      "text": "George Roy Hill, American director, producer, and screenwriter (died 2002)"
+    },
+    {
+      "type": "Birth",
+      "year": "1968",
+      "text": "Karl Wendlinger, Austrian racing driver"
+    },
+    {
+      "type": "Birth",
+      "year": "1956",
+      "text": "Andrew Mackenzie, Scottish geologist and businessman"
+    },
+    {
+      "type": "Event",
+      "year": "1952",
+      "text": "A United States Air Force C-124 crashes and burns in Moses Lake, Washington, killing 87 of the 115 people on board."
+    },
+    {
+      "type": "Birth",
+      "year": "1881",
+      "text": "Branch Rickey, American baseball player and manager (died 1965)"
+    },
+    {
+      "type": "Birth",
+      "year": "1944",
+      "text": "Ray Martin, Australian television host and journalist"
+    },
+    {
+      "type": "Birth",
+      "year": "1945",
+      "text": "Peter Criss, American singer-songwriter, drummer, and producer"
+    },
+    {
       "type": "Event",
       "year": "1984",
       "text": "Disappearance of Jonelle Matthews from Greeley, Colorado. Her remains were discovered on July 23, 2019, located about 24 km (15 mi) southeast of Jonelle's home. The cause of death \"was a gunshot wound to the head.\""
@@ -13,208 +238,23 @@
     },
     {
       "type": "Birth",
-      "year": "1900",
-      "text": "Gabby Hartnett, American baseball player and manager (died 1972)"
-    },
-    {
-      "type": "Birth",
-      "year": "1956",
-      "text": "Andrew Mackenzie, Scottish geologist and businessman"
-    },
-    {
-      "type": "Event",
-      "year": "1968",
-      "text": "The Zodiac Killer murders his first two officially confirmed victims, David Arthur Faraday and Betty Lou Jensen, on Lake Herman Road in Benicia, California, United States."
-    },
-    {
-      "type": "Birth",
-      "year": "1997",
-      "text": "De'Aaron Fox, American basketball player"
-    },
-    {
-      "type": "Birth",
-      "year": "1740",
-      "text": "Arthur Lee, American physician and diplomat (died 1792)"
-    },
-    {
-      "type": "Birth",
-      "year": "1954",
-      "text": "Michael Badalucco, American actor"
-    },
-    {
-      "type": "Event",
-      "year": "1989",
-      "text": "The United States invasion of Panama deposes Manuel Noriega."
-    },
-    {
-      "type": "Birth",
-      "year": "1932",
-      "text": "John Hillerman, American actor (died 2017)"
-    },
-    {
-      "type": "Birth",
-      "year": "1927",
-      "text": "James Lawrence King, American jurist (died 2026)"
-    },
-    {
-      "type": "Birth",
-      "year": "1881",
-      "text": "Branch Rickey, American baseball player and manager (died 1965)"
-    },
-    {
-      "type": "Event",
-      "year": "1987",
-      "text": "In the worst peacetime sea disaster, the passenger ferry Doña Paz sinks after colliding with the oil tanker MT Vector in the Tablas Strait of the Philippines, killing an estimated 4,000 people (1,749 official)."
-    },
-    {
-      "type": "Event",
-      "year": "2019",
-      "text": "The United States Space Force becomes the first new branch of the United States Armed Forces since 1947."
-    },
-    {
-      "type": "Event",
-      "year": "69",
-      "text": "Antonius Primus enters Rome to claim the title of Emperor for Nero's former general Vespasian."
-    },
-    {
-      "type": "Birth",
-      "year": "1942",
-      "text": "Roger Woodward, Australian classical pianist, composer, conductor, teacher and human rights activist"
-    },
-    {
-      "type": "Birth",
       "year": "1868",
       "text": "Harvey Samuel Firestone, American businessman, founded the Firestone Tire and Rubber Company (died 1938)"
     },
     {
-      "type": "Death",
-      "year": "1986",
-      "text": "Joe DeSa, American baseball player (born 1959)"
-    },
-    {
-      "type": "Event",
-      "year": "1803",
-      "text": "The Louisiana Purchase is completed at a ceremony in New Orleans."
+      "type": "Birth",
+      "year": "1992",
+      "text": "Ksenia Makarova, Russian-American figure skater"
     },
     {
       "type": "Birth",
-      "year": "1990",
-      "text": "JoJo, American singer and actress"
-    },
-    {
-      "type": "Birth",
-      "year": "1792",
-      "text": "Nicolas Toussaint Charlet, French painter and educator (died 1845)"
-    },
-    {
-      "type": "Event",
-      "year": "1991",
-      "text": "A Missouri court sentences the Palestinian militant Zein Isa and his wife Maria to death for the honor killing of their daughter Palestina."
-    },
-    {
-      "type": "Birth",
-      "year": "1984",
-      "text": "Bob Morley, Australian actor"
-    },
-    {
-      "type": "Birth",
-      "year": "1902",
-      "text": "Sidney Hook, American philosopher and author (died 1989)"
-    },
-    {
-      "type": "Event",
-      "year": "1192",
-      "text": "Richard I of England is captured and imprisoned by Leopold V of Austria on his way home to England after the Third Crusade."
-    },
-    {
-      "type": "Birth",
-      "year": "1981",
-      "text": "Royal Ivey, American basketball player and coach"
-    },
-    {
-      "type": "Birth",
-      "year": "1904",
-      "text": "Yevgenia Ginzburg, Russian author (died 1977)"
-    },
-    {
-      "type": "Birth",
-      "year": "1944",
-      "text": "Ray Martin, Australian television host and journalist"
-    },
-    {
-      "type": "Death",
-      "year": "1723",
-      "text": "Augustus Quirinus Rivinus, German physician and botanist (born 1652)"
-    },
-    {
-      "type": "Birth",
-      "year": "1898",
-      "text": "Irene Dunne, American actress and singer (died 1990)"
-    },
-    {
-      "type": "Birth",
-      "year": "1981",
-      "text": "James Shields, American baseball player"
-    },
-    {
-      "type": "Birth",
-      "year": "1946",
-      "text": "Sonny Perdue, American politician, 31st United States Secretary of Agriculture, 81st Governor of Georgia"
-    },
-    {
-      "type": "Event",
-      "year": "1995",
-      "text": "American Airlines Flight 965, a Boeing 757, crashes into a mountain 50 km north of Cali, Colombia, killing 159 of the 163 people on board."
-    },
-    {
-      "type": "Birth",
-      "year": "1931",
-      "text": "Mala Powers, American actress (died 2007)"
-    },
-    {
-      "type": "Birth",
-      "year": "1942",
-      "text": "Rana Bhagwandas, Pakistani lawyer and judge, Chief Justice of Pakistan (died 2015)"
-    },
-    {
-      "type": "Birth",
-      "year": "1894",
-      "text": "Robert Menzies, Australian lawyer and politician, 12th Prime Minister of Australia (died 1978)"
-    },
-    {
-      "type": "Birth",
-      "year": "1905",
-      "text": "Bill O'Reilly, Australian cricketer and sportscaster (died 1992)"
-    },
-    {
-      "type": "Death",
-      "year": "1972",
-      "text": "Adolfo Orsi, Italian businessman (born 1888)"
+      "year": "1884",
+      "text": "Ruhana Kuddus, Indonesian activist and journalist (died 1972)"
     },
     {
       "type": "Event",
       "year": "1915",
       "text": "World War I: The last Australian troops are evacuated from Gallipoli."
-    },
-    {
-      "type": "Event",
-      "year": "1860",
-      "text": "South Carolina becomes the first state to attempt to secede from the United States with the South Carolina Declaration of Secession."
-    },
-    {
-      "type": "Birth",
-      "year": "1956",
-      "text": "Blanche Baker, American actress and screenwriter"
-    },
-    {
-      "type": "Birth",
-      "year": "1946",
-      "text": "Bill Hosket Jr., American basketball player"
-    },
-    {
-      "type": "Event",
-      "year": "1952",
-      "text": "A United States Air Force C-124 crashes and burns in Moses Lake, Washington, killing 87 of the 115 people on board."
     },
     {
       "type": "Birth",
@@ -223,18 +263,18 @@
     },
     {
       "type": "Birth",
-      "year": "1922",
-      "text": "Beverly Pepper, American sculptor and painter (died 2020)"
+      "year": "1928",
+      "text": "John Menkes, Austrian-American pediatric and writer (died 2008)"
     },
     {
       "type": "Birth",
-      "year": "1865",
-      "text": "Elsie de Wolfe, American actress and interior decorator (died 1950)"
+      "year": "1901",
+      "text": "Robert J. Van de Graaff, American physicist and academic, invented the Van de Graaff generator (died 1967)"
     },
     {
       "type": "Birth",
-      "year": "1904",
-      "text": "Spud Davis, American baseball player, coach, and manager (died 1984)"
+      "year": "1886",
+      "text": "Hazel Hotchkiss Wightman, American tennis player and businessman (died 1974)"
     },
     {
       "type": "Birth",
@@ -242,64 +282,24 @@
       "text": "Joel Gretsch, American actor"
     },
     {
-      "type": "Event",
-      "year": "1941",
-      "text": "World War II: First battle of the American Volunteer Group, better known as the \"Flying Tigers\", in Kunming, China."
+      "type": "Birth",
+      "year": "1908",
+      "text": "Dennis Morgan, American actor and singer (died 1994)"
     },
     {
       "type": "Birth",
-      "year": "1914",
-      "text": "Harry F. Byrd Jr., American lieutenant, publisher, and politician (died 2013)"
+      "year": "1792",
+      "text": "Nicolas Toussaint Charlet, French painter and educator (died 1845)"
     },
     {
       "type": "Birth",
-      "year": "1871",
-      "text": "Henry Kimball Hadley, American composer and conductor (died 1937)"
-    },
-    {
-      "type": "Birth",
-      "year": "1888",
-      "text": "Fred Merkle, American baseball player and manager (died 1956)"
+      "year": "1982",
+      "text": "David Cook, American singer-songwriter"
     },
     {
       "type": "Event",
-      "year": "1946",
-      "text": "An earthquake in Nankaidō, Japan causes a tsunami which kills at least one thousand people and destroys 36,000 homes."
-    },
-    {
-      "type": "Event",
-      "year": "2007",
-      "text": "The Portrait of Suzanne Bloch (1904), by the Spanish artist Pablo Picasso, and O Lavrador de Café by Brazilian modernist painter Cândido Portinari, are stolen from the São Paulo Museum of Art in Brazil. Both will be recovered a few weeks later."
-    },
-    {
-      "type": "Event",
-      "year": "1970",
-      "text": "Koza riot: After a series of hit-and-runs and other vehicular incidents involving American service personnel, roughly 5,000 Okinawans take to the streets, clashing with American law enforcement in protest against the U.S. occupation of Okinawa."
-    },
-    {
-      "type": "Birth",
-      "year": "1958",
-      "text": "James Thomson, American biologist and academic"
-    },
-    {
-      "type": "Birth",
-      "year": "1917",
-      "text": "David Bohm, American-English physicist, neuropsychologist, and philosopher (died 1992)"
-    },
-    {
-      "type": "Event",
-      "year": "1334",
-      "text": "Election of pope Benedict XII, a Cistercian monk, following the death of pope John XXII earlier that month."
-    },
-    {
-      "type": "Event",
-      "year": "1946",
-      "text": "It's a Wonderful Life premieres at the Globe Theatre in New York to mixed reviews."
-    },
-    {
-      "type": "Birth",
-      "year": "1812",
-      "text": "Laura M. Hawley Thurston, American poet and educator (died 1842)"
+      "year": "69",
+      "text": "Antonius Primus enters Rome to claim the title of Emperor for Nero's former general Vespasian."
     }
   ],
   "source": "Wikipedia"
