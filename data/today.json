@@ -3,213 +3,8 @@
   "items": [
     {
       "type": "Birth",
-      "year": "1991",
-      "text": "Eric Moreland, American basketball player"
-    },
-    {
-      "type": "Birth",
-      "year": "1920",
-      "text": "Yevgeniya Rudneva, Ukrainian-Russian lieutenant and navigator (died 1944)"
-    },
-    {
-      "type": "Event",
-      "year": "1945",
-      "text": "Five of nine children become missing after their home in Fayetteville, West Virginia, is burned down."
-    },
-    {
-      "type": "Event",
-      "year": "1974",
-      "text": "Cyclone Tracy devastates Darwin, Australia."
-    },
-    {
-      "type": "Birth",
       "year": "1984",
       "text": "Isaac De Gois, Australian rugby league player"
-    },
-    {
-      "type": "Event",
-      "year": "1913",
-      "text": "The Italian Hall disaster in Calumet, Michigan results in the deaths of 73 striking workers families at a Christmas party participants (including 59 children) when someone falsely yells \"fire\"."
-    },
-    {
-      "type": "Event",
-      "year": "1964",
-      "text": "Vietnam War: Viet Cong operatives bomb the Brinks Hotel in Saigon, South Vietnam to demonstrate they can strike an American installation in the heavily guarded capital."
-    },
-    {
-      "type": "Birth",
-      "year": "1872",
-      "text": "Frederick Semple, American golfer and tennis player (died 1927)"
-    },
-    {
-      "type": "Birth",
-      "year": "1900",
-      "text": "Hawayo Takata, Japanese-American teacher and master practitioner of Reiki (died 1980)"
-    },
-    {
-      "type": "Birth",
-      "year": "1923",
-      "text": "William C. Schneider, American aerospace engineer (died 1999)"
-    },
-    {
-      "type": "Event",
-      "year": "1929",
-      "text": "A four alarm fire breaks out in the West Wing of the White House in Washington, D.C."
-    },
-    {
-      "type": "Birth",
-      "year": "1913",
-      "text": "Ad Reinhardt, American painter and academic (died 1967)"
-    },
-    {
-      "type": "Birth",
-      "year": "1893",
-      "text": "Harry Warren, American pianist and composer (died 1981)"
-    },
-    {
-      "type": "Birth",
-      "year": "1918",
-      "text": "Dave Bartholomew, American bandleader, composer and arranger (died 2019)"
-    },
-    {
-      "type": "Death",
-      "year": "1945",
-      "text": "Josephine Sabel, American singer and comedian (born 1866)"
-    },
-    {
-      "type": "Birth",
-      "year": "1955",
-      "text": "Grand L. Bush, American actor"
-    },
-    {
-      "type": "Birth",
-      "year": "1954",
-      "text": "José María Figueres, Costa Rican businessman and politician, President of Costa Rica (1994–1998)"
-    },
-    {
-      "type": "Birth",
-      "year": "1940",
-      "text": "Janet Carroll, American actress and singer (died 2012)"
-    },
-    {
-      "type": "Event",
-      "year": "1955",
-      "text": "A flood devastates California, killing 74 people across portions of the state."
-    },
-    {
-      "type": "Event",
-      "year": "1939",
-      "text": "World War II: Pope Pius XII makes a Christmas Eve appeal for peace."
-    },
-    {
-      "type": "Death",
-      "year": "1893",
-      "text": "B. T. Finniss, Australian politician, 1st Premier of South Australia (born 1807)"
-    },
-    {
-      "type": "Birth",
-      "year": "1949",
-      "text": "Warwick Brown, Australian racing driver"
-    },
-    {
-      "type": "Birth",
-      "year": "1966",
-      "text": "Diedrich Bader, American actor"
-    },
-    {
-      "type": "Event",
-      "year": "1818",
-      "text": "The first performance of \"Silent Night\" takes place in the Nikolauskirche in Oberndorf, Austria."
-    },
-    {
-      "type": "Birth",
-      "year": "1895",
-      "text": "Marguerite Williams, American geologist (died 1991)"
-    },
-    {
-      "type": "Birth",
-      "year": "1907",
-      "text": "I. F. Stone, American journalist and author (died 1989)"
-    },
-    {
-      "type": "Birth",
-      "year": "1964",
-      "text": "Mark Valley, American actor"
-    },
-    {
-      "type": "Event",
-      "year": "1966",
-      "text": "A Canadair CL-44 chartered by the United States military crashes into a small village in South Vietnam, killing 111."
-    },
-    {
-      "type": "Birth",
-      "year": "1928",
-      "text": "Lev Vlassenko, Georgian-Australian pianist and educator (died 1996)"
-    },
-    {
-      "type": "Birth",
-      "year": "1992",
-      "text": "P. J. Hairston, American basketball player"
-    },
-    {
-      "type": "Birth",
-      "year": "1960",
-      "text": "Glenn McQueen, Canadian-American animator (died 2002)"
-    },
-    {
-      "type": "Birth",
-      "year": "1885",
-      "text": "Paul Manship, American sculptor (died 1966)"
-    },
-    {
-      "type": "Birth",
-      "year": "1969",
-      "text": "Oleg Skripochka, Russian astronaut and engineer"
-    },
-    {
-      "type": "Birth",
-      "year": "1894",
-      "text": "Jack Thayer, American businessman and Titanic survivor (died 1945)"
-    },
-    {
-      "type": "Birth",
-      "year": "1868",
-      "text": "Charles Harvey Bollman, American naturalist (died 1889)"
-    },
-    {
-      "type": "Birth",
-      "year": "1931",
-      "text": "Ray Bryant, American pianist and composer (died 2011)"
-    },
-    {
-      "type": "Event",
-      "year": "1943",
-      "text": "World War II: U.S. General Dwight D. Eisenhower is named Supreme Allied Commander for Operation Overlord."
-    },
-    {
-      "type": "Birth",
-      "year": "1961",
-      "text": "Ilham Aliyev, Azerbaijani businessman and politician, 4th President of Azerbaijan"
-    },
-    {
-      "type": "Birth",
-      "year": "1924",
-      "text": "Abdirizak Haji Hussein, Somalian soldier and politician, 4th Prime Minister of Somalia (died 2014)"
-    },
-    {
-      "type": "Event",
-      "year": "1983",
-      "text": "Aeroflot Flight 601 crashes during takeoff from Leshukonskoye Airport, Russia, killing 44 of the 49 people on board."
-    },
-    {
-      "type": "Death",
-      "year": "1873",
-      "text": "Johns Hopkins, American businessman and philanthropist (born 1795)"
-    },
-    {
-      "type": "Event",
-      "year": "2003",
-      "text": "The Spanish police thwart an attempt by ETA to detonate 50 kg of explosives at 3:55 p.m. inside Madrid's busy Chamartín Station."
     },
     {
       "type": "Event",
@@ -218,8 +13,8 @@
     },
     {
       "type": "Birth",
-      "year": "1991",
-      "text": "Taylor Zakhar Perez, American actor"
+      "year": "1960",
+      "text": "Glenn McQueen, Canadian-American animator (died 2002)"
     },
     {
       "type": "Birth",
@@ -227,39 +22,119 @@
       "text": "Lee Daniels, American director and producer"
     },
     {
+      "type": "Birth",
+      "year": "1900",
+      "text": "Hawayo Takata, Japanese-American teacher and master practitioner of Reiki (died 1980)"
+    },
+    {
+      "type": "Birth",
+      "year": "1955",
+      "text": "Scott Fischer, American mountaineer and guide (died 1996)"
+    },
+    {
+      "type": "Birth",
+      "year": "1940",
+      "text": "Janet Carroll, American actress and singer (died 2012)"
+    },
+    {
+      "type": "Birth",
+      "year": "1880",
+      "text": "Johnny Gruelle, American author and illustrator (died 1939)"
+    },
+    {
+      "type": "Birth",
+      "year": "1961",
+      "text": "Ilham Aliyev, Azerbaijani businessman and politician, 4th President of Azerbaijan"
+    },
+    {
+      "type": "Birth",
+      "year": "1940",
+      "text": "Anthony Fauci, American physician, Director of National Institute of Allergy and Infectious Diseases"
+    },
+    {
+      "type": "Birth",
+      "year": "1978",
+      "text": "Heinrich Himmer, Austrian politician"
+    },
+    {
+      "type": "Event",
+      "year": "1945",
+      "text": "Five of nine children become missing after their home in Fayetteville, West Virginia, is burned down."
+    },
+    {
+      "type": "Event",
+      "year": "1943",
+      "text": "World War II: U.S. General Dwight D. Eisenhower is named Supreme Allied Commander for Operation Overlord."
+    },
+    {
       "type": "Event",
       "year": "1996",
       "text": "A Learjet 35 crashes into Smarts Mountain near Dorchester, New Hampshire, killing both pilots on board."
     },
     {
+      "type": "Event",
+      "year": "1983",
+      "text": "Aeroflot Flight 601 crashes during takeoff from Leshukonskoye Airport, Russia, killing 44 of the 49 people on board."
+    },
+    {
       "type": "Birth",
-      "year": "1891",
-      "text": "Feodor Stepanovich Rojankovsky, Russian illustrator and painter (died 1970)"
+      "year": "1991",
+      "text": "Sofia Black-D'Elia, American actress"
     },
     {
       "type": "Event",
-      "year": "2018",
-      "text": "A helicopter crash kills Martha Érika Alonso, first female Governor of Puebla, Mexico, and her husband Rafael Moreno Valle Rosas, former governor."
+      "year": "1818",
+      "text": "The first performance of \"Silent Night\" takes place in the Nikolauskirche in Oberndorf, Austria."
     },
     {
       "type": "Birth",
-      "year": "1930",
-      "text": "John J. Kelley, American runner (died 2011)"
-    },
-    {
-      "type": "Birth",
-      "year": "1945",
-      "text": "Nicholas Meyer, American screenwriter, film director, and author"
+      "year": "1950",
+      "text": "Dana Gioia, American poet and critic"
     },
     {
       "type": "Event",
-      "year": "1865",
-      "text": "Former Confederate officers Frank McCord, Richard Reed, John Lester, John Kennedy, J. Calvin Jones, and James Crowe form the Ku Klux Klan."
+      "year": "2003",
+      "text": "The Spanish police thwart an attempt by ETA to detonate 50 kg of explosives at 3:55 p.m. inside Madrid's busy Chamartín Station."
     },
     {
       "type": "Birth",
-      "year": "1810",
-      "text": "Wilhelm Marstrand, Danish painter and illustrator (died 1873)"
+      "year": "1885",
+      "text": "Paul Manship, American sculptor (died 1966)"
+    },
+    {
+      "type": "Birth",
+      "year": "1981",
+      "text": "Dima Bilan, Russian singer-songwriter and actor"
+    },
+    {
+      "type": "Event",
+      "year": "1939",
+      "text": "World War II: Pope Pius XII makes a Christmas Eve appeal for peace."
+    },
+    {
+      "type": "Birth",
+      "year": "1973",
+      "text": "Stephenie Meyer, American author and film producer"
+    },
+    {
+      "type": "Birth",
+      "year": "1992",
+      "text": "P. J. Hairston, American basketball player"
+    },
+    {
+      "type": "Birth",
+      "year": "1990",
+      "text": "Brigetta Barrett, American high jumper"
+    },
+    {
+      "type": "Birth",
+      "year": "1944",
+      "text": "Mike Curb, American businessman and politician, 42nd Lieutenant Governor of California"
+    },
+    {
+      "type": "Birth",
+      "year": "1969",
+      "text": "Oleg Skripochka, Russian astronaut and engineer"
     },
     {
       "type": "Birth",
@@ -268,8 +143,123 @@
     },
     {
       "type": "Birth",
-      "year": "1991",
-      "text": "Sofia Black-D'Elia, American actress"
+      "year": "1966",
+      "text": "Diedrich Bader, American actor"
+    },
+    {
+      "type": "Birth",
+      "year": "1923",
+      "text": "William C. Schneider, American aerospace engineer (died 1999)"
+    },
+    {
+      "type": "Event",
+      "year": "1955",
+      "text": "A flood devastates California, killing 74 people across portions of the state."
+    },
+    {
+      "type": "Birth",
+      "year": "1898",
+      "text": "Baby Dodds, American drummer (died 1959)"
+    },
+    {
+      "type": "Event",
+      "year": "1973",
+      "text": "District of Columbia Home Rule Act is passed, allowing residents of Washington, D.C. to elect their own local government."
+    },
+    {
+      "type": "Birth",
+      "year": "1868",
+      "text": "Charles Harvey Bollman, American naturalist (died 1889)"
+    },
+    {
+      "type": "Death",
+      "year": "2023",
+      "text": "Richard Bowes, American science fiction author (born 1944)"
+    },
+    {
+      "type": "Birth",
+      "year": "1969",
+      "text": "Luis Musrri, Chilean footballer and manager"
+    },
+    {
+      "type": "Birth",
+      "year": "1927",
+      "text": "Mary Higgins Clark, American author (died 2020)"
+    },
+    {
+      "type": "Birth",
+      "year": "1928",
+      "text": "Lev Vlassenko, Georgian-Australian pianist and educator (died 1996)"
+    },
+    {
+      "type": "Death",
+      "year": "2013",
+      "text": "Ian Barbour, Chinese-American author and scholar (born 1923)"
+    },
+    {
+      "type": "Birth",
+      "year": "1946",
+      "text": "Jeff Sessions, American lawyer and politician, 44th Attorney General of Alabama and 84th Attorney General of the United States"
+    },
+    {
+      "type": "Birth",
+      "year": "1964",
+      "text": "Mark Valley, American actor"
+    },
+    {
+      "type": "Birth",
+      "year": "1809",
+      "text": "Kit Carson, American general (died 1868)"
+    },
+    {
+      "type": "Event",
+      "year": "2018",
+      "text": "A helicopter crash kills Martha Érika Alonso, first female Governor of Puebla, Mexico, and her husband Rafael Moreno Valle Rosas, former governor."
+    },
+    {
+      "type": "Event",
+      "year": "1964",
+      "text": "Vietnam War: Viet Cong operatives bomb the Brinks Hotel in Saigon, South Vietnam to demonstrate they can strike an American installation in the heavily guarded capital."
+    },
+    {
+      "type": "Birth",
+      "year": "1894",
+      "text": "Jack Thayer, American businessman and Titanic survivor (died 1945)"
+    },
+    {
+      "type": "Birth",
+      "year": "1961",
+      "text": "Mary Barra, American businesswoman, current CEO and chairwoman of General Motors"
+    },
+    {
+      "type": "Birth",
+      "year": "1903",
+      "text": "Joseph Cornell, American sculptor and director (died 1972)"
+    },
+    {
+      "type": "Event",
+      "year": "1913",
+      "text": "The Italian Hall disaster in Calumet, Michigan results in the deaths of 73 striking workers families at a Christmas party participants (including 59 children) when someone falsely yells \"fire\"."
+    },
+    {
+      "type": "Event",
+      "year": "1966",
+      "text": "A Canadair CL-44 chartered by the United States military crashes into a small village in South Vietnam, killing 111."
+    },
+    {
+      "type": "Birth",
+      "year": "1945",
+      "text": "Nicholas Meyer, American screenwriter, film director, and author"
+    },
+    {
+      "type": "Birth",
+      "year": "1895",
+      "text": "Marguerite Williams, American geologist (died 1991)"
+    },
+    {
+      "type": "Birth",
+      "year": "1987",
+      "text": "Jane Summersett, American ice dancer"
     },
     {
       "type": "Birth",
@@ -278,13 +268,8 @@
     },
     {
       "type": "Birth",
-      "year": "1932",
-      "text": "On Kawara, Japanese-American painter (died 2014)"
-    },
-    {
-      "type": "Birth",
-      "year": "1895",
-      "text": "E. Roland Harriman, American financier and philanthropist (died 1978)"
+      "year": "1634",
+      "text": "Mariana of Austria (died 1696)"
     },
     {
       "type": "Event",
@@ -293,13 +278,28 @@
     },
     {
       "type": "Birth",
-      "year": "1892",
-      "text": "Ruth Chatterton, American actress (died 1961)"
+      "year": "1891",
+      "text": "Feodor Stepanovich Rojankovsky, Russian illustrator and painter (died 1970)"
+    },
+    {
+      "type": "Death",
+      "year": "1997",
+      "text": "James Komack, American actor, director, producer, and screenwriter (born 1930)"
     },
     {
       "type": "Event",
-      "year": "1973",
-      "text": "District of Columbia Home Rule Act is passed, allowing residents of Washington, D.C. to elect their own local government."
+      "year": "1865",
+      "text": "Former Confederate officers Frank McCord, Richard Reed, John Lester, John Kennedy, J. Calvin Jones, and James Crowe form the Ku Klux Klan."
+    },
+    {
+      "type": "Event",
+      "year": "1929",
+      "text": "A four alarm fire breaks out in the West Wing of the White House in Washington, D.C."
+    },
+    {
+      "type": "Event",
+      "year": "1974",
+      "text": "Cyclone Tracy devastates Darwin, Australia."
     }
   ],
   "source": "Wikipedia"
