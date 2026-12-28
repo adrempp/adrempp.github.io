@@ -3,258 +3,8 @@
   "items": [
     {
       "type": "Event",
-      "year": "2009",
-      "text": "Forty-three people die in a suicide bombing in Karachi, Pakistan, where Shia Muslims are observing the Day of Ashura."
-    },
-    {
-      "type": "Birth",
-      "year": "1946",
-      "text": "Mike Beebe, American lawyer and politician, 45th Governor of Arkansas"
-    },
-    {
-      "type": "Event",
       "year": "1836",
       "text": "South Australia and Adelaide are founded."
-    },
-    {
-      "type": "Event",
-      "year": "1943",
-      "text": "Soviet authorities launch Operation Ulussy, beginning the deportation of the Kalmyk nation to Siberia and Central Asia."
-    },
-    {
-      "type": "Birth",
-      "year": "1995",
-      "text": "Dylan Cease, American baseball player"
-    },
-    {
-      "type": "Event",
-      "year": "1832",
-      "text": "John C. Calhoun becomes the first Vice President of the United States to resign. He resigned after being elected Senator from South Carolina."
-    },
-    {
-      "type": "Event",
-      "year": "1973",
-      "text": "The United States Endangered Species Act is signed into law by President Richard Nixon."
-    },
-    {
-      "type": "Birth",
-      "year": "1933",
-      "text": "John Y. Brown Jr., American soldier, lawyer, and politician, 55th Governor of Kentucky (died 2022)"
-    },
-    {
-      "type": "Birth",
-      "year": "1944",
-      "text": "Kary Mullis, American biochemist and academic, Nobel Prize laureate (died 2019)"
-    },
-    {
-      "type": "Birth",
-      "year": "1947",
-      "text": "Dick Diamonde, Dutch-Australian rock bass player (died 2024)"
-    },
-    {
-      "type": "Birth",
-      "year": "1970",
-      "text": "Elaine Hendrix, American actress"
-    },
-    {
-      "type": "Birth",
-      "year": "1914",
-      "text": "Bidia Dandaron, Russian author and educator (died 1974)"
-    },
-    {
-      "type": "Birth",
-      "year": "1920",
-      "text": "Bruce McCarty, American architect, designed the Knoxville City-County Building (died 2013)"
-    },
-    {
-      "type": "Event",
-      "year": "1958",
-      "text": "\"Greatest Game Ever Played\": The Baltimore Colts defeat the New York Giants in the first ever National Football League sudden death overtime game at New York's Yankee Stadium to win the NFL Championship."
-    },
-    {
-      "type": "Birth",
-      "year": "1978",
-      "text": "John Legend, American singer-songwriter, pianist, and actor"
-    },
-    {
-      "type": "Death",
-      "year": "1890",
-      "text": "Dennis Miller Bunker, American painter (born 1861)"
-    },
-    {
-      "type": "Birth",
-      "year": "1939",
-      "text": "Michelle Urry, American journalist and illustrator (died 2006)"
-    },
-    {
-      "type": "Birth",
-      "year": "1990",
-      "text": "David Archuleta, American singer"
-    },
-    {
-      "type": "Death",
-      "year": "2017",
-      "text": "Rose Marie, American actress and comedienne (born 1923)"
-    },
-    {
-      "type": "Birth",
-      "year": "1930",
-      "text": "Mariam A. Aleem, Egyptian illustrator and academic (died 2010)"
-    },
-    {
-      "type": "Event",
-      "year": "1989",
-      "text": "A magnitude 5.6 earthquake hits Newcastle, New South Wales, Australia, killing 13 people."
-    },
-    {
-      "type": "Birth",
-      "year": "1979",
-      "text": "Zach Hill, American musician and artist"
-    },
-    {
-      "type": "Birth",
-      "year": "1842",
-      "text": "Calixa Lavallée, Canadian-American lieutenant and composer (died 1891)"
-    },
-    {
-      "type": "Birth",
-      "year": "1894",
-      "text": "Burnita Shelton Matthews, American judge (died 1988)"
-    },
-    {
-      "type": "Event",
-      "year": "1846",
-      "text": "Iowa is admitted as the 29th U.S. state."
-    },
-    {
-      "type": "Birth",
-      "year": "1971",
-      "text": "Benny Agbayani, American baseball player"
-    },
-    {
-      "type": "Birth",
-      "year": "1856",
-      "text": "Woodrow Wilson, American historian and politician, 28th President of the United States, Nobel Prize laureate (died 1924)"
-    },
-    {
-      "type": "Birth",
-      "year": "1940",
-      "text": "Don Francisco, Chilean-American journalist and talk show host"
-    },
-    {
-      "type": "Birth",
-      "year": "1958",
-      "text": "Curt Byrum, American golfer"
-    },
-    {
-      "type": "Birth",
-      "year": "1932",
-      "text": "Nichelle Nichols, American actress (died 2022)"
-    },
-    {
-      "type": "Birth",
-      "year": "1948",
-      "text": "Ziggy Modeliste, American drummer"
-    },
-    {
-      "type": "Birth",
-      "year": "1902",
-      "text": "Mortimer J. Adler, American philosopher and author (died 2001)"
-    },
-    {
-      "type": "Event",
-      "year": "1943",
-      "text": "World War II: After eight days of brutal house-to-house fighting, the Battle of Ortona concludes with the victory of the 1st Canadian Infantry Division over the German 1st Parachute Division and the capture of the Italian town of Ortona."
-    },
-    {
-      "type": "Birth",
-      "year": "1989",
-      "text": "Austin Barnes, American baseball player"
-    },
-    {
-      "type": "Birth",
-      "year": "1970",
-      "text": "James Jett, American sprinter and football player"
-    },
-    {
-      "type": "Birth",
-      "year": "1987",
-      "text": "Thomas Dekker, American actor and musician"
-    },
-    {
-      "type": "Birth",
-      "year": "1977",
-      "text": "Vanessa Ferlito, American actress"
-    },
-    {
-      "type": "Event",
-      "year": "1885",
-      "text": "The Indian National Congress is founded in Bombay Presidency, British India."
-    },
-    {
-      "type": "Birth",
-      "year": "1974",
-      "text": "Markus Weinzierl, German footballer and manager"
-    },
-    {
-      "type": "Birth",
-      "year": "1977",
-      "text": "Derrick Brew, American sprinter"
-    },
-    {
-      "type": "Birth",
-      "year": "1869",
-      "text": "Kathleen O'Melia, Canadian religious sister (died 1939)"
-    },
-    {
-      "type": "Birth",
-      "year": "1920",
-      "text": "Al Wistert, American football player and coach (died 2016)"
-    },
-    {
-      "type": "Birth",
-      "year": "1818",
-      "text": "Carl Remigius Fresenius, German chemist and academic (died 1897)"
-    },
-    {
-      "type": "Birth",
-      "year": "1959",
-      "text": "Daniel Léo Simpson, American composer"
-    },
-    {
-      "type": "Event",
-      "year": "1944",
-      "text": "Maurice Richard becomes the first player to score eight points in one game of NHL ice hockey."
-    },
-    {
-      "type": "Birth",
-      "year": "1929",
-      "text": "Terry Sawchuk, Canadian-American ice hockey player (died 1970)"
-    },
-    {
-      "type": "Birth",
-      "year": "1903",
-      "text": "John von Neumann, Hungarian-American mathematician and physicist (died 1957)"
-    },
-    {
-      "type": "Event",
-      "year": "1835",
-      "text": "Osceola leads his Seminole warriors in Florida into the Second Seminole War against the United States Army."
-    },
-    {
-      "type": "Death",
-      "year": "2013",
-      "text": "Ilya Tsymbalar, Ukrainian-Russian footballer and manager (born 1969)"
-    },
-    {
-      "type": "Birth",
-      "year": "1944",
-      "text": "Johnny Isakson, American sergeant and politician (died 2021)"
-    },
-    {
-      "type": "Birth",
-      "year": "1932",
-      "text": "Dhirubhai Ambani, Indian businessman, founded Reliance Industries (died 2002)"
     },
     {
       "type": "Event",
@@ -263,8 +13,108 @@
     },
     {
       "type": "Birth",
-      "year": "1964",
-      "text": "Tex Perkins, Australian singer-songwriter"
+      "year": "1946",
+      "text": "Hubert Green, American golfer (died 2018)"
+    },
+    {
+      "type": "Birth",
+      "year": "1946",
+      "text": "Barbara, Lady Judge, American-English lawyer and businesswoman (died 2020)"
+    },
+    {
+      "type": "Birth",
+      "year": "1932",
+      "text": "Nichelle Nichols, American actress (died 2022)"
+    },
+    {
+      "type": "Birth",
+      "year": "1789",
+      "text": "Catharine Maria Sedgwick, American novelist of \"domestic fiction\" (died 1867)"
+    },
+    {
+      "type": "Birth",
+      "year": "1979",
+      "text": "Zach Hill, American musician and artist"
+    },
+    {
+      "type": "Event",
+      "year": "1958",
+      "text": "\"Greatest Game Ever Played\": The Baltimore Colts defeat the New York Giants in the first ever National Football League sudden death overtime game at New York's Yankee Stadium to win the NFL Championship."
+    },
+    {
+      "type": "Event",
+      "year": "1835",
+      "text": "Osceola leads his Seminole warriors in Florida into the Second Seminole War against the United States Army."
+    },
+    {
+      "type": "Event",
+      "year": "1846",
+      "text": "Iowa is admitted as the 29th U.S. state."
+    },
+    {
+      "type": "Birth",
+      "year": "1898",
+      "text": "Carl-Gustaf Rossby, Swedish-American meteorologist and academic (died 1957)"
+    },
+    {
+      "type": "Event",
+      "year": "1943",
+      "text": "World War II: After eight days of brutal house-to-house fighting, the Battle of Ortona concludes with the victory of the 1st Canadian Infantry Division over the German 1st Parachute Division and the capture of the Italian town of Ortona."
+    },
+    {
+      "type": "Birth",
+      "year": "1954",
+      "text": "Tony Ables, American serial killer"
+    },
+    {
+      "type": "Birth",
+      "year": "1922",
+      "text": "Lionel Bowen, Australian politician, 6th Deputy Prime Minister of Australia (died 2012)"
+    },
+    {
+      "type": "Birth",
+      "year": "1950",
+      "text": "Rainer Maria Latzke, German-American painter and academic"
+    },
+    {
+      "type": "Birth",
+      "year": "1969",
+      "text": "Linus Torvalds, Finnish-American computer programmer, developed Linux kernel"
+    },
+    {
+      "type": "Birth",
+      "year": "1944",
+      "text": "Kary Mullis, American biochemist and academic, Nobel Prize laureate (died 2019)"
+    },
+    {
+      "type": "Event",
+      "year": "1973",
+      "text": "The United States Endangered Species Act is signed into law by President Richard Nixon."
+    },
+    {
+      "type": "Death",
+      "year": "2012",
+      "text": "Mark Crispin, American computer scientist and academic, designed the IMAP (born 1956)"
+    },
+    {
+      "type": "Birth",
+      "year": "1946",
+      "text": "Tim Johnson, American lawyer and politician (died 2024)"
+    },
+    {
+      "type": "Birth",
+      "year": "1937",
+      "text": "Ratan Tata, Indian businessman and philanthropist (died 2024)"
+    },
+    {
+      "type": "Birth",
+      "year": "1930",
+      "text": "Mariam A. Aleem, Egyptian illustrator and academic (died 2010)"
+    },
+    {
+      "type": "Birth",
+      "year": "1936",
+      "text": "Lawrence Schiller, American journalist, director, and producer"
     },
     {
       "type": "Event",
@@ -273,23 +123,138 @@
     },
     {
       "type": "Birth",
-      "year": "1982",
-      "text": "Beau Garrett, American actress and model"
+      "year": "1974",
+      "text": "Markus Weinzierl, German footballer and manager"
+    },
+    {
+      "type": "Event",
+      "year": "1832",
+      "text": "John C. Calhoun becomes the first Vice President of the United States to resign. He resigned after being elected Senator from South Carolina."
     },
     {
       "type": "Birth",
+      "year": "1908",
+      "text": "Lew Ayres, American actor (died 1996)"
+    },
+    {
+      "type": "Birth",
+      "year": "1914",
+      "text": "Bidia Dandaron, Russian author and educator (died 1974)"
+    },
+    {
+      "type": "Birth",
+      "year": "1970",
+      "text": "James Jett, American sprinter and football player"
+    },
+    {
+      "type": "Event",
+      "year": "1943",
+      "text": "Soviet authorities launch Operation Ulussy, beginning the deportation of the Kalmyk nation to Siberia and Central Asia."
+    },
+    {
+      "type": "Birth",
+      "year": "1939",
+      "text": "Michelle Urry, American journalist and illustrator (died 2006)"
+    },
+    {
+      "type": "Birth",
+      "year": "1960",
+      "text": "Melvin Turpin, American basketball player (died 2010)"
+    },
+    {
+      "type": "Birth",
+      "year": "1869",
+      "text": "Kathleen O'Melia, Canadian religious sister (died 1939)"
+    },
+    {
+      "type": "Event",
+      "year": "1944",
+      "text": "Maurice Richard becomes the first player to score eight points in one game of NHL ice hockey."
+    },
+    {
+      "type": "Birth",
+      "year": "1967",
+      "text": "Chris Ware, American illustrator"
+    },
+    {
+      "type": "Event",
+      "year": "2009",
+      "text": "Forty-three people die in a suicide bombing in Karachi, Pakistan, where Shia Muslims are observing the Day of Ashura."
+    },
+    {
+      "type": "Birth",
+      "year": "1890",
+      "text": "Quincy Wright, American political scientist, historian, and academic (died 1970)"
+    },
+    {
+      "type": "Birth",
+      "year": "1978",
+      "text": "John Legend, American singer-songwriter, pianist, and actor"
+    },
+    {
+      "type": "Birth",
+      "year": "1976",
+      "text": "Ben Tune, Australian rugby player"
+    },
+    {
+      "type": "Birth",
+      "year": "1910",
+      "text": "Billy Williams, American singer (died 1972)"
+    },
+    {
+      "type": "Event",
+      "year": "1989",
+      "text": "A magnitude 5.6 earthquake hits Newcastle, New South Wales, Australia, killing 13 people."
+    },
+    {
+      "type": "Birth",
+      "year": "1989",
+      "text": "Austin Barnes, American baseball player"
+    },
+    {
+      "type": "Birth",
+      "year": "1931",
+      "text": "Martin Milner, American actor (died 2015)"
+    },
+    {
+      "type": "Birth",
+      "year": "1971",
+      "text": "William Gates, American basketball player"
+    },
+    {
+      "type": "Birth",
+      "year": "1990",
+      "text": "John Henson, American basketball player"
+    },
+    {
+      "type": "Death",
       "year": "1984",
-      "text": "Duane Solomon, American runner"
+      "text": "Peter Kihss, American journalist"
     },
     {
       "type": "Birth",
-      "year": "1973",
-      "text": "Seth Meyers, American actor, producer, screenwriter, and talk show host"
+      "year": "1894",
+      "text": "Burnita Shelton Matthews, American judge (died 1988)"
     },
     {
       "type": "Birth",
-      "year": "1981",
-      "text": "Elizabeth Jordan Carr, American journalist"
+      "year": "1978",
+      "text": "Chris Coyne, Australian footballer and manager"
+    },
+    {
+      "type": "Death",
+      "year": "1976",
+      "text": "Katharine Byron, American politician (born 1903)"
+    },
+    {
+      "type": "Birth",
+      "year": "1902",
+      "text": "Mortimer J. Adler, American philosopher and author (died 2001)"
+    },
+    {
+      "type": "Birth",
+      "year": "1920",
+      "text": "Steve Van Buren, Honduran-American football player (died 2012)"
     },
     {
       "type": "Event",
@@ -298,8 +263,43 @@
     },
     {
       "type": "Birth",
-      "year": "1954",
-      "text": "Denzel Washington, American actor, director, and producer"
+      "year": "1939",
+      "text": "Philip Anschutz, American businessman, founded Anschutz Entertainment Group"
+    },
+    {
+      "type": "Birth",
+      "year": "1972",
+      "text": "Adam Vinatieri, American football player"
+    },
+    {
+      "type": "Birth",
+      "year": "1950",
+      "text": "Alex Chilton, American singer-songwriter and guitarist (died 2010)"
+    },
+    {
+      "type": "Birth",
+      "year": "1936",
+      "text": "Alan Coleman, English-Australian director, producer, and screenwriter (died 2013)"
+    },
+    {
+      "type": "Birth",
+      "year": "1947",
+      "text": "Dick Diamonde, Dutch-Australian rock bass player (died 2024)"
+    },
+    {
+      "type": "Birth",
+      "year": "1919",
+      "text": "Emily Cheney Neville, American author (died 1997)"
+    },
+    {
+      "type": "Birth",
+      "year": "1914",
+      "text": "Pops Staples, American singer-songwriter and guitarist (died 2000)"
+    },
+    {
+      "type": "Event",
+      "year": "1885",
+      "text": "The Indian National Congress is founded in Bombay Presidency, British India."
     }
   ],
   "source": "Wikipedia"
