@@ -1,305 +1,305 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "items": [
     {
-      "type": "Birth",
-      "year": "1922",
-      "text": "Jane Langton, American author and illustrator (died 2018)"
+      "type": "Event",
+      "year": "2004",
+      "text": "The official opening of Taipei 101, the tallest skyscraper at that time in the world, standing at a height of 509 metres (1,670 ft)."
     },
     {
       "type": "Birth",
-      "year": "1983",
-      "text": "Kevin Systrom, American computer programmer and businessman, co-founded Instagram"
-    },
-    {
-      "type": "Death",
-      "year": "2005",
-      "text": "Rona Jaffe, American novelist (born 1932)"
+      "year": "1974",
+      "text": "Ryan Sakoda, Japanese-American wrestler and trainer"
     },
     {
       "type": "Birth",
-      "year": "1957",
-      "text": "Glenn Robbins, Australian comedian and actor"
-    },
-    {
-      "type": "Birth",
-      "year": "1985",
-      "text": "Bryson Goodwin, Australian rugby league player"
-    },
-    {
-      "type": "Birth",
-      "year": "1947",
-      "text": "James Kahn, American author, screenwriter, and producer"
-    },
-    {
-      "type": "Birth",
-      "year": "1976",
-      "text": "Kastro, American rapper"
+      "year": "1971",
+      "text": "Brent Barry, American basketball player and sportscaster"
     },
     {
       "type": "Event",
-      "year": "1896",
-      "text": "Canadian ice hockey player Ernie McLea scores the first hat-trick in Stanley Cup play, and the Cup-winning goal as the Montreal Victorias defeat the Winnipeg Victorias 6–5."
-    },
-    {
-      "type": "Birth",
-      "year": "1911",
-      "text": "Jeanette Nolan, American actress (died 1998)"
-    },
-    {
-      "type": "Birth",
-      "year": "1954",
-      "text": "Barry Greenstein, American poker player and philanthropist"
+      "year": "2020",
+      "text": "The World Health Organization issues its first emergency use validation for a COVID-19 vaccine."
     },
     {
       "type": "Event",
-      "year": "1970",
-      "text": "Hurricane Creek mine disaster, near Hyden, Kentucky"
+      "year": "192",
+      "text": "Roman emperor Commodus is assassinated. He is followed by Pertinax, who becomes the first of the five emperors in 193."
     },
     {
       "type": "Event",
-      "year": "534",
-      "text": "The second and final edition of the Code of Justinian comes into effect in the Byzantine Empire."
-    },
-    {
-      "type": "Birth",
-      "year": "1964",
-      "text": "George Newbern, American actor"
+      "year": "1501",
+      "text": "The First Battle of Cannanore commences, seeing the first use of the naval line of battle.[citation needed ]"
     },
     {
       "type": "Event",
-      "year": "1825",
-      "text": "The Treaty of St. Louis between the United States and the Shawnee Nation is proclaimed."
-    },
-    {
-      "type": "Birth",
-      "year": "1953",
-      "text": "Meredith Vieira, American journalist and game show host"
-    },
-    {
-      "type": "Birth",
-      "year": "1935",
-      "text": "Jack Riley, American actor (died 2016)"
-    },
-    {
-      "type": "Event",
-      "year": "2000",
-      "text": "Rizal Day bombings: A series of bombs explode in various places in Metro Manila, Philippines within a period of a few hours, killing 22 and injuring about a hundred."
-    },
-    {
-      "type": "Death",
-      "year": "1769",
-      "text": "Nicholas Taaffe, 6th Viscount Taaffe, Irish-Austrian soldier and courtier (born 1685)"
-    },
-    {
-      "type": "Birth",
-      "year": "1931",
-      "text": "Frank Torre, American baseball player and manager (died 2014)"
-    },
-    {
-      "type": "Birth",
-      "year": "1934",
-      "text": "Joseph P. Hoar, American general (died 2022)"
-    },
-    {
-      "type": "Birth",
-      "year": "1944",
-      "text": "William J. Fallon, American admiral"
-    },
-    {
-      "type": "Birth",
-      "year": "1975",
-      "text": "Scott Chipperfield, Australian footballer"
-    },
-    {
-      "type": "Event",
-      "year": "1906",
-      "text": "The All-India Muslim League is founded in Dacca, East Bengal, British India (later Dhaka, Bangladesh)."
-    },
-    {
-      "type": "Birth",
-      "year": "1969",
-      "text": "Michelle McGann, American golfer"
-    },
-    {
-      "type": "Birth",
-      "year": "1913",
-      "text": "Elyne Mitchell, Australian author (died 2002)"
-    },
-    {
-      "type": "Birth",
-      "year": "1959",
-      "text": "Tracey Ullman, English-American actress, singer, director, and screenwriter"
-    },
-    {
-      "type": "Event",
-      "year": "1922",
-      "text": "The Union of Soviet Socialist Republics (USSR) is formed."
-    },
-    {
-      "type": "Birth",
-      "year": "1950",
-      "text": "Bjarne Stroustrup, Danish computer scientist, created the C++ programming language"
-    },
-    {
-      "type": "Birth",
-      "year": "1930",
-      "text": "Red Rhodes, American pedal steel guitarist (died 1995)"
-    },
-    {
-      "type": "Event",
-      "year": "2006",
-      "text": "Former president of Iraq Saddam Hussein is executed."
-    },
-    {
-      "type": "Event",
-      "year": "1853",
-      "text": "Gadsden Purchase: The United States buys land from Mexico to facilitate railroad building in the Southwest."
-    },
-    {
-      "type": "Event",
-      "year": "2009",
-      "text": "A segment of the Lanzhou–Zhengzhou–Changsha pipeline ruptures in Shaanxi, China, and approximately 150,000 L (40,000 US gal) of diesel oil flows down the Wei River before finally reaching the Yellow River."
-    },
-    {
-      "type": "Birth",
-      "year": "1941",
-      "text": "Mel Renfro, American football player and coach"
-    },
-    {
-      "type": "Birth",
-      "year": "1914",
-      "text": "Bert Parks, American actor, singer, television personality, and beauty pageant host (died 1992)"
-    },
-    {
-      "type": "Event",
-      "year": "1916",
-      "text": "Russian mystic and advisor to the Tsar Grigori Yefimovich Rasputin is murdered by a loyalist group led by Prince Felix Yusupov. His frozen, partially-trussed body was discovered in a Petrograd river three days later."
-    },
-    {
-      "type": "Death",
-      "year": "1996",
-      "text": "Lew Ayres, American actor (born 1908)"
-    },
-    {
-      "type": "Event",
-      "year": "1641",
-      "text": "Reapers' War: Louis XIII of France swears the Catalan constitutions, being appointed Count of Barcelona and thus establishing the personal union of the Principality of Catalonia with the Kingdom of France."
-    },
-    {
-      "type": "Event",
-      "year": "1066",
-      "text": "Granada massacre: A Muslim mob storms the royal palace in Granada, crucifies Jewish vizier Joseph ibn Naghrela and massacres most of the Jewish population of the city."
-    },
-    {
-      "type": "Birth",
-      "year": "1947",
-      "text": "Steve Mix, American basketball player and coach"
+      "year": "2019",
+      "text": "The World Health Organization is informed of cases of pneumonia with an unknown cause, detected in Wuhan. This later turned out to be COVID-19, the cause of the COVID-19 pandemic."
     },
     {
       "type": "Birth",
       "year": "1945",
-      "text": "Lloyd Kaufman, American director, producer, and screenwriter, co-founded Troma Entertainment"
+      "text": "Connie Willis, American author"
+    },
+    {
+      "type": "Event",
+      "year": "2011",
+      "text": "NASA succeeds in putting the first of two Gravity Recovery and Interior Laboratory satellites in orbit around the Moon."
     },
     {
       "type": "Birth",
-      "year": "1966",
-      "text": "Bennett Miller, American director and producer"
-    },
-    {
-      "type": "Event",
-      "year": "1987",
-      "text": "Stella Sigcau, Prime minister of the South African Bantustan of Transkei, is ousted from power in a bloodless military coup led by General Bantu Holomisa."
+      "year": "1910",
+      "text": "Carl Dudley, American director, producer, and screenwriter (died 1973)"
     },
     {
       "type": "Birth",
-      "year": "1942",
-      "text": "Fred Ward, American actor (died 2022)"
+      "year": "1982",
+      "text": "Luke Schenscher, Australian basketball player"
     },
     {
       "type": "Event",
-      "year": "1816",
-      "text": "The Treaty of St. Louis between the United States and the united Ottawa, Ojibwa, and Potawatomi Indian tribes is proclaimed."
+      "year": "1225",
+      "text": "The Lý dynasty of Vietnam ends after 216 years by the enthronement of the boy emperor Trần Thái Tông, husband of the last Lý monarch, Lý Chiêu Hoàng, starting the Trần dynasty.[citation needed ]"
     },
     {
       "type": "Birth",
-      "year": "1956",
-      "text": "Sheryl Lee Ralph, American actress and singer"
+      "year": "1950",
+      "text": "Bob Gilder, American golfer"
     },
     {
       "type": "Birth",
-      "year": "1952",
-      "text": "June Anderson, American soprano and actress"
-    },
-    {
-      "type": "Event",
-      "year": "999",
-      "text": "Battle of Glenmama: The combined forces of Munster and Meath under king Brian Boru inflict a crushing defeat on the allied armies of Leinster and Dublin near Lyons Hill in Ireland."
-    },
-    {
-      "type": "Event",
-      "year": "1890",
-      "text": "Following the Wounded Knee Massacre, the United States Army and Lakota warriors face off in the Drexel Mission Fight."
+      "year": "1851",
+      "text": "Henry Carter Adams, American economist and academic (died 1921)"
     },
     {
       "type": "Birth",
-      "year": "1978",
-      "text": "Devin Brown, American basketball player"
+      "year": "1872",
+      "text": "Fred Marriott, American race car driver (died 1956)"
+    },
+    {
+      "type": "Event",
+      "year": "1951",
+      "text": "Cold War: The Marshall Plan expires after distributing more than US$13.3 billion in foreign aid to rebuild Western Europe."
     },
     {
       "type": "Birth",
-      "year": "1966",
-      "text": "Gary Chartier, American philosopher, scholar, and academic"
+      "year": "1955",
+      "text": "Pula Nikolao Pula, 9th governor of American Samoa"
     },
     {
       "type": "Event",
-      "year": "1702",
-      "text": "Queen Anne's War: James Moore, Governor of the Province of Carolina, abandons the Siege of St. Augustine."
+      "year": "1986",
+      "text": "Three disgruntled employees set fire to the Dupont Plaza Hotel in San Juan, Puerto Rico, killing more than 90 people and injuring 140 others, making it the second-deadliest hotel fire in American history."
+    },
+    {
+      "type": "Birth",
+      "year": "1920",
+      "text": "Rex Allen, American actor and singer-songwriter (died 1999)"
+    },
+    {
+      "type": "Birth",
+      "year": "1901",
+      "text": "Karl-August Fagerholm, Finnish politician, 20th Prime Minister of Finland (died 1984)"
     },
     {
       "type": "Event",
-      "year": "1903",
-      "text": "A fire at the Iroquois Theater in Chicago, Illinois kills at least 605."
+      "year": "1963",
+      "text": "The Central African Federation officially collapses, subsequently becoming Zambia, Malawi and Rhodesia."
     },
     {
       "type": "Event",
+      "year": "1862",
+      "text": "American Civil War: Abraham Lincoln signs an enabling act that would admit West Virginia to the Union, thus dividing Virginia in two."
+    },
+    {
+      "type": "Event",
+      "year": "1229",
+      "text": "James I the Conqueror, King of Aragon, enters Medina Mayurqa (now known as Palma de Mallorca, Spain), thus consummating the Christian reconquest of the island of Mallorca."
+    },
+    {
+      "type": "Event",
+      "year": "1955",
+      "text": "General Motors becomes the first U.S. corporation to make over US$1 billion in a year."
+    },
+    {
+      "type": "Birth",
+      "year": "1926",
+      "text": "Billy Snedden, Australian lawyer and politician, 17th Attorney-General for Australia (died 1987)"
+    },
+    {
+      "type": "Birth",
+      "year": "1961",
+      "text": "Fabian Nicieza, Argentine-American comic book writer and editor"
+    },
+    {
+      "type": "Death",
       "year": "2006",
-      "text": "The Indonesian passenger ferry MV Senopati Nusantara sinks in a storm, resulting in at least 400 deaths."
+      "text": "George Sisler, Jr., American businessman (born 1917)"
     },
     {
       "type": "Birth",
-      "year": "1983",
-      "text": "Eddie Edwards, American professional wrestler"
+      "year": "1932",
+      "text": "Felix Rexhausen, German journalist and author (died 1992)"
     },
     {
       "type": "Event",
-      "year": "1905",
-      "text": "Former Idaho governor Frank Steunenberg is assassinated at the front gate of his home in Caldwell."
+      "year": "1862",
+      "text": "American Civil War: The three-day Battle of Stones River begins near Murfreesboro, Tennessee between the Confederate Army of Tennessee under General Braxton Bragg and the Union Army of the Cumberland under General William S. Rosecrans."
+    },
+    {
+      "type": "Event",
+      "year": "1983",
+      "text": "Benjamin Ward is appointed New York City Police Department's first ever African American police commissioner."
+    },
+    {
+      "type": "Event",
+      "year": "1942",
+      "text": "USS Essex, first aircraft carrier of a 24-ship class, is commissioned."
+    },
+    {
+      "type": "Event",
+      "year": "535",
+      "text": "Byzantine general Belisarius completes the conquest of Sicily, defeating the Gothic garrison of Palermo (Panormos), and ending his consulship for the year."
+    },
+    {
+      "type": "Birth",
+      "year": "1909",
+      "text": "Jonah Jones, American trumpet player and saxophonist (died 2000)"
+    },
+    {
+      "type": "Birth",
+      "year": "1874",
+      "text": "Julius Meier, American businessman and politician, 20th Governor of Oregon (died 1937)"
+    },
+    {
+      "type": "Birth",
+      "year": "1884",
+      "text": "Bobby Byrne, American baseball and soccer player (died 1964)"
+    },
+    {
+      "type": "Event",
+      "year": "1999",
+      "text": "The first President of Russia, Boris Yeltsin, resigns from office, leaving Prime Minister Vladimir Putin as the acting President and successor."
+    },
+    {
+      "type": "Event",
+      "year": "1946",
+      "text": "President Harry S. Truman officially proclaims the end of hostilities in World War II."
+    },
+    {
+      "type": "Birth",
+      "year": "1939",
+      "text": "Willye White, American sprinter and long jumper (died 2007)"
+    },
+    {
+      "type": "Event",
+      "year": "1994",
+      "text": "The First Chechen War: The Russian Ground Forces begin a New Year's storming of Grozny."
+    },
+    {
+      "type": "Event",
+      "year": "1775",
+      "text": "American Revolutionary War: Battle of Quebec: British forces under General Guy Carleton repulse an attack by Continental Army General Richard Montgomery in a snowstorm."
+    },
+    {
+      "type": "Birth",
+      "year": "1938",
+      "text": "Rosalind Cash, American actress (died 1995)"
+    },
+    {
+      "type": "Event",
+      "year": "1879",
+      "text": "Thomas Edison demonstrates incandescent lighting to the public for the first time, in Menlo Park, New Jersey."
+    },
+    {
+      "type": "Event",
+      "year": "2018",
+      "text": "Thirty-nine people are killed after a ten-story building collapses in the industrial city of Magnitogorsk, Russia."
+    },
+    {
+      "type": "Event",
+      "year": "1968",
+      "text": "MacRobertson Miller Airlines Flight 1750 crashes near Port Hedland, Western Australia, killing all 26 people on board."
+    },
+    {
+      "type": "Birth",
+      "year": "1880",
+      "text": "Fred Beebe, American baseball player and coach (died 1957)"
+    },
+    {
+      "type": "Event",
+      "year": "1831",
+      "text": "Gramercy Park is deeded to New York City."
+    },
+    {
+      "type": "Birth",
+      "year": "1932",
+      "text": "Don James, American football player and coach (died 2013)"
     },
     {
       "type": "Birth",
       "year": "1986",
-      "text": "Jeff Ward, American actor"
+      "text": "Kade Snowden, Australian rugby league player"
     },
     {
       "type": "Birth",
-      "year": "1976",
-      "text": "Patrick Kerney, American football player"
-    },
-    {
-      "type": "Birth",
-      "year": "1956",
-      "text": "Suzy Bogguss, American country singer-songwriter and guitarist"
-    },
-    {
-      "type": "Birth",
-      "year": "1940",
-      "text": "James Burrows, American actor, director, producer, and screenwriter (died 2026)"
+      "year": "1971",
+      "text": "Heath Shuler, American football player and politician"
     },
     {
       "type": "Event",
-      "year": "1813",
-      "text": "War of 1812: British soldiers burn Buffalo, New York."
+      "year": "1999",
+      "text": "The U.S. government hands control of the Panama Canal (as well all the adjacent land to the canal known as the Panama Canal Zone) to Panama. This act complied with the signing of the 1977 Torrijos–Carter Treaties."
+    },
+    {
+      "type": "Event",
+      "year": "1983",
+      "text": "The AT&T Bell System is broken up by the United States Government."
+    },
+    {
+      "type": "Event",
+      "year": "1906",
+      "text": "Mozaffar ad-Din Shah Qajar signs the Persian Constitution of 1906."
+    },
+    {
+      "type": "Death",
+      "year": "2005",
+      "text": "Enrico Di Giuseppe, American tenor and educator (born 1932)"
+    },
+    {
+      "type": "Birth",
+      "year": "1973",
+      "text": "Shandon Anderson, American basketball player"
+    },
+    {
+      "type": "Death",
+      "year": "2008",
+      "text": "Donald E. Westlake, American author and screenwriter (born 1933)"
+    },
+    {
+      "type": "Event",
+      "year": "2010",
+      "text": "Tornadoes touch down in midwestern and southern United States, including Washington County, Arkansas; Greater St. Louis, Sunset Hills, Missouri, Illinois, and Oklahoma, with a few tornadoes in the early hours. A total of 36 tornadoes touched down, resulting in the deaths of nine people and $113 million in damages."
+    },
+    {
+      "type": "Event",
+      "year": "1757",
+      "text": "Empress Elizabeth I of Russia issues her ukase incorporating Königsberg into Russia."
+    },
+    {
+      "type": "Birth",
+      "year": "1937",
+      "text": "Tess Jaray, Austrian-English painter and educator (died 2026)"
+    },
+    {
+      "type": "Event",
+      "year": "1991",
+      "text": "All official Soviet Union institutions have ceased operations by this date, five days after the Soviet Union is officially dissolved."
+    },
+    {
+      "type": "Event",
+      "year": "1853",
+      "text": "A dinner party is held inside a life-size model of an iguanodon created by Benjamin Waterhouse Hawkins and Sir Richard Owen in south London, England."
     }
   ],
   "source": "Wikipedia"
