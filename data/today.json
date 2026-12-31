@@ -3,58 +3,13 @@
   "items": [
     {
       "type": "Event",
-      "year": "2004",
-      "text": "The official opening of Taipei 101, the tallest skyscraper at that time in the world, standing at a height of 509 metres (1,670 ft)."
+      "year": "1942",
+      "text": "USS Essex, first aircraft carrier of a 24-ship class, is commissioned."
     },
     {
-      "type": "Birth",
-      "year": "1974",
-      "text": "Ryan Sakoda, Japanese-American wrestler and trainer"
-    },
-    {
-      "type": "Birth",
-      "year": "1971",
-      "text": "Brent Barry, American basketball player and sportscaster"
-    },
-    {
-      "type": "Event",
-      "year": "2020",
-      "text": "The World Health Organization issues its first emergency use validation for a COVID-19 vaccine."
-    },
-    {
-      "type": "Event",
-      "year": "192",
-      "text": "Roman emperor Commodus is assassinated. He is followed by Pertinax, who becomes the first of the five emperors in 193."
-    },
-    {
-      "type": "Event",
-      "year": "1501",
-      "text": "The First Battle of Cannanore commences, seeing the first use of the naval line of battle.[citation needed ]"
-    },
-    {
-      "type": "Event",
-      "year": "2019",
-      "text": "The World Health Organization is informed of cases of pneumonia with an unknown cause, detected in Wuhan. This later turned out to be COVID-19, the cause of the COVID-19 pandemic."
-    },
-    {
-      "type": "Birth",
-      "year": "1945",
-      "text": "Connie Willis, American author"
-    },
-    {
-      "type": "Event",
-      "year": "2011",
-      "text": "NASA succeeds in putting the first of two Gravity Recovery and Interior Laboratory satellites in orbit around the Moon."
-    },
-    {
-      "type": "Birth",
-      "year": "1910",
-      "text": "Carl Dudley, American director, producer, and screenwriter (died 1973)"
-    },
-    {
-      "type": "Birth",
-      "year": "1982",
-      "text": "Luke Schenscher, Australian basketball player"
+      "type": "Death",
+      "year": "2000",
+      "text": "Alan Cranston, American journalist and politician (born 1914)"
     },
     {
       "type": "Event",
@@ -63,18 +18,33 @@
     },
     {
       "type": "Birth",
-      "year": "1950",
-      "text": "Bob Gilder, American golfer"
+      "year": "1946",
+      "text": "Lyudmila Pakhomova, Russian ice dancer (died 1986)"
+    },
+    {
+      "type": "Event",
+      "year": "2011",
+      "text": "NASA succeeds in putting the first of two Gravity Recovery and Interior Laboratory satellites in orbit around the Moon."
+    },
+    {
+      "type": "Event",
+      "year": "1879",
+      "text": "Thomas Edison demonstrates incandescent lighting to the public for the first time, in Menlo Park, New Jersey."
     },
     {
       "type": "Birth",
-      "year": "1851",
-      "text": "Henry Carter Adams, American economist and academic (died 1921)"
+      "year": "1949",
+      "text": "Ellen Datlow, American anthologist and author"
     },
     {
       "type": "Birth",
-      "year": "1872",
-      "text": "Fred Marriott, American race car driver (died 1956)"
+      "year": "1951",
+      "text": "Kenny Roberts, American motorcycle racer"
+    },
+    {
+      "type": "Birth",
+      "year": "1933",
+      "text": "Edward Bunker, American author, screenwriter, and actor (died 2005)"
     },
     {
       "type": "Event",
@@ -82,99 +52,34 @@
       "text": "Cold War: The Marshall Plan expires after distributing more than US$13.3 billion in foreign aid to rebuild Western Europe."
     },
     {
-      "type": "Birth",
-      "year": "1955",
-      "text": "Pula Nikolao Pula, 9th governor of American Samoa"
+      "type": "Event",
+      "year": "2019",
+      "text": "The World Health Organization is informed of cases of pneumonia with an unknown cause, detected in Wuhan. This later turned out to be COVID-19, the cause of the COVID-19 pandemic."
     },
     {
-      "type": "Event",
+      "type": "Birth",
       "year": "1986",
-      "text": "Three disgruntled employees set fire to the Dupont Plaza Hotel in San Juan, Puerto Rico, killing more than 90 people and injuring 140 others, making it the second-deadliest hotel fire in American history."
+      "text": "Nate Freiman, American baseball player"
     },
     {
       "type": "Birth",
-      "year": "1920",
-      "text": "Rex Allen, American actor and singer-songwriter (died 1999)"
+      "year": "1964",
+      "text": "Michael McDonald, American comedian, actor, and director"
     },
     {
       "type": "Birth",
-      "year": "1901",
-      "text": "Karl-August Fagerholm, Finnish politician, 20th Prime Minister of Finland (died 1984)"
-    },
-    {
-      "type": "Event",
-      "year": "1963",
-      "text": "The Central African Federation officially collapses, subsequently becoming Zambia, Malawi and Rhodesia."
-    },
-    {
-      "type": "Event",
-      "year": "1862",
-      "text": "American Civil War: Abraham Lincoln signs an enabling act that would admit West Virginia to the Union, thus dividing Virginia in two."
-    },
-    {
-      "type": "Event",
-      "year": "1229",
-      "text": "James I the Conqueror, King of Aragon, enters Medina Mayurqa (now known as Palma de Mallorca, Spain), thus consummating the Christian reconquest of the island of Mallorca."
-    },
-    {
-      "type": "Event",
-      "year": "1955",
-      "text": "General Motors becomes the first U.S. corporation to make over US$1 billion in a year."
+      "year": "1971",
+      "text": "Heath Shuler, American football player and politician"
     },
     {
       "type": "Birth",
-      "year": "1926",
-      "text": "Billy Snedden, Australian lawyer and politician, 17th Attorney-General for Australia (died 1987)"
+      "year": "1965",
+      "text": "Tony Dorigo, Australian-English footballer and sportscaster"
     },
     {
       "type": "Birth",
-      "year": "1961",
-      "text": "Fabian Nicieza, Argentine-American comic book writer and editor"
-    },
-    {
-      "type": "Death",
-      "year": "2006",
-      "text": "George Sisler, Jr., American businessman (born 1917)"
-    },
-    {
-      "type": "Birth",
-      "year": "1932",
-      "text": "Felix Rexhausen, German journalist and author (died 1992)"
-    },
-    {
-      "type": "Event",
-      "year": "1862",
-      "text": "American Civil War: The three-day Battle of Stones River begins near Murfreesboro, Tennessee between the Confederate Army of Tennessee under General Braxton Bragg and the Union Army of the Cumberland under General William S. Rosecrans."
-    },
-    {
-      "type": "Event",
-      "year": "1983",
-      "text": "Benjamin Ward is appointed New York City Police Department's first ever African American police commissioner."
-    },
-    {
-      "type": "Event",
-      "year": "1942",
-      "text": "USS Essex, first aircraft carrier of a 24-ship class, is commissioned."
-    },
-    {
-      "type": "Event",
-      "year": "535",
-      "text": "Byzantine general Belisarius completes the conquest of Sicily, defeating the Gothic garrison of Palermo (Panormos), and ending his consulship for the year."
-    },
-    {
-      "type": "Birth",
-      "year": "1909",
-      "text": "Jonah Jones, American trumpet player and saxophonist (died 2000)"
-    },
-    {
-      "type": "Birth",
-      "year": "1874",
-      "text": "Julius Meier, American businessman and politician, 20th Governor of Oregon (died 1937)"
-    },
-    {
-      "type": "Birth",
-      "year": "1884",
-      "text": "Bobby Byrne, American baseball and soccer player (died 1964)"
+      "year": "1958",
+      "text": "Geoff Marsh, Australian cricketer and coach"
     },
     {
       "type": "Event",
@@ -183,33 +88,8 @@
     },
     {
       "type": "Event",
-      "year": "1946",
-      "text": "President Harry S. Truman officially proclaims the end of hostilities in World War II."
-    },
-    {
-      "type": "Birth",
-      "year": "1939",
-      "text": "Willye White, American sprinter and long jumper (died 2007)"
-    },
-    {
-      "type": "Event",
-      "year": "1994",
-      "text": "The First Chechen War: The Russian Ground Forces begin a New Year's storming of Grozny."
-    },
-    {
-      "type": "Event",
-      "year": "1775",
-      "text": "American Revolutionary War: Battle of Quebec: British forces under General Guy Carleton repulse an attack by Continental Army General Richard Montgomery in a snowstorm."
-    },
-    {
-      "type": "Birth",
-      "year": "1938",
-      "text": "Rosalind Cash, American actress (died 1995)"
-    },
-    {
-      "type": "Event",
-      "year": "1879",
-      "text": "Thomas Edison demonstrates incandescent lighting to the public for the first time, in Menlo Park, New Jersey."
+      "year": "1968",
+      "text": "MacRobertson Miller Airlines Flight 1750 crashes near Port Hedland, Western Australia, killing all 26 people on board."
     },
     {
       "type": "Event",
@@ -218,63 +98,83 @@
     },
     {
       "type": "Event",
-      "year": "1968",
-      "text": "MacRobertson Miller Airlines Flight 1750 crashes near Port Hedland, Western Australia, killing all 26 people on board."
-    },
-    {
-      "type": "Birth",
-      "year": "1880",
-      "text": "Fred Beebe, American baseball player and coach (died 1957)"
-    },
-    {
-      "type": "Event",
       "year": "1831",
       "text": "Gramercy Park is deeded to New York City."
     },
     {
       "type": "Birth",
-      "year": "1932",
-      "text": "Don James, American football player and coach (died 2013)"
-    },
-    {
-      "type": "Birth",
-      "year": "1986",
-      "text": "Kade Snowden, Australian rugby league player"
-    },
-    {
-      "type": "Birth",
-      "year": "1971",
-      "text": "Heath Shuler, American football player and politician"
+      "year": "1968",
+      "text": "Junot Diaz, Dominican-born American novelist, short story writer, and essayist"
     },
     {
       "type": "Event",
-      "year": "1999",
-      "text": "The U.S. government hands control of the Panama Canal (as well all the adjacent land to the canal known as the Panama Canal Zone) to Panama. This act complied with the signing of the 1977 Torrijos–Carter Treaties."
+      "year": "1501",
+      "text": "The First Battle of Cannanore commences, seeing the first use of the naval line of battle.[citation needed ]"
+    },
+    {
+      "type": "Death",
+      "year": "1910",
+      "text": "John Moisant, American pilot and engineer (born 1868)"
+    },
+    {
+      "type": "Event",
+      "year": "1775",
+      "text": "American Revolutionary War: Battle of Quebec: British forces under General Guy Carleton repulse an attack by Continental Army General Richard Montgomery in a snowstorm."
+    },
+    {
+      "type": "Event",
+      "year": "1946",
+      "text": "President Harry S. Truman officially proclaims the end of hostilities in World War II."
+    },
+    {
+      "type": "Death",
+      "year": "1951",
+      "text": "Murtaza Hasan Chandpuri, Indian Muslim scholar (born 1868)"
+    },
+    {
+      "type": "Event",
+      "year": "1994",
+      "text": "The First Chechen War: The Russian Ground Forces begin a New Year's storming of Grozny."
+    },
+    {
+      "type": "Birth",
+      "year": "2000",
+      "text": "Alycia Parks, American tennis player"
+    },
+    {
+      "type": "Birth",
+      "year": "1950",
+      "text": "Cheryl Womack, American businesswoman"
     },
     {
       "type": "Event",
       "year": "1983",
-      "text": "The AT&T Bell System is broken up by the United States Government."
+      "text": "Benjamin Ward is appointed New York City Police Department's first ever African American police commissioner."
     },
     {
       "type": "Event",
-      "year": "1906",
-      "text": "Mozaffar ad-Din Shah Qajar signs the Persian Constitution of 1906."
+      "year": "1853",
+      "text": "A dinner party is held inside a life-size model of an iguanodon created by Benjamin Waterhouse Hawkins and Sir Richard Owen in south London, England."
     },
     {
-      "type": "Death",
-      "year": "2005",
-      "text": "Enrico Di Giuseppe, American tenor and educator (born 1932)"
+      "type": "Event",
+      "year": "1862",
+      "text": "American Civil War: Abraham Lincoln signs an enabling act that would admit West Virginia to the Union, thus dividing Virginia in two."
     },
     {
       "type": "Birth",
-      "year": "1973",
-      "text": "Shandon Anderson, American basketball player"
+      "year": "1872",
+      "text": "Fred Marriott, American race car driver (died 1956)"
     },
     {
-      "type": "Death",
-      "year": "2008",
-      "text": "Donald E. Westlake, American author and screenwriter (born 1933)"
+      "type": "Event",
+      "year": "192",
+      "text": "Roman emperor Commodus is assassinated. He is followed by Pertinax, who becomes the first of the five emperors in 193."
+    },
+    {
+      "type": "Event",
+      "year": "535",
+      "text": "Byzantine general Belisarius completes the conquest of Sicily, defeating the Gothic garrison of Palermo (Panormos), and ending his consulship for the year."
     },
     {
       "type": "Event",
@@ -283,13 +183,68 @@
     },
     {
       "type": "Event",
-      "year": "1757",
-      "text": "Empress Elizabeth I of Russia issues her ukase incorporating Königsberg into Russia."
+      "year": "1983",
+      "text": "The AT&T Bell System is broken up by the United States Government."
     },
     {
       "type": "Birth",
-      "year": "1937",
-      "text": "Tess Jaray, Austrian-English painter and educator (died 2026)"
+      "year": "1981",
+      "text": "Matthew Pavlich, Australian footballer"
+    },
+    {
+      "type": "Birth",
+      "year": "1928",
+      "text": "Ross Barbour, American pop singer (died 2011)"
+    },
+    {
+      "type": "Event",
+      "year": "1906",
+      "text": "Mozaffar ad-Din Shah Qajar signs the Persian Constitution of 1906."
+    },
+    {
+      "type": "Birth",
+      "year": "1970",
+      "text": "Bryon Russell, American basketball player"
+    },
+    {
+      "type": "Event",
+      "year": "1999",
+      "text": "The U.S. government hands control of the Panama Canal (as well all the adjacent land to the canal known as the Panama Canal Zone) to Panama. This act complied with the signing of the 1977 Torrijos–Carter Treaties."
+    },
+    {
+      "type": "Event",
+      "year": "2004",
+      "text": "The official opening of Taipei 101, the tallest skyscraper at that time in the world, standing at a height of 509 metres (1,670 ft)."
+    },
+    {
+      "type": "Event",
+      "year": "1229",
+      "text": "James I the Conqueror, King of Aragon, enters Medina Mayurqa (now known as Palma de Mallorca, Spain), thus consummating the Christian reconquest of the island of Mallorca."
+    },
+    {
+      "type": "Birth",
+      "year": "1995",
+      "text": "Gabby Douglas, American gymnast"
+    },
+    {
+      "type": "Event",
+      "year": "1986",
+      "text": "Three disgruntled employees set fire to the Dupont Plaza Hotel in San Juan, Puerto Rico, killing more than 90 people and injuring 140 others, making it the second-deadliest hotel fire in American history."
+    },
+    {
+      "type": "Event",
+      "year": "1862",
+      "text": "American Civil War: The three-day Battle of Stones River begins near Murfreesboro, Tennessee between the Confederate Army of Tennessee under General Braxton Bragg and the Union Army of the Cumberland under General William S. Rosecrans."
+    },
+    {
+      "type": "Birth",
+      "year": "1962",
+      "text": "Jennifer Higdon, American composer"
+    },
+    {
+      "type": "Birth",
+      "year": "1992",
+      "text": "Amy Cure, Australian track cyclist"
     },
     {
       "type": "Event",
@@ -297,9 +252,54 @@
       "text": "All official Soviet Union institutions have ceased operations by this date, five days after the Soviet Union is officially dissolved."
     },
     {
+      "type": "Birth",
+      "year": "1985",
+      "text": "Jonathan Horton, American gymnast"
+    },
+    {
+      "type": "Birth",
+      "year": "1914",
+      "text": "Mary Logan Reddick, American neuroembryologist (died 1966)"
+    },
+    {
+      "type": "Birth",
+      "year": "1918",
+      "text": "Ray Graves, American football player and coach (died 2015)"
+    },
+    {
       "type": "Event",
-      "year": "1853",
-      "text": "A dinner party is held inside a life-size model of an iguanodon created by Benjamin Waterhouse Hawkins and Sir Richard Owen in south London, England."
+      "year": "1963",
+      "text": "The Central African Federation officially collapses, subsequently becoming Zambia, Malawi and Rhodesia."
+    },
+    {
+      "type": "Event",
+      "year": "1955",
+      "text": "General Motors becomes the first U.S. corporation to make over US$1 billion in a year."
+    },
+    {
+      "type": "Birth",
+      "year": "1860",
+      "text": "Joseph S. Cullinan, American businessman, co-founder of Texaco (died 1937)"
+    },
+    {
+      "type": "Birth",
+      "year": "1997",
+      "text": "Cameron Carter-Vickers, English-American soccer player"
+    },
+    {
+      "type": "Event",
+      "year": "2020",
+      "text": "The World Health Organization issues its first emergency use validation for a COVID-19 vaccine."
+    },
+    {
+      "type": "Birth",
+      "year": "1911",
+      "text": "Dal Stivens, Australian soldier and author (died 1997)"
+    },
+    {
+      "type": "Event",
+      "year": "1757",
+      "text": "Empress Elizabeth I of Russia issues her ukase incorporating Königsberg into Russia."
     }
   ],
   "source": "Wikipedia"
