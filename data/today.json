@@ -3,288 +3,8 @@
   "items": [
     {
       "type": "Event",
-      "year": "1898",
-      "text": "New York, New York annexes land from surrounding counties, creating the City of Greater New York. The four initial boroughs, Manhattan, Brooklyn, Queens, and The Bronx, are joined on January 25 by Staten Island to create the modern city of five boroughs."
-    },
-    {
-      "type": "Event",
-      "year": "1989",
-      "text": "The Montreal Protocol comes into force, stopping the use of chemicals contributing to ozone depletion."
-    },
-    {
-      "type": "Event",
-      "year": "1776",
-      "text": "American Revolutionary War: Burning of Norfolk – Norfolk, Virginia, is burned to the ground by combined Royal Navy and Continental Army action."
-    },
-    {
-      "type": "Event",
-      "year": "1971",
-      "text": "Cigarette advertisements are banned on American television."
-    },
-    {
-      "type": "Death",
-      "year": "2023",
-      "text": "Fred White, American musician and songwriter (born 1955)"
-    },
-    {
-      "type": "Event",
-      "year": "1914",
-      "text": "The SPT Airboat Line becomes the world's first scheduled airline to use a winged aircraft."
-    },
-    {
-      "type": "Event",
-      "year": "1983",
-      "text": "The ARPANET officially changes to using TCP/IP, the Internet Protocol, effectively creating the Internet."
-    },
-    {
-      "type": "Birth",
-      "year": "1994",
-      "text": "LaMonte Wade Jr., American baseball player"
-    },
-    {
-      "type": "Event",
-      "year": "1863",
-      "text": "American Civil War: The Emancipation Proclamation takes effect in Confederate territory."
-    },
-    {
-      "type": "Event",
-      "year": "1995",
-      "text": "Austria, Finland and Sweden join the EU."
-    },
-    {
-      "type": "Event",
-      "year": "1860",
-      "text": "The first Polish postage stamp is issued, replacing the Russian stamps previously in use."
-    },
-    {
-      "type": "Event",
-      "year": "2004",
-      "text": "In a vote of confidence, General Pervez Musharraf wins 658 out of 1,170 votes in the Electoral College of Pakistan, and according to Article 41(8) of the Constitution of Pakistan, is \"deemed to be elected\" to the office of President until October 2007."
-    },
-    {
-      "type": "Death",
-      "year": "2020",
-      "text": "Lexii Alijai, American rapper (born 1998)"
-    },
-    {
-      "type": "Event",
-      "year": "1810",
-      "text": "Major-General Lachlan Macquarie officially becomes Governor of New South Wales."
-    },
-    {
-      "type": "Event",
-      "year": "2024",
-      "text": "Disney's copyright protection on Steamboat Willie and the original Mickey Mouse expires as they enter the public domain."
-    },
-    {
-      "type": "Event",
-      "year": "1902",
-      "text": "The first American college football bowl game, the Rose Bowl between Michigan and Stanford, is held in Pasadena, California."
-    },
-    {
-      "type": "Event",
-      "year": "1822",
-      "text": "The Greek Constitution of 1822 is adopted by the First National Assembly at Epidaurus."
-    },
-    {
-      "type": "Event",
-      "year": "1772",
-      "text": "The first traveler's cheques, which could be used in 90 European cities, are issued by the London Credit Exchange Company."
-    },
-    {
-      "type": "Event",
-      "year": "-42",
-      "text": "The Roman Senate posthumously deifies Julius Caesar."
-    },
-    {
-      "type": "Event",
-      "year": "1776",
-      "text": "General George Washington hoists the first United States flag, the Continental Union Flag, at Prospect Hill."
-    },
-    {
-      "type": "Event",
-      "year": "1818",
-      "text": "Mary Wollstonecraft Shelley (anonymously) publishes the pioneering work of science fiction, Frankenstein; or, The Modern Prometheus, in London."
-    },
-    {
-      "type": "Event",
-      "year": "1527",
-      "text": "Croatian nobles elect Ferdinand I, Archduke of Austria as King of Croatia in the 1527 election in Cetin."
-    },
-    {
-      "type": "Event",
-      "year": "404",
-      "text": "Saint Telemachus tries to stop a gladiatorial fight in a Roman amphitheatre, and is stoned to death by the crowd. This act impresses the Christian Emperor Honorius, who issues a historic ban on gladiatorial fights."
-    },
-    {
-      "type": "Event",
-      "year": "1781",
-      "text": "American Revolutionary War: One thousand five hundred soldiers of the 6th Pennsylvania Regiment under General Anthony Wayne's command rebel against the Continental Army's winter camp in Morristown, New Jersey in the Pennsylvania Line Mutiny of 1781."
-    },
-    {
-      "type": "Birth",
-      "year": "1939",
-      "text": "Senfronia Thompson, American politician"
-    },
-    {
-      "type": "Birth",
-      "year": "1969",
-      "text": "Morris Chestnut, American actor"
-    },
-    {
-      "type": "Birth",
-      "year": "1969",
-      "text": "Verne Troyer, American actor (died 2018)"
-    },
-    {
-      "type": "Event",
-      "year": "1804",
-      "text": "French rule ends in Haiti. Haiti becomes the first black-majority republic and second independent country in North America after the United States."
-    },
-    {
-      "type": "Event",
-      "year": "1988",
-      "text": "The Evangelical Lutheran Church in America comes into existence, creating the largest Lutheran denomination in the United States."
-    },
-    {
-      "type": "Event",
-      "year": "2015",
-      "text": "The Eurasian Economic Union comes into effect, creating a political and economic union between Russia, Belarus, Armenia, Kazakhstan and Kyrgyzstan."
-    },
-    {
-      "type": "Event",
-      "year": "1502",
-      "text": "The present-day location of Rio de Janeiro, Brazil, is first explored by the Portuguese under their commissioned Florentine explorer, Amerigo Vespucci. Vespucci begins his suspicion that there is a whole continent between Europe and Asia."
-    },
-    {
-      "type": "Event",
-      "year": "1994",
-      "text": "The North American Free Trade Agreement (NAFTA) comes into effect."
-    },
-    {
-      "type": "Event",
-      "year": "1808",
-      "text": "The United States bans the importation of slaves."
-    },
-    {
-      "type": "Event",
-      "year": "1982",
-      "text": "Peruvian Javier Pérez de Cuéllar becomes the first Latin American to hold the title of Secretary-General of the United Nations."
-    },
-    {
-      "type": "Event",
-      "year": "2023",
-      "text": "Croatia officially adopts the Euro, becoming the 20th Eurozone country, and becomes the 27th member of the Schengen Area."
-    },
-    {
-      "type": "Event",
-      "year": "1834",
-      "text": "Most of Germany forms the Zollverein customs union, the first such union between sovereign states."
-    },
-    {
-      "type": "Event",
-      "year": "1847",
-      "text": "The world's first \"Mercy\" Hospital is founded in Pittsburgh, United States, by a group of Sisters of Mercy from Ireland; the name will go on to grace over 30 major hospitals throughout the world."
-    },
-    {
-      "type": "Event",
-      "year": "417",
-      "text": "Emperor Honorius forces Galla Placidia into marriage to Constantius, his famous general (magister militum) (probable)."
-    },
-    {
-      "type": "Event",
-      "year": "1901",
-      "text": "The British colonies of New South Wales, Queensland, Victoria, South Australia, Tasmania, and Western Australia federate as the Commonwealth of Australia; Edmund Barton is appointed the first Prime Minister."
-    },
-    {
-      "type": "Event",
       "year": "2026",
       "text": "Bulgaria officially adopts the Euro, becoming the 21st Eurozone country."
-    },
-    {
-      "type": "Event",
-      "year": "2026",
-      "text": "A fire at a bar during New Year's Eve celebrations in Crans-Montana, Switzerland, kills 41 people and injures 116 others."
-    },
-    {
-      "type": "Event",
-      "year": "1788",
-      "text": "The first edition of The Times of London, previously The Daily Universal Register, is published."
-    },
-    {
-      "type": "Event",
-      "year": "1979",
-      "text": "the Joint Communiqué on the Establishment of Diplomatic Relations and Taiwan Relations Act enter into force. Through the Communiqué, the United States establishes normal diplomatic relations with China. Through the Act, the United States guarantees military support for Taiwan."
-    },
-    {
-      "type": "Event",
-      "year": "1932",
-      "text": "The United States Post Office Department issues a set of 12 stamps commemorating the 200th anniversary of George Washington's birth."
-    },
-    {
-      "type": "Event",
-      "year": "1700",
-      "text": "Russia begins using the Anno Domini era instead of the Anno Mundi era of the Byzantine Empire."
-    },
-    {
-      "type": "Event",
-      "year": "1984",
-      "text": "The original American Telephone & Telegraph Company is divested of its 22 Bell System companies as a result of the settlement of the 1974 United States Department of Justice antitrust suit against AT&T."
-    },
-    {
-      "type": "Birth",
-      "year": "1911",
-      "text": "Hank Greenberg, American baseball player (died 1986)"
-    },
-    {
-      "type": "Event",
-      "year": "89",
-      "text": "Lucius Antonius Saturninus, Roman governor of Germania Superior, revolts against emperor Domitian."
-    },
-    {
-      "type": "Event",
-      "year": "2011",
-      "text": "Estonia officially adopts the Euro currency and becomes the 17th Eurozone country."
-    },
-    {
-      "type": "Event",
-      "year": "1934",
-      "text": "Alcatraz Island in San Francisco Bay becomes a United States federal prison."
-    },
-    {
-      "type": "Event",
-      "year": "1773",
-      "text": "The hymn that becomes known as \"Amazing Grace\", previously titled \"1 Chronicles 17:16–17, Faith's Review and Expectation\", is first used to accompany a sermon led by John Newton in the town of Olney, Buckinghamshire, England."
-    },
-    {
-      "type": "Event",
-      "year": "-104",
-      "text": "Gaius Marius is granted a triumph for his victory in the Jugurthine War on the same day as he and Gaius Flavius Fimbria start their consulship."
-    },
-    {
-      "type": "Event",
-      "year": "1947",
-      "text": "Cold War: The American and British occupation zones in Allied-occupied Germany, after World War II, merge to form the Bizone, which later (with the French zone) became part of West Germany."
-    },
-    {
-      "type": "Death",
-      "year": "1789",
-      "text": "Fletcher Norton, 1st Baron Grantley, English lawyer and politician, British Speaker of the House of Commons (born 1716)"
-    },
-    {
-      "type": "Event",
-      "year": "1801",
-      "text": "Ceres, the largest and first known object in the Asteroid belt, is discovered by Giuseppe Piazzi."
-    },
-    {
-      "type": "Event",
-      "year": "1998",
-      "text": "Following a currency reform, Russia begins to circulate new rubles to stem inflation and promote confidence."
-    },
-    {
-      "type": "Event",
-      "year": "1990",
-      "text": "David Dinkins is sworn in as New York City's first black mayor."
     },
     {
       "type": "Event",
@@ -293,13 +13,293 @@
     },
     {
       "type": "Event",
+      "year": "1988",
+      "text": "The Evangelical Lutheran Church in America comes into existence, creating the largest Lutheran denomination in the United States."
+    },
+    {
+      "type": "Event",
       "year": "2025",
       "text": "Fourteen people are killed and 57 others injured during a vehicle-ramming and shooting attack in New Orleans, Louisiana."
     },
     {
+      "type": "Event",
+      "year": "2011",
+      "text": "Estonia officially adopts the Euro currency and becomes the 17th Eurozone country."
+    },
+    {
+      "type": "Event",
+      "year": "89",
+      "text": "Lucius Antonius Saturninus, Roman governor of Germania Superior, revolts against emperor Domitian."
+    },
+    {
+      "type": "Event",
+      "year": "1934",
+      "text": "Alcatraz Island in San Francisco Bay becomes a United States federal prison."
+    },
+    {
+      "type": "Event",
+      "year": "-42",
+      "text": "The Roman Senate posthumously deifies Julius Caesar."
+    },
+    {
+      "type": "Event",
+      "year": "1818",
+      "text": "Mary Wollstonecraft Shelley (anonymously) publishes the pioneering work of science fiction, Frankenstein; or, The Modern Prometheus, in London."
+    },
+    {
+      "type": "Event",
+      "year": "1772",
+      "text": "The first traveler's cheques, which could be used in 90 European cities, are issued by the London Credit Exchange Company."
+    },
+    {
       "type": "Birth",
-      "year": "1993",
-      "text": "Larry Nance Jr., American basketball player"
+      "year": "1923",
+      "text": "Barbara Baxley, American actress (died 1990)"
+    },
+    {
+      "type": "Event",
+      "year": "1971",
+      "text": "Cigarette advertisements are banned on American television."
+    },
+    {
+      "type": "Event",
+      "year": "1776",
+      "text": "General George Washington hoists the first United States flag, the Continental Union Flag, at Prospect Hill."
+    },
+    {
+      "type": "Event",
+      "year": "1902",
+      "text": "The first American college football bowl game, the Rose Bowl between Michigan and Stanford, is held in Pasadena, California."
+    },
+    {
+      "type": "Birth",
+      "year": "1956",
+      "text": "Mike Mitchell, American basketball player (died 2011)"
+    },
+    {
+      "type": "Event",
+      "year": "1984",
+      "text": "The original American Telephone & Telegraph Company is divested of its 22 Bell System companies as a result of the settlement of the 1974 United States Department of Justice antitrust suit against AT&T."
+    },
+    {
+      "type": "Event",
+      "year": "1863",
+      "text": "American Civil War: The Emancipation Proclamation takes effect in Confederate territory."
+    },
+    {
+      "type": "Event",
+      "year": "1700",
+      "text": "Russia begins using the Anno Domini era instead of the Anno Mundi era of the Byzantine Empire."
+    },
+    {
+      "type": "Event",
+      "year": "1901",
+      "text": "The British colonies of New South Wales, Queensland, Victoria, South Australia, Tasmania, and Western Australia federate as the Commonwealth of Australia; Edmund Barton is appointed the first Prime Minister."
+    },
+    {
+      "type": "Birth",
+      "year": "1997",
+      "text": "Noah Kahan, American singer-songwriter"
+    },
+    {
+      "type": "Event",
+      "year": "1998",
+      "text": "Following a currency reform, Russia begins to circulate new rubles to stem inflation and promote confidence."
+    },
+    {
+      "type": "Event",
+      "year": "2026",
+      "text": "A fire at a bar during New Year's Eve celebrations in Crans-Montana, Switzerland, kills 41 people and injures 116 others."
+    },
+    {
+      "type": "Death",
+      "year": "1995",
+      "text": "Eugene Wigner, Hungarian-American physicist and mathematician, Nobel Prize laureate (born 1902)"
+    },
+    {
+      "type": "Event",
+      "year": "1947",
+      "text": "Cold War: The American and British occupation zones in Allied-occupied Germany, after World War II, merge to form the Bizone, which later (with the French zone) became part of West Germany."
+    },
+    {
+      "type": "Event",
+      "year": "1994",
+      "text": "The North American Free Trade Agreement (NAFTA) comes into effect."
+    },
+    {
+      "type": "Event",
+      "year": "417",
+      "text": "Emperor Honorius forces Galla Placidia into marriage to Constantius, his famous general (magister militum) (probable)."
+    },
+    {
+      "type": "Event",
+      "year": "1781",
+      "text": "American Revolutionary War: One thousand five hundred soldiers of the 6th Pennsylvania Regiment under General Anthony Wayne's command rebel against the Continental Army's winter camp in Morristown, New Jersey in the Pennsylvania Line Mutiny of 1781."
+    },
+    {
+      "type": "Event",
+      "year": "404",
+      "text": "Saint Telemachus tries to stop a gladiatorial fight in a Roman amphitheatre, and is stoned to death by the crowd. This act impresses the Christian Emperor Honorius, who issues a historic ban on gladiatorial fights."
+    },
+    {
+      "type": "Event",
+      "year": "1914",
+      "text": "The SPT Airboat Line becomes the world's first scheduled airline to use a winged aircraft."
+    },
+    {
+      "type": "Event",
+      "year": "2015",
+      "text": "The Eurasian Economic Union comes into effect, creating a political and economic union between Russia, Belarus, Armenia, Kazakhstan and Kyrgyzstan."
+    },
+    {
+      "type": "Event",
+      "year": "1989",
+      "text": "The Montreal Protocol comes into force, stopping the use of chemicals contributing to ozone depletion."
+    },
+    {
+      "type": "Event",
+      "year": "-104",
+      "text": "Gaius Marius is granted a triumph for his victory in the Jugurthine War on the same day as he and Gaius Flavius Fimbria start their consulship."
+    },
+    {
+      "type": "Event",
+      "year": "2004",
+      "text": "In a vote of confidence, General Pervez Musharraf wins 658 out of 1,170 votes in the Electoral College of Pakistan, and according to Article 41(8) of the Constitution of Pakistan, is \"deemed to be elected\" to the office of President until October 2007."
+    },
+    {
+      "type": "Death",
+      "year": "2003",
+      "text": "Joe Foss, American soldier, pilot, and politician, 20th Governor of South Dakota (born 1915)"
+    },
+    {
+      "type": "Event",
+      "year": "1982",
+      "text": "Peruvian Javier Pérez de Cuéllar becomes the first Latin American to hold the title of Secretary-General of the United Nations."
+    },
+    {
+      "type": "Event",
+      "year": "1801",
+      "text": "Ceres, the largest and first known object in the Asteroid belt, is discovered by Giuseppe Piazzi."
+    },
+    {
+      "type": "Event",
+      "year": "193",
+      "text": "The Senate chooses Pertinax against his will to succeed Commodus as Roman emperor."
+    },
+    {
+      "type": "Event",
+      "year": "1527",
+      "text": "Croatian nobles elect Ferdinand I, Archduke of Austria as King of Croatia in the 1527 election in Cetin."
+    },
+    {
+      "type": "Event",
+      "year": "1776",
+      "text": "American Revolutionary War: Burning of Norfolk – Norfolk, Virginia, is burned to the ground by combined Royal Navy and Continental Army action."
+    },
+    {
+      "type": "Event",
+      "year": "1822",
+      "text": "The Greek Constitution of 1822 is adopted by the First National Assembly at Epidaurus."
+    },
+    {
+      "type": "Event",
+      "year": "1804",
+      "text": "French rule ends in Haiti. Haiti becomes the first black-majority republic and second independent country in North America after the United States."
+    },
+    {
+      "type": "Event",
+      "year": "1810",
+      "text": "Major-General Lachlan Macquarie officially becomes Governor of New South Wales."
+    },
+    {
+      "type": "Event",
+      "year": "1994",
+      "text": "The Zapatista Army of National Liberation initiates twelve days of armed conflict in the Mexican state of Chiapas."
+    },
+    {
+      "type": "Birth",
+      "year": "1956",
+      "text": "Royce Ayliffe, Australian rugby league player"
+    },
+    {
+      "type": "Event",
+      "year": "2024",
+      "text": "Disney's copyright protection on Steamboat Willie and the original Mickey Mouse expires as they enter the public domain."
+    },
+    {
+      "type": "Event",
+      "year": "2023",
+      "text": "Croatia officially adopts the Euro, becoming the 20th Eurozone country, and becomes the 27th member of the Schengen Area."
+    },
+    {
+      "type": "Event",
+      "year": "1860",
+      "text": "The first Polish postage stamp is issued, replacing the Russian stamps previously in use."
+    },
+    {
+      "type": "Event",
+      "year": "1502",
+      "text": "The present-day location of Rio de Janeiro, Brazil, is first explored by the Portuguese under their commissioned Florentine explorer, Amerigo Vespucci. Vespucci begins his suspicion that there is a whole continent between Europe and Asia."
+    },
+    {
+      "type": "Birth",
+      "year": "1987",
+      "text": "Meryl Davis, American ice dancer"
+    },
+    {
+      "type": "Event",
+      "year": "1995",
+      "text": "Austria, Finland and Sweden join the EU."
+    },
+    {
+      "type": "Event",
+      "year": "1932",
+      "text": "The United States Post Office Department issues a set of 12 stamps commemorating the 200th anniversary of George Washington's birth."
+    },
+    {
+      "type": "Event",
+      "year": "1990",
+      "text": "David Dinkins is sworn in as New York City's first black mayor."
+    },
+    {
+      "type": "Event",
+      "year": "1808",
+      "text": "The United States bans the importation of slaves."
+    },
+    {
+      "type": "Birth",
+      "year": "1927",
+      "text": "James Reeb, American clergyman and political activist (died 1965)"
+    },
+    {
+      "type": "Event",
+      "year": "1788",
+      "text": "The first edition of The Times of London, previously The Daily Universal Register, is published."
+    },
+    {
+      "type": "Event",
+      "year": "1898",
+      "text": "New York, New York annexes land from surrounding counties, creating the City of Greater New York. The four initial boroughs, Manhattan, Brooklyn, Queens, and The Bronx, are joined on January 25 by Staten Island to create the modern city of five boroughs."
+    },
+    {
+      "type": "Event",
+      "year": "1773",
+      "text": "The hymn that becomes known as \"Amazing Grace\", previously titled \"1 Chronicles 17:16–17, Faith's Review and Expectation\", is first used to accompany a sermon led by John Newton in the town of Olney, Buckinghamshire, England."
+    },
+    {
+      "type": "Death",
+      "year": "2015",
+      "text": "Mario Cuomo, American lawyer and politician, 52nd Governor of New York (born 1932)"
+    },
+    {
+      "type": "Event",
+      "year": "1847",
+      "text": "The world's first \"Mercy\" Hospital is founded in Pittsburgh, United States, by a group of Sisters of Mercy from Ireland; the name will go on to grace over 30 major hospitals throughout the world."
+    },
+    {
+      "type": "Event",
+      "year": "1834",
+      "text": "Most of Germany forms the Zollverein customs union, the first such union between sovereign states."
     }
   ],
   "source": "Wikipedia"
